@@ -1,0 +1,3 @@
+50000 lignes écrites dans C:\Users\zakar\Downloads\Bigdata prj\urgencenet\data\urgences_history.jsonl
+50000 lignes écrites dans outputs\reproduction.jsonl
+SHA256 production/reproduction : 9C4E4FCD2318DE654A74AC73B184BDDAC2D5CC6684D23E05867D5047F127C28B

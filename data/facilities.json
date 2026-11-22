@@ -1,0 +1,40 @@
+{"facility_id": "F-001", "name": "CHU des Oliviers de Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CHU", "beds": 640, "latitude": 33.589, "longitude": -7.56}
+{"facility_id": "F-002", "name": "Hôpital régional des Jasmins de Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 207, "latitude": 33.61061, "longitude": -7.63471}
+{"facility_id": "F-003", "name": "Clinique des Orangers de Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CLINIQUE", "beds": 93, "latitude": 33.55712, "longitude": -7.59924}
+{"facility_id": "F-004", "name": "Centre de santé des Amandiers de Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CENTRE_SANTE", "beds": 18, "latitude": 33.6144, "longitude": -7.57684}
+{"facility_id": "F-005", "name": "CHU des Dattiers de Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CHU", "beds": 648, "latitude": 33.58342, "longitude": -7.64534}
+{"facility_id": "F-006", "name": "Hôpital régional des Figuiers de Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 215, "latitude": 33.57183, "longitude": -7.56671}
+{"facility_id": "F-007", "name": "Clinique des Lauriers de Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CLINIQUE", "beds": 101, "latitude": 33.6199, "longitude": -7.61417}
+{"facility_id": "F-008", "name": "Centre de santé des Tamaris de Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CENTRE_SANTE", "beds": 26, "latitude": 33.5606, "longitude": -7.62281}
+{"facility_id": "F-009", "name": "CHU des Cyprès de Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "CHU", "beds": 656, "latitude": 33.59999, "longitude": -7.56261}
+{"facility_id": "F-010", "name": "Hôpital régional des Mimosas de Casablanca", "city": "Casablanca", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 223, "latitude": 33.6012, "longitude": -7.64275}
+{"facility_id": "F-011", "name": "CHU des Oliviers de Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "CHU", "beds": 641, "latitude": 34.02, "longitude": -6.798}
+{"facility_id": "F-012", "name": "Hôpital régional des Jasmins de Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 208, "latitude": 34.04161, "longitude": -6.87271}
+{"facility_id": "F-013", "name": "Clinique des Orangers de Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "CLINIQUE", "beds": 94, "latitude": 33.98812, "longitude": -6.83724}
+{"facility_id": "F-014", "name": "Centre de santé des Amandiers de Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "CENTRE_SANTE", "beds": 19, "latitude": 34.0454, "longitude": -6.81484}
+{"facility_id": "F-015", "name": "CHU des Dattiers de Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "CHU", "beds": 649, "latitude": 34.01442, "longitude": -6.88334}
+{"facility_id": "F-016", "name": "Hôpital régional des Figuiers de Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 216, "latitude": 34.00283, "longitude": -6.80471}
+{"facility_id": "F-017", "name": "Clinique des Lauriers de Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "CLINIQUE", "beds": 102, "latitude": 34.0509, "longitude": -6.85217}
+{"facility_id": "F-018", "name": "Centre de santé des Tamaris de Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "CENTRE_SANTE", "beds": 27, "latitude": 33.9916, "longitude": -6.86081}
+{"facility_id": "F-019", "name": "CHU des Cyprès de Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "CHU", "beds": 657, "latitude": 34.03099, "longitude": -6.80061}
+{"facility_id": "F-020", "name": "Hôpital régional des Mimosas de Rabat", "city": "Rabat", "hospital_group": "GHT-Atlantique", "type": "HOPITAL_REGIONAL", "beds": 224, "latitude": 34.0322, "longitude": -6.88075}
+{"facility_id": "F-021", "name": "CHU des Oliviers de Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CHU", "beds": 642, "latitude": 31.629, "longitude": -7.938}
+{"facility_id": "F-022", "name": "Hôpital régional des Jasmins de Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "HOPITAL_REGIONAL", "beds": 209, "latitude": 31.65061, "longitude": -8.01271}
+{"facility_id": "F-023", "name": "Clinique des Orangers de Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CLINIQUE", "beds": 95, "latitude": 31.59712, "longitude": -7.97724}
+{"facility_id": "F-024", "name": "Centre de santé des Amandiers de Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CENTRE_SANTE", "beds": 20, "latitude": 31.6544, "longitude": -7.95484}
+{"facility_id": "F-025", "name": "CHU des Dattiers de Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CHU", "beds": 650, "latitude": 31.62342, "longitude": -8.02334}
+{"facility_id": "F-026", "name": "Hôpital régional des Figuiers de Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "HOPITAL_REGIONAL", "beds": 217, "latitude": 31.61183, "longitude": -7.94471}
+{"facility_id": "F-027", "name": "Clinique des Lauriers de Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CLINIQUE", "beds": 103, "latitude": 31.6599, "longitude": -7.99217}
+{"facility_id": "F-028", "name": "Centre de santé des Tamaris de Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CENTRE_SANTE", "beds": 28, "latitude": 31.6006, "longitude": -8.00081}
+{"facility_id": "F-029", "name": "CHU des Cyprès de Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "CHU", "beds": 658, "latitude": 31.63999, "longitude": -7.94061}
+{"facility_id": "F-030", "name": "Hôpital régional des Mimosas de Marrakech", "city": "Marrakech", "hospital_group": "GHT-Sud", "type": "HOPITAL_REGIONAL", "beds": 225, "latitude": 31.6412, "longitude": -8.02075}
+{"facility_id": "F-031", "name": "CHU des Oliviers de Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CHU", "beds": 643, "latitude": 35.76, "longitude": -5.791}
+{"facility_id": "F-032", "name": "Hôpital régional des Jasmins de Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "HOPITAL_REGIONAL", "beds": 210, "latitude": 35.78161, "longitude": -5.86571}
+{"facility_id": "F-033", "name": "Clinique des Orangers de Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CLINIQUE", "beds": 96, "latitude": 35.72812, "longitude": -5.83024}
+{"facility_id": "F-034", "name": "Centre de santé des Amandiers de Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CENTRE_SANTE", "beds": 21, "latitude": 35.7854, "longitude": -5.80784}
+{"facility_id": "F-035", "name": "CHU des Dattiers de Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CHU", "beds": 651, "latitude": 35.75442, "longitude": -5.87634}
+{"facility_id": "F-036", "name": "Hôpital régional des Figuiers de Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "HOPITAL_REGIONAL", "beds": 218, "latitude": 35.74283, "longitude": -5.79771}
+{"facility_id": "F-037", "name": "Clinique des Lauriers de Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CLINIQUE", "beds": 104, "latitude": 35.7909, "longitude": -5.84517}
+{"facility_id": "F-038", "name": "Centre de santé des Tamaris de Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CENTRE_SANTE", "beds": 29, "latitude": 35.7316, "longitude": -5.85381}
+{"facility_id": "F-039", "name": "CHU des Cyprès de Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "CHU", "beds": 659, "latitude": 35.77099, "longitude": -5.79361}
+{"facility_id": "F-040", "name": "Hôpital régional des Mimosas de Tanger", "city": "Tanger", "hospital_group": "GHT-Nord", "type": "HOPITAL_REGIONAL", "beds": 226, "latitude": 35.7722, "longitude": -5.87375}
