@@ -28,6 +28,7 @@ EMSI · Écosystème Big Data 2 · Année universitaire 2026–2027
 - 3. DataFrames, SQL et Parquet
 - Conclusion générale
 - Bibliographie et webographie
+- Annexes
 
 ## Introduction générale
 
@@ -127,3 +128,11 @@ Les captures Master, DAG et stages sur le cluster, ainsi que l’inventaire MinI
 - **Apache Spark · Guide RDD** — https://spark.apache.org/docs/3.5.6/rdd-programming-guide.html
 - **Apache Spark · Spark SQL, DataFrames et Datasets** — https://spark.apache.org/docs/3.5.6/sql-programming-guide.html
 - **Preuves expérimentales** — Sorties du générateur et des notebooks dans outputs/ et outputs/local-spark/ du dépôt UrgenceNet.ma.
+
+## Annexes
+
+### Annexe A — Dépôt GitHub du projet
+
+Le dépôt UrgenceNet.ma accompagne le rapport du Jalon 1.
+
+[Accéder au dépôt UrgenceNet.ma](https://github.com/ZED-abd/urgencenet)
