@@ -8,9 +8,10 @@ ROOT = Path(__file__).resolve().parents[1]
 LOCAL = os.getenv("URGENCENET_LOCAL") == "1"
 OUT = ROOT / "outputs" / "local-spark" if LOCAL else ROOT / "outputs"
 OUT.mkdir(parents=True, exist_ok=True)
-HISTORY = (ROOT / "data/urgences_history.jsonl").as_uri() if LOCAL else "s3a://lake/bronze/history/urgences_history.jsonl"
-FACILITIES = (ROOT / "data/facilities.json").as_uri() if LOCAL else "s3a://lake/bronze/reference/facilities.json"
-SILVER = (ROOT / "outputs/silver-local").as_uri() if LOCAL else "s3a://lake/silver/urgences_history/"
+# Hadoop encode lui-même les espaces des chemins Windows.
+HISTORY = (ROOT / "data/urgences_history.jsonl").as_posix() if LOCAL else "s3a://lake/bronze/history/urgences_history.jsonl"
+FACILITIES = (ROOT / "data/facilities.json").as_posix() if LOCAL else "s3a://lake/bronze/reference/facilities.json"
+SILVER = (ROOT / "outputs/silver-local").as_posix() if LOCAL else "s3a://lake/silver/urgences_history/"
 PACKAGES = [
     "org.apache.hadoop:hadoop-aws:3.3.4",
     "com.amazonaws:aws-java-sdk-bundle:1.12.262",

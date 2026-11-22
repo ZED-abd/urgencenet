@@ -1,0 +1,13 @@
+(2) PythonRDD[20] at collect at notebooks\02_rdd.ipynb:cellule-2:7 []
+ |  MapPartitionsRDD[19] at mapPartitions at PythonRDD.scala:197 []
+ |  ShuffledRDD[18] at partitionBy at DirectMethodHandleAccessor.java:103 []
+ +-(2) PairwiseRDD[17] at reduceByKey at notebooks\02_rdd.ipynb:cellule-2:6 []
+    |  PythonRDD[16] at reduceByKey at notebooks\02_rdd.ipynb:cellule-2:6 []
+    |  PythonRDD[7] at RDD at PythonRDD.scala:59 []
+    |      CachedPartitions: 2; MemorySize: 1702.1 KiB; DiskSize: 0.0 B
+    |  MapPartitionsRDD[6] at mapPartitions at PythonRDD.scala:197 []
+    |  ShuffledRDD[5] at partitionBy at DirectMethodHandleAccessor.java:103 []
+    +-(2) PairwiseRDD[4] at reduceByKey at notebooks\02_rdd.ipynb:cellule-1:18 []
+       |  PythonRDD[3] at reduceByKey at notebooks\02_rdd.ipynb:cellule-1:18 []
+       |  C:/Users/zakar/Downloads/Bigdata prj/urgencenet/data/urgences_history.jsonl MapPartitionsRDD[1] at textFile at DirectMethodHandleAccessor.java:103 []
+       |  C:/Users/zakar/Downloads/Bigdata prj/urgencenet/data/urgences_history.jsonl HadoopRDD[0] at textFile at DirectMethodHandleAccessor.java:103 []

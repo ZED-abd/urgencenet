@@ -1,0 +1,14 @@
+Relevé du poste de préparation
+docker --version : commande introuvable
+docker compose version : commande docker introuvable
+Docker Desktop, chemin standard : exécutable absent
+python3 --version : alias Microsoft Store inaccessible
+python --version : Python 3.13.3
+Registre Docker Hub dans le sandbox : curl (6), résolution DNS impossible, HTTP 000
+Registre après autorisation : HTTP 401 (registre accessible, authentification attendue)
+GlobalMemoryStatusEx : mémoire physique totale 16849256448 octets, disponible au premier relevé 926576640 octets
+Espace disponible sur C: au contrôle initial : 261992448 octets
+Installation Spark existante : Spark 4.2.0, Hadoop 3.5.0, Scala 2.13
+PDF source : BigDataminiProjectUrgenceMa.pdf, lu avec pdftotext (10 pages)
+Inventaire UrgenceNet : PDF trouvé. Aucun générateur ni référentiel officiel dans le dossier source.
+

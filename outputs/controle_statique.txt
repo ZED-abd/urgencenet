@@ -1,0 +1,8 @@
+notebooks\01_cluster.ipynb : format Jupyter et syntaxe Python vérifiés
+notebooks\02_rdd.ipynb : format Jupyter et syntaxe Python vérifiés
+notebooks\03_dataframes.ipynb : format Jupyter et syntaxe Python vérifiés
+YAML Compose lu, services présents, image Spark commune
+Syntaxe des scripts Python vérifiée
+Syntaxe shell vérifiée : scripts/init.sh
+Syntaxe shell vérifiée : scripts/upload.sh
+Syntaxe shell vérifiée : scripts/run_batch.sh

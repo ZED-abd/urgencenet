@@ -187,7 +187,7 @@ Les durées indiquent du temps de travail estimé. Toutes les cases restent à c
 
   **Risque** — interfaces prêtes avant les services. Attendre leur disponibilité avec une limite de temps et décrire aussi un topic déjà présent pour détecter une mauvaise configuration.
 
-- [ ] **J1-04 · Préparer les données synthétiques** — 45 min, après J1-01, en parallèle de J1-02 et J1-03, §2.1.
+- [x] **J1-04 · Préparer les données synthétiques** — 45 min, après J1-01, en parallèle de J1-02 et J1-03, §2.1.
 
   Copier le générateur et le référentiel fournis s’ils existent. À défaut, reconstruire `data/producer.py` et `data/facilities.json` à graine fixe et documenter la provenance. Vérifier les 40 établissements, les identifiants, villes, types, groupes et lits. Tester le cycle d’un passage, les champs conditionnels, les priorités, les pics horaires, le délai injecté et les duplications. 
 
@@ -207,7 +207,7 @@ Les durées indiquent du temps de travail estimé. Toutes les cases restent à c
 
   **Risque** — référentiel visible sur Jupyter seul. Toujours lire depuis un URI accessible au cluster.
 
-- [ ] **J1-06 · Produire les résultats RDD** — 35 min, après J1-05, §3.2.2-1 à 3.2.2-7.
+- [x] **J1-06 · Produire les résultats RDD** — 35 min, après J1-05, §3.2.2-1 à 3.2.2-7.
 
   Dans `02_rdd.ipynb`, lire l’objet avec `sc.textFile`, appliquer `map(json.loads)`, compter les lignes, dédupliquer par `(visit_id,status)` et compter les clés. Pour le RDD, construire les paires clé–événement puis utiliser `reduceByKey` pour retenir une copie après le contrôle des conflits. Sur cette même base, filtrer `CARE_STARTED`, compter par ville avec `map/reduceByKey`, puis réduire les couples (somme des minutes, nombre) et calculer les moyennes. Sur `TRIAGED`, compter les passages par priorité. Pour les établissements, réduire les effectifs puis sélectionner les cinq premiers avec `takeOrdered`, par nombre décroissant et identifiant croissant. Afficher `toDebugString()` et distinguer les transformations différées des actions. 
 
@@ -227,7 +227,7 @@ Les durées indiquent du temps de travail estimé. Toutes les cases restent à c
 
   **Risque** — l’UI disparaît à l’arrêt du noyau. Capturer avant l’arrêt ou utiliser les journaux persistants avec le History Server.
 
-- [ ] **J1-08 · Vérifier DataFrame, SQL et enrichissement** — 35 min, après J1-06 et avec les mêmes conditions de mesure que J1-07, §3.3.2-1 à 3.3.2-3.
+- [x] **J1-08 · Vérifier DataFrame, SQL et enrichissement** — 35 min, après J1-06 et avec les mêmes conditions de mesure que J1-07, §3.3.2-1 à 3.3.2-3.
 
   Dans `03_dataframes.ipynb`, définir deux `StructType`, lire les deux JSON ligne par ligne et typer `event_time` en UTC. Construire dès cette étape la base `dropDuplicates(["visit_id","status"])`. Sur `CARE_STARTED`, calculer effectif, somme et moyenne par ville avec `groupBy().agg()`, puis via `createOrReplaceTempView` et `spark.sql`. Comparer les clés, effectifs et sommes entières avec le RDD avant tout arrondi. Vérifier le même SHA-256 de l’historique pour RDD, DF et SQL. Mesurer la même action sur le même jeu dédoublonné dans les mêmes conditions de cache, conserver les trois temps et leur médiane par API. Vérifier l’unicité de `facility_id` dans le référentiel et lister les identifiants inconnus par `left_anti`. Faire une jointure gauche avec `broadcast(facilities)` sur `facility_id` pour conserver chaque événement. Compter les prises en charge avant/après jointure, puis agréger par type et ville. Isoler le type inconnu si la référence manque. Refaire aussi les comptages par priorité et le top cinq dans les deux API structurées. Trier par les mêmes clés et contrôler chaque valeur. 
 
@@ -237,7 +237,7 @@ Les durées indiquent du temps de travail estimé. Toutes les cases restent à c
 
   **Risque** — deux colonnes `city` ambiguës. Sélectionner explicitement la ville et contrôler sa cohérence entre les sources.
 
-- [ ] **J1-09 · Comparer les classes d’attente** — 25 min, après J1-08, §3.3.2-4.
+- [x] **J1-09 · Comparer les classes d’attente** — 25 min, après J1-08, §3.3.2-4.
 
   Créer `wait_band(wait_minutes)` comme UDF Python, puis la même expression en `when/otherwise`. Vérifier respectivement court, moyen, moyen et long pour 14, 15, 45 et 46 minutes. Préserver NULL pour une attente inconnue. Sur la même entrée de prises en charge, forcer l’évaluation de la bande par `groupBy("wait_band").count().collect()`. Alterner les variantes après échauffement, effectuer trois mesures par variante et prendre la médiane. 
 
