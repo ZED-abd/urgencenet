@@ -21,3 +21,4 @@
 | Le petit lanceur Java n’a pas identifié l’installation Scala au premier essai | Le script Windows d’origine fournit une variable que le lanceur simplifié doit fixer. | Détection de la version binaire Scala à partir du JAR spark-core installé. Notebook 01 et RDD exécutés après diagnostic. |
 | Hadoop indiquait « No FileSystem for scheme C » au démarrage du rapport de jobs | Le chemin des journaux d’événements avait été normalisé en chemin Windows comme les sources. | Rétablir une URI file pour le paramètre des journaux. |
 | Avertissement Arrow en mode local | Pandas ou PyArrow absent pour l’optimisation de l’UDF de Spark 4.2. | L’UDF Python standard a été utilisée. Le résultat a été comparé à l’expression native. |
+| Le PDF archivé différait du fichier rendu | Git a converti ses fins de ligne. | Déclarer les PDF binaires, recréer le ZIP et comparer les octets. |
