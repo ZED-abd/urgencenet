@@ -2,7 +2,7 @@
 
 | Symptôme ou écart | Cause observée | Traitement et conséquence |
 |---|---|---|
-| Le plan est absent de la nouvelle racine | Le dossier actif a changé depuis la rédaction. | Copier la version livrée dans `urgencenet/PLAN_EXECUTION.md` et y suivre les cases. Le PDF reste dans le répertoire source. |
+| Le plan est absent de la nouvelle racine | Le dossier actif a changé depuis la rédaction. | La copie de suivi du plan a été conservée dans les archives de travail. L’énoncé PDF est dans le répertoire source. |
 | Les légendes de la page 5 sont décalées dans le texte extrait | L’extraction linéaire perd l’alignement graphique du tableau. | Lecture de la page rendue et vérification avec les §§3.2.1 et 3.3.2. Bronze batch et Silver batch suivent ces chemins. |
 | Le PDF mentionne un générateur fourni | Le dossier UrgenceNet contient le PDF seul. | Générateur reconstruit pour le jalon et référentiel synthétique repris du brouillon de préparation. Validation indépendante et régénération à empreinte égale. |
 | Docker, Compose et accès aux ressources CIM indisponibles | Exécutables Docker absents. L’accès CIM échoue dans le terminal. | Code du cluster livré. Mémoire relevée par l’API Windows GlobalMemoryStatusEx. |

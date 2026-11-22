@@ -4,7 +4,7 @@ __pycache__/
 .local-jupyter/
 outputs/*.log
 hs_err_pid*.log
-outputs/silver-local/
+outputs/silver-local/**/*.crc
 outputs/spark-events-local/
 outputs/enonce.txt
 

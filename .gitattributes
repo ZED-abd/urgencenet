@@ -4,3 +4,4 @@ Dockerfile* text eol=lf
 *.audit.csv -text
 
 *.pdf binary
+*.parquet binary

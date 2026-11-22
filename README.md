@@ -39,7 +39,7 @@ Ouvrir Jupyter sur `http://localhost:8888/`, le Master sur `http://localhost:808
 
 ## Contrôles reproductibles sur ce poste
 
-Les résultats de Spark local sont écrits dans `outputs/local-spark/`. Le cluster écrit ses propres preuves dans `outputs/`. Les notebooks exécutés en dernier affichent les sorties du mode utilisé. Pour exécuter la variante locale sur ce poste, utiliser le Spark déjà installé dans `C:\Spark` et le Python natif Windows avec Jupyter, puis lancer dans PowerShell.
+Les preuves de Spark local sont dans `outputs/local-spark/`. Le Parquet relu en local, partitionné par ville, est livré dans `outputs/silver-local/`. Le cluster écrit ses propres preuves dans `outputs/`. Les notebooks exécutés en dernier affichent les sorties du mode utilisé. Pour exécuter la variante locale sur ce poste, utiliser le Spark déjà installé dans `C:\Spark` et le Python natif Windows avec Jupyter, puis lancer dans PowerShell.
 
 ```powershell
 python data/producer.py --mode file --n 50000

@@ -1,4 +1,0 @@
-library/spark:3.5.6-scala2.12-java17-python3-ubuntu HTTP 200 sha256:5040bcc785d7b0935040fde279add3091eaaa1fe1a122745dd1ec545e67d834b
-apache/kafka:3.9.1 HTTP 200 sha256:4ceccc577f03f51f6af8dbfda55194d0d892f4fa7913ffbded567ce3895622ed
-minio/minio:RELEASE.2025-04-22T22-12-26Z HTTP Error 401: Unauthorized
-minio/mc:RELEASE.2025-04-16T18-13-26Z HTTP Error 401: Unauthorized
