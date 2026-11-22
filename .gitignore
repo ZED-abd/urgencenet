@@ -1,0 +1,10 @@
+.env
+__pycache__/
+.ipynb_checkpoints/
+.local-jupyter/
+outputs/*.log
+hs_err_pid*.log
+outputs/silver-local/
+outputs/spark-events-local/
+outputs/enonce.txt
+

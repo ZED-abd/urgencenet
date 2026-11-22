@@ -1,0 +1,18 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+
+[Stage 0:>                                                          (0 + 2) / 2]
+
+                                                                                
+4.2.0 4.2.0 (3, 13) [(3, 13), (3, 13)]
+Erreur : le processus de PID 54020 (processus enfant de PID 50276) n’a pas été arrêté.
+Raison : Il n’existe aucune instance en cours de cette tâche.
+
+Erreur : le processus de PID 50276 (processus enfant de PID 34104) n’a pas été arrêté.
+Raison : L’opération tentée n’est pas prise en charge.
+
+Erreur : le processus de PID 34104 (processus enfant de PID 12408) n’a pas été arrêté.
+Raison : L’opération tentée n’est pas prise en charge.
+
