@@ -1,0 +1,618 @@
+50000 événements écrits dans /projet/data/officiel/urgences_history.jsonl
+  période couverte : 2026-11-09T00:01:13Z -> 2026-11-15T21:42:56Z
+  statuts : {'ARRIVED': 12697, 'TRIAGED': 12751, 'CARE_STARTED': 12380, 'DISCHARGED': 11581, 'TRANSFERRED': 591}
+  passages : 12477  (en retard : 2427, doublons : 997)
+`/projet/data/officiel/urgences_history.jsonl` -> `local/lake/bronze/history/officiel/urgences_history.jsonl`
+┌───────────┬─────────────┬──────────┬─────────────┐
+│ Total     │ Transferred │ Duration │ Speed       │
+│ 12.70 MiB │ 12.70 MiB   │ 00m00s   │ 49.00 MiB/s │
+└───────────┴─────────────┴──────────┴─────────────┘
+:: loading settings :: file = /projet/scripts/ivysettings.xml
+:: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /ivy/cache
+The jars for the packages stored in: /ivy/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+com.amazonaws#aws-java-sdk-s3 added as a dependency
+com.amazonaws#aws-java-sdk-sts added as a dependency
+com.amazonaws#aws-java-sdk-dynamodb added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-59d3802c-ff6f-4ce3-b290-269650a6066f;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in maven-central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in maven-central
+	found com.amazonaws#aws-java-sdk-s3;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-kms;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-core;1.12.262 in maven-central
+	found commons-logging#commons-logging;1.1.3 in maven-central
+	found commons-codec#commons-codec;1.15 in maven-central
+	found org.apache.httpcomponents#httpclient;4.5.13 in maven-central
+	found org.apache.httpcomponents#httpcore;4.4.13 in maven-central
+	found software.amazon.ion#ion-java;1.0.2 in maven-central
+	found com.fasterxml.jackson.core#jackson-databind;2.12.6.1 in maven-central
+	found com.fasterxml.jackson.core#jackson-annotations;2.12.6 in maven-central
+	found com.fasterxml.jackson.core#jackson-core;2.12.6 in maven-central
+	found com.fasterxml.jackson.dataformat#jackson-dataformat-cbor;2.12.6 in maven-central
+	found joda-time#joda-time;2.8.1 in maven-central
+	found com.amazonaws#jmespath-java;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-sts;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-dynamodb;1.12.262 in maven-central
+:: resolution report :: resolve 803ms :: artifacts dl 28ms
+	:: evicted modules:
+	commons-logging#commons-logging;1.2 by [commons-logging#commons-logging;1.1.3] in [default]
+	commons-codec#commons-codec;1.11 by [commons-codec#commons-codec;1.15] in [default]
+	com.fasterxml.jackson.core#jackson-databind;2.12.6 by [com.fasterxml.jackson.core#jackson-databind;2.12.6.1] in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   21  |   0   |   0   |   3   ||   18  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-59d3802c-ff6f-4ce3-b290-269650a6066f
+	confs: [default]
+	0 artifacts copied, 18 already retrieved (0kB/20ms)
+26/11/30 15:22:45 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/30 15:22:50 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+
+[Stage 0:>                                                          (0 + 2) / 2]
+
+[Stage 0:=============================>                             (1 + 1) / 2]
+
+[Stage 2:>                                                          (0 + 2) / 2]
+
+[Stage 2:=============================>                             (1 + 1) / 2]
+
+                                                                                
+{"historique": 50000, "silver": 49011}
+:: loading settings :: file = /projet/scripts/ivysettings.xml
+:: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /ivy/cache
+The jars for the packages stored in: /ivy/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+com.amazonaws#aws-java-sdk-s3 added as a dependency
+com.amazonaws#aws-java-sdk-sts added as a dependency
+com.amazonaws#aws-java-sdk-dynamodb added as a dependency
+io.graphframes#graphframes-spark3_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-5706fc3e-16b0-48ce-b4a9-bb6b7a4469da;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in maven-central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in maven-central
+	found com.amazonaws#aws-java-sdk-s3;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-kms;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-core;1.12.262 in maven-central
+	found commons-logging#commons-logging;1.1.3 in maven-central
+	found commons-codec#commons-codec;1.15 in maven-central
+	found org.apache.httpcomponents#httpclient;4.5.13 in maven-central
+	found org.apache.httpcomponents#httpcore;4.4.13 in maven-central
+	found software.amazon.ion#ion-java;1.0.2 in maven-central
+	found com.fasterxml.jackson.core#jackson-databind;2.12.6.1 in maven-central
+	found com.fasterxml.jackson.core#jackson-annotations;2.12.6 in maven-central
+	found com.fasterxml.jackson.core#jackson-core;2.12.6 in maven-central
+	found com.fasterxml.jackson.dataformat#jackson-dataformat-cbor;2.12.6 in maven-central
+	found joda-time#joda-time;2.8.1 in maven-central
+	found com.amazonaws#jmespath-java;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-sts;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-dynamodb;1.12.262 in maven-central
+	found io.graphframes#graphframes-spark3_2.12;0.12.3 in maven-central
+	found io.graphframes#graphframes-graphx-spark3_2.12;0.12.3 in maven-central
+	found org.apache.datasketches#datasketches-java;6.2.0 in maven-central
+	found org.apache.datasketches#datasketches-memory;3.0.2 in maven-central
+:: resolution report :: resolve 868ms :: artifacts dl 33ms
+	:: evicted modules:
+	commons-logging#commons-logging;1.2 by [commons-logging#commons-logging;1.1.3] in [default]
+	commons-codec#commons-codec;1.11 by [commons-codec#commons-codec;1.15] in [default]
+	com.fasterxml.jackson.core#jackson-databind;2.12.6 by [com.fasterxml.jackson.core#jackson-databind;2.12.6.1] in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   25  |   0   |   0   |   3   ||   22  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-5706fc3e-16b0-48ce-b4a9-bb6b7a4469da
+	confs: [default]
+	0 artifacts copied, 22 already retrieved (0kB/20ms)
+26/11/30 15:23:18 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/30 15:23:24 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+
+[Stage 0:>                                                          (0 + 1) / 1]
+
+                                                                                
+
+[Stage 1:>                                                          (0 + 1) / 1]
+
+[Stage 1:>                  (0 + 1) / 1][Stage 2:>                  (0 + 1) / 1]
+
+[Stage 1:>                                                          (0 + 1) / 1]
+
+                                                                                
+
+[Stage 1:>                                                          (0 + 1) / 1]
+
+[Stage 1:>    (0 + 1) / 1][Stage 4:>    (0 + 1) / 2][Stage 5:>    (0 + 0) / 2]
+
+[Stage 4:>                  (0 + 2) / 2][Stage 5:>                  (0 + 0) / 2]
+
+[Stage 4:=========>         (1 + 1) / 2][Stage 5:>                  (0 + 1) / 2]
+
+[Stage 4:=========>         (1 + 1) / 2][Stage 5:=========>         (1 + 1) / 2]
+
+[Stage 4:=============================>                             (1 + 1) / 2]
+
+[Stage 6:>                                                          (0 + 2) / 5]
+
+[Stage 6:===========>                                               (1 + 2) / 5]
+
+[Stage 6:=======================>                                   (2 + 2) / 5]
+
+[Stage 6:===================================>                       (3 + 2) / 5]
+
+[Stage 6:===============================================>           (4 + 1) / 5]
+
+[Stage 8:>                                                          (0 + 2) / 4]
+
+[Stage 8:==============>                                            (1 + 2) / 4]
+
+[Stage 8:============================================>              (3 + 1) / 4]
+
+[Stage 10:>                                                         (0 + 2) / 4]
+
+[Stage 10:==============>                                           (1 + 2) / 4]
+
+[Stage 10:===========================================>              (3 + 1) / 4]
+
+                                                                                
+
+[Stage 25:===>(3 + 1) / 4][Stage 26:>   (0 + 1) / 4][Stage 27:>   (0 + 0) / 4]
+
+[Stage 26:===>(3 + 1) / 4][Stage 27:>   (0 + 2) / 4][Stage 29:>   (0 + 0) / 4]
+
+[Stage 29:>                                                         (0 + 2) / 4]
+
+[Stage 30:===========================================>              (3 + 1) / 4]
+
+                                                                                
+26/11/30 15:23:52 WARN DAGScheduler: Broadcasting large task binary with size 3.1 MiB
+26/11/30 15:23:53 WARN DAGScheduler: Broadcasting large task binary with size 3.1 MiB
+
+[Stage 35:=============================>                            (2 + 2) / 4]
+26/11/30 15:23:53 WARN DAGScheduler: Broadcasting large task binary with size 3.1 MiB
+
+[Stage 36:==============>                                           (1 + 2) / 4]
+26/11/30 15:23:53 WARN DAGScheduler: Broadcasting large task binary with size 3.1 MiB
+
+[Stage 36:====>             (1 + 2) / 4][Stage 37:>                 (0 + 0) / 4]
+
+[Stage 37:==============>                                           (1 + 2) / 4]
+26/11/30 15:23:54 WARN DAGScheduler: Broadcasting large task binary with size 2.1 MiB
+
+[Stage 37:=========>        (2 + 1) / 4][Stage 38:>                 (0 + 1) / 4]
+26/11/30 15:23:54 WARN DAGScheduler: Broadcasting large task binary with size 2.1 MiB
+
+[Stage 38:>                                                         (0 + 2) / 4]
+
+[Stage 38:=========>        (2 + 1) / 4][Stage 40:>                 (0 + 1) / 1]
+26/11/30 15:23:54 WARN DAGScheduler: Broadcasting large task binary with size 2.1 MiB
+
+[Stage 38:=========>        (2 + 1) / 4][Stage 42:>                 (0 + 1) / 1]
+
+                                                                                
+26/11/30 15:23:55 WARN DAGScheduler: Broadcasting large task binary with size 2.1 MiB
+
+[Stage 47:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 50:===========================================>              (3 + 1) / 4]
+
+                                                                                
+{"graphframes_degres_secondes": 13.219, "spark": "3.5.6"}
+
+[Stage 59:>                                                         (0 + 2) / 4]
+
+[Stage 59:>                                                         (0 + 3) / 4]
+
+[Stage 59:=============================>                            (2 + 2) / 4]
+
+[Stage 59:===========================================>              (3 + 1) / 4]
+
+                                                                                
+Export vertices
+
+[Stage 65:===========>                                             (2 + 2) / 10]
+
+[Stage 65:======================>                                  (4 + 2) / 10]
+
+[Stage 65:==================================>                      (6 + 2) / 10]
+
+[Stage 67:>                                                        (0 + 2) / 10]
+
+[Stage 67:===========>                                             (2 + 2) / 10]
+
+[Stage 67:=================>                                       (3 + 2) / 10]
+
+[Stage 67:======================>                                  (4 + 2) / 10]
+
+[Stage 67:============================>                            (5 + 2) / 10]
+
+[Stage 67:=======================================>                 (7 + 2) / 10]
+
+[Stage 67:===================================================>     (9 + 1) / 10]
+
+                                                                                
+Export edges
+
+[Stage 69:=============================>                            (2 + 2) / 4]
+
+[Stage 69:===========================================>              (3 + 1) / 4]
+
+                                                                                
+Export weighted_edges
+
+[Stage 72:>                                                         (0 + 2) / 4]
+
+[Stage 72:=============================>                            (2 + 1) / 4]
+
+[Stage 72:===========================================>              (3 + 1) / 4]
+
+                                                                                
+Export graphframes_degrees
+
+[Stage 80:=======================================>                 (7 + 2) / 10]
+
+[Stage 81:=============================================>           (8 + 2) / 10]
+
+                                                                                
+Export motif_chaines
+Export motif_boucles
+Export motif_multi_admissions
+Export alertes_patients
+
+[Stage 121:>                                                        (0 + 1) / 1]
+
+                                                                                
+Export alertes_reception
+Export alertes_inter_groupes
+Export qualite_transferts
+Export audit_transferts
+Export synthese_transferts
+Export synthese_sommets
+Export synthese_aretes
+synthese_sommets
++-----------+-----+--------------+
+|vertex_type|count|hospital_group|
++-----------+-----+--------------+
+|PATIENT    |2816 |GHT-Atlantique|
+|FACILITY   |14   |GHT-Atlantique|
+|DEPARTMENT |65   |GHT-Atlantique|
+|FACILITY   |16   |GHT-Nord      |
+|DEPARTMENT |77   |GHT-Nord      |
+|PATIENT    |2959 |GHT-Nord      |
+|FACILITY   |10   |GHT-Sud       |
+|PATIENT    |1812 |GHT-Sud       |
+|DEPARTMENT |48   |GHT-Sud       |
++-----------+-----+--------------+
+
+synthese_aretes
++--------------+-----+--------------+
+|edge_type     |count|hospital_group|
++--------------+-----+--------------+
+|ADMITTED_AT   |4667 |GHT-Atlantique|
+|TREATED_IN    |4524 |GHT-Atlantique|
+|HAS_DEPARTMENT|65   |GHT-Atlantique|
+|TRANSFERRED_TO|218  |GHT-Atlantique|
+|HAS_DEPARTMENT|77   |GHT-Nord      |
+|ADMITTED_AT   |4854 |GHT-Nord      |
+|TREATED_IN    |4739 |GHT-Nord      |
+|TRANSFERRED_TO|204  |GHT-Nord      |
+|ADMITTED_AT   |2956 |GHT-Sud       |
+|TREATED_IN    |2882 |GHT-Sud       |
+|HAS_DEPARTMENT|48   |GHT-Sud       |
+|TRANSFERRED_TO|143  |GHT-Sud       |
++--------------+-----+--------------+
+
+synthese_transferts
++--------------------+-----+--------------+
+|decision            |count|hospital_group|
++--------------------+-----+--------------+
+|intra_groupe        |200  |GHT-Atlantique|
+|destination_inconnue|1    |GHT-Atlantique|
+|auto_transfert      |2    |GHT-Atlantique|
+|inter_groupe_chu    |18   |GHT-Atlantique|
+|auto_transfert      |1    |GHT-Nord      |
+|destination_inconnue|2    |GHT-Nord      |
+|inter_groupe_chu    |13   |GHT-Nord      |
+|intra_groupe        |191  |GHT-Nord      |
+|inter_groupe_non_chu|10   |GHT-Nord      |
+|intra_groupe        |129  |GHT-Sud       |
+|inter_groupe_chu    |14   |GHT-Sud       |
+|destination_inconnue|1    |GHT-Sud       |
++--------------------+-----+--------------+
+
+motif_boucles
++----------+-------+-----+-----------+---------+---------+-------------------+-------------------+--------------+
+|patient_id|origine|etape|destination|visit_1  |visit_2  |event_time_1       |event_time_2       |hospital_group|
++----------+-------+-----+-----------+---------+---------+-------------------+-------------------+--------------+
+|P-17645   |F-014  |F-005|F-014      |V-0006624|V-0006870|2026-11-12 19:47:54|2026-11-12 21:13:54|GHT-Atlantique|
+|P-03385   |F-005  |F-014|F-005      |V-0009689|V-0009927|2026-11-14 13:38:52|2026-11-14 15:57:38|GHT-Atlantique|
+|P-16713   |F-014  |F-005|F-014      |V-0004035|V-0004262|2026-11-11 11:40:03|2026-11-11 13:45:45|GHT-Atlantique|
+|P-05897   |F-005  |F-001|F-005      |V-0001123|V-0001621|2026-11-09 20:34:14|2026-11-10 00:37:13|GHT-Atlantique|
+|P-03385   |F-014  |F-005|F-014      |V-0009473|V-0009689|2026-11-14 11:25:19|2026-11-14 13:38:52|GHT-Atlantique|
+|P-14435   |F-013  |F-001|F-013      |V-0003740|V-0003770|2026-11-11 04:37:56|2026-11-11 06:33:29|GHT-Atlantique|
+|P-10107   |F-013  |F-001|F-013      |V-0008009|V-0008230|2026-11-13 15:04:26|2026-11-13 17:40:01|GHT-Atlantique|
+|P-14656   |F-014  |F-001|F-014      |V-0011205|V-0011446|2026-11-15 10:49:32|2026-11-15 14:30:33|GHT-Atlantique|
+|P-09836   |F-014  |F-005|F-014      |V-0000818|V-0001182|2026-11-09 16:52:31|2026-11-09 19:37:49|GHT-Atlantique|
+|P-15713   |F-005  |F-014|F-005      |V-0008338|V-0008596|2026-11-13 18:08:36|2026-11-13 21:27:18|GHT-Atlantique|
+|P-15816   |F-014  |F-005|F-014      |V-0010877|V-0010938|2026-11-15 04:30:54|2026-11-15 06:18:07|GHT-Atlantique|
+|P-00521   |F-014  |F-005|F-014      |V-0002443|V-0002679|2026-11-10 13:16:00|2026-11-10 15:19:48|GHT-Atlantique|
+|P-18066   |F-010  |F-001|F-010      |V-0004323|V-0004572|2026-11-11 14:38:35|2026-11-11 16:23:22|GHT-Atlantique|
+|P-04264   |F-014  |F-005|F-014      |V-0005205|V-0005313|2026-11-11 22:25:07|2026-11-11 23:45:31|GHT-Atlantique|
+|P-16724   |F-004  |F-001|F-004      |V-0006845|V-0007152|2026-11-12 22:44:11|2026-11-13 05:04:31|GHT-Atlantique|
+|P-15713   |F-014  |F-005|F-014      |V-0008005|V-0008338|2026-11-13 16:13:58|2026-11-13 18:08:36|GHT-Atlantique|
+|P-18424   |F-016  |F-015|F-016      |V-0000538|V-0000961|2026-11-09 14:42:37|2026-11-09 19:35:53|GHT-Nord      |
+|P-17209   |F-023  |F-015|F-023      |V-0003383|V-0003665|2026-11-10 23:53:15|2026-11-11 03:09:26|GHT-Nord      |
+|P-06317   |F-019  |F-015|F-019      |V-0001258|V-0001552|2026-11-09 19:54:18|2026-11-10 00:49:43|GHT-Nord      |
+|P-06209   |F-024  |F-015|F-024      |V-0005139|V-0005541|2026-11-12 02:20:53|2026-11-12 08:07:17|GHT-Nord      |
++----------+-------+-----+-----------+---------+---------+-------------------+-------------------+--------------+
+only showing top 20 rows
+
+alertes_inter_groupes
++-----+-----+---------+----------+-------------------+----------------+--------------+--------------------+--------------+
+|dst  |src  |visit_id |patient_id|event_time         |dst_type        |dst_group     |decision            |hospital_group|
++-----+-----+---------+----------+-------------------+----------------+--------------+--------------------+--------------+
+|F-010|F-015|V-0002963|P-17645   |2026-11-10 19:02:57|CENTRE_SANTE    |GHT-Atlantique|inter_groupe_non_chu|GHT-Nord      |
+|F-014|F-015|V-0009002|P-00422   |2026-11-14 03:48:33|HOPITAL_REGIONAL|GHT-Atlantique|inter_groupe_non_chu|GHT-Nord      |
+|F-013|F-026|V-0005545|P-07592   |2026-11-12 11:45:21|HOPITAL_REGIONAL|GHT-Atlantique|inter_groupe_non_chu|GHT-Nord      |
+|F-013|F-026|V-0006953|P-14267   |2026-11-12 23:07:11|HOPITAL_REGIONAL|GHT-Atlantique|inter_groupe_non_chu|GHT-Nord      |
+|F-013|F-026|V-0008298|P-13572   |2026-11-13 19:20:04|HOPITAL_REGIONAL|GHT-Atlantique|inter_groupe_non_chu|GHT-Nord      |
+|F-013|F-026|V-0009983|P-04502   |2026-11-14 17:12:43|HOPITAL_REGIONAL|GHT-Atlantique|inter_groupe_non_chu|GHT-Nord      |
+|F-013|F-026|V-0011473|P-12924   |2026-11-15 13:55:41|HOPITAL_REGIONAL|GHT-Atlantique|inter_groupe_non_chu|GHT-Nord      |
+|F-013|F-026|V-0000434|P-13808   |2026-11-09 13:15:07|HOPITAL_REGIONAL|GHT-Atlantique|inter_groupe_non_chu|GHT-Nord      |
+|F-013|F-026|V-0001884|P-10665   |2026-11-10 05:36:52|HOPITAL_REGIONAL|GHT-Atlantique|inter_groupe_non_chu|GHT-Nord      |
+|F-013|F-026|V-0003689|P-13479   |2026-11-11 04:00:20|HOPITAL_REGIONAL|GHT-Atlantique|inter_groupe_non_chu|GHT-Nord      |
++-----+-----+---------+----------+-------------------+----------------+--------------+--------------------+--------------+
+
+:: loading settings :: file = /projet/scripts/ivysettings.xml
+:: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /ivy/cache
+The jars for the packages stored in: /ivy/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+com.amazonaws#aws-java-sdk-s3 added as a dependency
+com.amazonaws#aws-java-sdk-sts added as a dependency
+com.amazonaws#aws-java-sdk-dynamodb added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-03012dc9-802b-4af5-af32-479bdee15a2d;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in maven-central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in maven-central
+	found com.amazonaws#aws-java-sdk-s3;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-kms;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-core;1.12.262 in maven-central
+	found commons-logging#commons-logging;1.1.3 in maven-central
+	found commons-codec#commons-codec;1.15 in maven-central
+	found org.apache.httpcomponents#httpclient;4.5.13 in maven-central
+	found org.apache.httpcomponents#httpcore;4.4.13 in maven-central
+	found software.amazon.ion#ion-java;1.0.2 in maven-central
+	found com.fasterxml.jackson.core#jackson-databind;2.12.6.1 in maven-central
+	found com.fasterxml.jackson.core#jackson-annotations;2.12.6 in maven-central
+	found com.fasterxml.jackson.core#jackson-core;2.12.6 in maven-central
+	found com.fasterxml.jackson.dataformat#jackson-dataformat-cbor;2.12.6 in maven-central
+	found joda-time#joda-time;2.8.1 in maven-central
+	found com.amazonaws#jmespath-java;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-sts;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-dynamodb;1.12.262 in maven-central
+:: resolution report :: resolve 715ms :: artifacts dl 24ms
+	:: evicted modules:
+	commons-logging#commons-logging;1.2 by [commons-logging#commons-logging;1.1.3] in [default]
+	commons-codec#commons-codec;1.11 by [commons-codec#commons-codec;1.15] in [default]
+	com.fasterxml.jackson.core#jackson-databind;2.12.6 by [com.fasterxml.jackson.core#jackson-databind;2.12.6.1] in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   21  |   0   |   0   |   3   ||   18  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-03012dc9-802b-4af5-af32-479bdee15a2d
+	confs: [default]
+	0 artifacts copied, 18 already retrieved (0kB/19ms)
+26/11/30 15:24:58 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/30 15:24:59 INFO SparkContext: Running Spark version 3.5.6
+26/11/30 15:24:59 INFO SparkContext: OS info Linux, 6.18.33.2-microsoft-standard-WSL2, amd64
+26/11/30 15:24:59 INFO SparkContext: Java version 17.0.16
+26/11/30 15:24:59 INFO ResourceUtils: ==============================================================
+26/11/30 15:24:59 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/30 15:24:59 INFO ResourceUtils: ==============================================================
+26/11/30 15:24:59 INFO SparkContext: Submitted application: UrgenceNet-06-GraphX
+26/11/30 15:24:59 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 512, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/30 15:24:59 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
+26/11/30 15:24:59 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/30 15:24:59 INFO SecurityManager: Changing view acls to: root
+26/11/30 15:24:59 INFO SecurityManager: Changing modify acls to: root
+26/11/30 15:24:59 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 15:24:59 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 15:24:59 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/11/30 15:24:59 INFO Utils: Successfully started service 'sparkDriver' on port 42277.
+26/11/30 15:24:59 INFO SparkEnv: Registering MapOutputTracker
+26/11/30 15:24:59 INFO SparkEnv: Registering BlockManagerMaster
+26/11/30 15:24:59 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/30 15:24:59 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/30 15:24:59 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/30 15:24:59 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-7bca2f58-9637-4f09-9db7-f5cb061775b5
+26/11/30 15:25:00 INFO MemoryStore: MemoryStore started with capacity 280.8 MiB
+26/11/30 15:25:00 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/30 15:25:00 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/30 15:25:00 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar at spark://jupyter:42277/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/com.amazonaws_aws-java-sdk-s3-1.12.262.jar at spark://jupyter:42277/jars/com.amazonaws_aws-java-sdk-s3-1.12.262.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/com.amazonaws_aws-java-sdk-sts-1.12.262.jar at spark://jupyter:42277/jars/com.amazonaws_aws-java-sdk-sts-1.12.262.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/com.amazonaws_aws-java-sdk-dynamodb-1.12.262.jar at spark://jupyter:42277/jars/com.amazonaws_aws-java-sdk-dynamodb-1.12.262.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar at spark://jupyter:42277/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/com.amazonaws_aws-java-sdk-kms-1.12.262.jar at spark://jupyter:42277/jars/com.amazonaws_aws-java-sdk-kms-1.12.262.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/com.amazonaws_aws-java-sdk-core-1.12.262.jar at spark://jupyter:42277/jars/com.amazonaws_aws-java-sdk-core-1.12.262.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/com.amazonaws_jmespath-java-1.12.262.jar at spark://jupyter:42277/jars/com.amazonaws_jmespath-java-1.12.262.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/commons-logging_commons-logging-1.1.3.jar at spark://jupyter:42277/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/commons-codec_commons-codec-1.15.jar at spark://jupyter:42277/jars/commons-codec_commons-codec-1.15.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/org.apache.httpcomponents_httpclient-4.5.13.jar at spark://jupyter:42277/jars/org.apache.httpcomponents_httpclient-4.5.13.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/software.amazon.ion_ion-java-1.0.2.jar at spark://jupyter:42277/jars/software.amazon.ion_ion-java-1.0.2.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/com.fasterxml.jackson.core_jackson-databind-2.12.6.1.jar at spark://jupyter:42277/jars/com.fasterxml.jackson.core_jackson-databind-2.12.6.1.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/com.fasterxml.jackson.dataformat_jackson-dataformat-cbor-2.12.6.jar at spark://jupyter:42277/jars/com.fasterxml.jackson.dataformat_jackson-dataformat-cbor-2.12.6.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/joda-time_joda-time-2.8.1.jar at spark://jupyter:42277/jars/joda-time_joda-time-2.8.1.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/org.apache.httpcomponents_httpcore-4.4.13.jar at spark://jupyter:42277/jars/org.apache.httpcomponents_httpcore-4.4.13.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/com.fasterxml.jackson.core_jackson-annotations-2.12.6.jar at spark://jupyter:42277/jars/com.fasterxml.jackson.core_jackson-annotations-2.12.6.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:///ivy/jars/com.fasterxml.jackson.core_jackson-core-2.12.6.jar at spark://jupyter:42277/jars/com.fasterxml.jackson.core_jackson-core-2.12.6.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO SparkContext: Added JAR file:/tmp/tmp.FR7PVEvy9p/graphx-analysis.jar at spark://jupyter:42277/jars/graphx-analysis.jar with timestamp 1796052299225
+26/11/30 15:25:00 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/11/30 15:25:00 INFO TransportClientFactory: Successfully created connection to spark-master/172.22.0.4:7077 after 30 ms (0 ms spent in bootstraps)
+26/11/30 15:25:00 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261130152500-0010
+26/11/30 15:25:00 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261130152500-0010/0 on worker-20261130151036-172.22.0.7-37315 (172.22.0.7:37315) with 1 core(s)
+26/11/30 15:25:00 INFO StandaloneSchedulerBackend: Granted executor ID app-20261130152500-0010/0 on hostPort 172.22.0.7:37315 with 1 core(s), 512.0 MiB RAM
+26/11/30 15:25:00 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261130152500-0010/1 on worker-20261130151036-172.22.0.6-45333 (172.22.0.6:45333) with 1 core(s)
+26/11/30 15:25:00 INFO StandaloneSchedulerBackend: Granted executor ID app-20261130152500-0010/1 on hostPort 172.22.0.6:45333 with 1 core(s), 512.0 MiB RAM
+26/11/30 15:25:00 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 44109.
+26/11/30 15:25:00 INFO NettyBlockTransferService: Server created on jupyter 0.0.0.0:44109
+26/11/30 15:25:00 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/30 15:25:00 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, jupyter, 44109, None)
+26/11/30 15:25:00 INFO BlockManagerMasterEndpoint: Registering block manager jupyter:44109 with 280.8 MiB RAM, BlockManagerId(driver, jupyter, 44109, None)
+26/11/30 15:25:00 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, jupyter, 44109, None)
+26/11/30 15:25:00 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, jupyter, 44109, None)
+26/11/30 15:25:00 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261130152500-0010/0 is now RUNNING
+26/11/30 15:25:00 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261130152500-0010/1 is now RUNNING
+26/11/30 15:25:00 INFO SingleEventLogFileWriter: Logging events to file:/spark-events/app-20261130152500-0010.inprogress
+26/11/30 15:25:01 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/11/30 15:25:03 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+GraphX GHT-Atlantique degrés en 1.549 s
+GraphX GHT-Nord degrés en 0.375 s
+GraphX GHT-Sud degrés en 0.346 s
++--------------+-----+------+--------+---------+--------------------+--------------------+--------------+
+|hospital_group|id   |degree|inDegree|outDegree|component           |pagerank            |degree_seconds|
++--------------+-----+------+--------+---------+--------------------+--------------------+--------------+
+|GHT-Atlantique|F-001|18    |13      |5        |-9109563526003978918|0.3507095425476279  |1.548997518   |
+|GHT-Atlantique|F-013|11    |9       |2        |-9109563526003978918|0.14538546963486124 |1.548997518   |
+|GHT-Atlantique|F-014|8     |6       |2        |-9109563526003978918|0.12406658424109579 |1.548997518   |
+|GHT-Atlantique|F-005|5     |2       |3        |-9109563526003978918|0.10336195238835226 |1.548997518   |
+|GHT-Atlantique|F-010|7     |2       |5        |-9109563526003978918|0.0692846153879739  |1.548997518   |
+|GHT-Atlantique|F-004|7     |3       |4        |-9109563526003978918|0.06272806052595978 |1.548997518   |
+|GHT-Atlantique|F-012|10    |8       |2        |-9109563526003978918|0.05651579056070173 |1.548997518   |
+|GHT-Atlantique|F-007|5     |1       |4        |-9109563526003978918|0.01960075896948663 |1.548997518   |
+|GHT-Atlantique|F-003|4     |1       |3        |-9109563526003978918|0.014775797172511998|1.548997518   |
+|GHT-Atlantique|F-002|1     |0       |1        |-9109563526003978918|0.010714285714285714|1.548997518   |
+|GHT-Atlantique|F-006|2     |0       |2        |-9109563526003978918|0.010714285714285714|1.548997518   |
+|GHT-Atlantique|F-008|5     |0       |5        |-9109563526003978918|0.010714285714285714|1.548997518   |
+|GHT-Atlantique|F-009|3     |0       |3        |-9109563526003978918|0.010714285714285714|1.548997518   |
+|GHT-Atlantique|F-011|4     |0       |4        |-9109563526003978918|0.010714285714285714|1.548997518   |
+|GHT-Nord      |F-015|14    |9       |5        |-6401201840436119313|0.3224981605222728  |0.374691301   |
+|GHT-Nord      |F-024|10    |7       |3        |-6401201840436119313|0.27675735575449695 |0.374691301   |
+|GHT-Nord      |F-027|16    |13      |3        |-6401201840436119313|0.09712537035402384 |0.374691301   |
+|GHT-Nord      |F-025|8     |6       |2        |-6401201840436119313|0.061704731615301336|0.374691301   |
+|GHT-Nord      |F-016|10    |7       |3        |-6401201840436119313|0.04794273506827283 |0.374691301   |
+|GHT-Nord      |F-020|4     |2       |2        |-6401201840436119313|0.0284416815473941  |0.374691301   |
+|GHT-Nord      |F-019|5     |2       |3        |-6401201840436119313|0.028172785622934467|0.374691301   |
+|GHT-Nord      |F-023|5     |1       |4        |-6401201840436119313|0.027648129788682176|0.374691301   |
+|GHT-Nord      |F-028|5     |1       |4        |-6401201840436119313|0.02617982234912347 |0.374691301   |
+|GHT-Nord      |F-017|13    |8       |5        |-6401201840436119313|0.022969686456633144|0.374691301   |
+|GHT-Nord      |F-018|6     |1       |5        |-6401201840436119313|0.010523461531379272|0.374691301   |
+|GHT-Nord      |F-022|5     |1       |4        |-6401201840436119313|0.010523461531379272|0.374691301   |
+|GHT-Nord      |F-029|6     |1       |5        |-6401201840436119313|0.010493121032281168|0.374691301   |
+|GHT-Nord      |F-026|6     |1       |5        |-6401201840436119313|0.010269496825824936|0.374691301   |
+|GHT-Nord      |F-021|4     |0       |4        |-6401201840436119313|0.009375            |0.374691301   |
+|GHT-Nord      |F-030|3     |0       |3        |-6401201840436119313|0.009375            |0.374691301   |
+|GHT-Sud       |F-031|12    |9       |3        |-8019401032086856500|0.4237716558841674  |0.345709943   |
+|GHT-Sud       |F-033|8     |6       |2        |-8019401032086856500|0.21231037901903033 |0.345709943   |
+|GHT-Sud       |F-032|11    |9       |2        |-8019401032086856500|0.20736724269566237 |0.345709943   |
+|GHT-Sud       |F-037|4     |1       |3        |-8019401032086856500|0.06655072240113986 |0.345709943   |
+|GHT-Sud       |F-034|3     |0       |3        |-8019401032086856500|0.015               |0.345709943   |
+|GHT-Sud       |F-035|2     |0       |2        |-8019401032086856500|0.015               |0.345709943   |
+|GHT-Sud       |F-036|2     |0       |2        |-8019401032086856500|0.015               |0.345709943   |
+|GHT-Sud       |F-038|3     |0       |3        |-8019401032086856500|0.015               |0.345709943   |
+|GHT-Sud       |F-039|3     |0       |3        |-8019401032086856500|0.015               |0.345709943   |
+|GHT-Sud       |F-040|2     |0       |2        |-8019401032086856500|0.015               |0.345709943   |
++--------------+-----+------+--------+---------+--------------------+--------------------+--------------+
+
+:: loading settings :: file = /projet/scripts/ivysettings.xml
+:: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /ivy/cache
+The jars for the packages stored in: /ivy/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+com.amazonaws#aws-java-sdk-s3 added as a dependency
+com.amazonaws#aws-java-sdk-sts added as a dependency
+com.amazonaws#aws-java-sdk-dynamodb added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-ec03b743-ff11-4262-a2a3-505ddd1185e5;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in maven-central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in maven-central
+	found com.amazonaws#aws-java-sdk-s3;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-kms;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-core;1.12.262 in maven-central
+	found commons-logging#commons-logging;1.1.3 in maven-central
+	found commons-codec#commons-codec;1.15 in maven-central
+	found org.apache.httpcomponents#httpclient;4.5.13 in maven-central
+	found org.apache.httpcomponents#httpcore;4.4.13 in maven-central
+	found software.amazon.ion#ion-java;1.0.2 in maven-central
+	found com.fasterxml.jackson.core#jackson-databind;2.12.6.1 in maven-central
+	found com.fasterxml.jackson.core#jackson-annotations;2.12.6 in maven-central
+	found com.fasterxml.jackson.core#jackson-core;2.12.6 in maven-central
+	found com.fasterxml.jackson.dataformat#jackson-dataformat-cbor;2.12.6 in maven-central
+	found joda-time#joda-time;2.8.1 in maven-central
+	found com.amazonaws#jmespath-java;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-sts;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-dynamodb;1.12.262 in maven-central
+:: resolution report :: resolve 930ms :: artifacts dl 34ms
+	:: evicted modules:
+	commons-logging#commons-logging;1.2 by [commons-logging#commons-logging;1.1.3] in [default]
+	commons-codec#commons-codec;1.11 by [commons-codec#commons-codec;1.15] in [default]
+	com.fasterxml.jackson.core#jackson-databind;2.12.6 by [com.fasterxml.jackson.core#jackson-databind;2.12.6.1] in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   21  |   0   |   0   |   3   ||   18  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-ec03b743-ff11-4262-a2a3-505ddd1185e5
+	confs: [default]
+	0 artifacts copied, 18 already retrieved (0kB/18ms)
+26/11/30 15:26:02 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/30 15:26:09 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+
+[Stage 0:>                                                          (0 + 1) / 1]
+
+                                                                                
+
+[Stage 1:>                                                          (0 + 1) / 1]
+
+                                                                                
+
+[Stage 2:>                  (0 + 2) / 2][Stage 3:>                  (0 + 0) / 2]
+
+[Stage 3:>                                                          (0 + 2) / 2]
+
+[Stage 6:>                                                          (0 + 1) / 1]
+
+                                                                                
+
+[Stage 11:>                                                         (0 + 2) / 2]
+
+[Stage 11:>                 (0 + 2) / 2][Stage 12:>                 (0 + 0) / 2]
+
+[Stage 12:>                                                         (0 + 2) / 2]
+
+[Stage 12:=============================>                            (1 + 1) / 2]
+
+[Stage 15:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 16:>                 (0 + 2) / 2][Stage 17:>                 (0 + 0) / 2]
+
+[Stage 16:=========>        (1 + 1) / 2][Stage 17:>                 (0 + 1) / 2]
+
+[Stage 17:>                                                         (0 + 2) / 2]
+
+                                                                                
+
+[Stage 29:=============================>                            (1 + 1) / 2]
+
+                                                                                
+{"etablissements": 40, "ecarts_degres": 0, "comparaison_secondes": 8.126, "groupes": {"GHT-Atlantique": {"etablissements": 14, "composantes": 1, "transferts_internes": 200, "en_tete": "F-001", "pagerank_en_tete": 0.35071, "graphx_degres_secondes": 1.549}, "GHT-Nord": {"etablissements": 16, "composantes": 1, "transferts_internes": 191, "en_tete": "F-015", "pagerank_en_tete": 0.3225, "graphx_degres_secondes": 0.375}, "GHT-Sud": {"etablissements": 10, "composantes": 1, "transferts_internes": 129, "en_tete": "F-031", "pagerank_en_tete": 0.42377, "graphx_degres_secondes": 0.346}}, "synthese_sommets": [{"vertex_type": "PATIENT", "count": 2816, "hospital_group": "GHT-Atlantique"}, {"vertex_type": "FACILITY", "count": 14, "hospital_group": "GHT-Atlantique"}, {"vertex_type": "DEPARTMENT", "count": 65, "hospital_group": "GHT-Atlantique"}, {"vertex_type": "FACILITY", "count": 16, "hospital_group": "GHT-Nord"}, {"vertex_type": "DEPARTMENT", "count": 77, "hospital_group": "GHT-Nord"}, {"vertex_type": "PATIENT", "count": 2959, "hospital_group": "GHT-Nord"}, {"vertex_type": "FACILITY", "count": 10, "hospital_group": "GHT-Sud"}, {"vertex_type": "PATIENT", "count": 1812, "hospital_group": "GHT-Sud"}, {"vertex_type": "DEPARTMENT", "count": 48, "hospital_group": "GHT-Sud"}], "synthese_aretes": [{"edge_type": "ADMITTED_AT", "count": 4667, "hospital_group": "GHT-Atlantique"}, {"edge_type": "TREATED_IN", "count": 4524, "hospital_group": "GHT-Atlantique"}, {"edge_type": "HAS_DEPARTMENT", "count": 65, "hospital_group": "GHT-Atlantique"}, {"edge_type": "TRANSFERRED_TO", "count": 218, "hospital_group": "GHT-Atlantique"}, {"edge_type": "HAS_DEPARTMENT", "count": 77, "hospital_group": "GHT-Nord"}, {"edge_type": "ADMITTED_AT", "count": 4854, "hospital_group": "GHT-Nord"}, {"edge_type": "TREATED_IN", "count": 4739, "hospital_group": "GHT-Nord"}, {"edge_type": "TRANSFERRED_TO", "count": 204, "hospital_group": "GHT-Nord"}, {"edge_type": "ADMITTED_AT", "count": 2956, "hospital_group": "GHT-Sud"}, {"edge_type": "TREATED_IN", "count": 2882, "hospital_group": "GHT-Sud"}, {"edge_type": "HAS_DEPARTMENT", "count": 48, "hospital_group": "GHT-Sud"}, {"edge_type": "TRANSFERRED_TO", "count": 143, "hospital_group": "GHT-Sud"}], "synthese_transferts": [{"decision": "intra_groupe", "count": 200, "hospital_group": "GHT-Atlantique"}, {"decision": "destination_inconnue", "count": 1, "hospital_group": "GHT-Atlantique"}, {"decision": "auto_transfert", "count": 2, "hospital_group": "GHT-Atlantique"}, {"decision": "inter_groupe_chu", "count": 18, "hospital_group": "GHT-Atlantique"}, {"decision": "auto_transfert", "count": 1, "hospital_group": "GHT-Nord"}, {"decision": "destination_inconnue", "count": 2, "hospital_group": "GHT-Nord"}, {"decision": "inter_groupe_chu", "count": 13, "hospital_group": "GHT-Nord"}, {"decision": "intra_groupe", "count": 191, "hospital_group": "GHT-Nord"}, {"decision": "inter_groupe_non_chu", "count": 10, "hospital_group": "GHT-Nord"}, {"decision": "intra_groupe", "count": 129, "hospital_group": "GHT-Sud"}, {"decision": "inter_groupe_chu", "count": 14, "hospital_group": "GHT-Sud"}, {"decision": "destination_inconnue", "count": 1, "hospital_group": "GHT-Sud"}], "motif_chaines": [{"hospital_group": "GHT-Sud", "count": 3}, {"hospital_group": "GHT-Atlantique", "count": 10}, {"hospital_group": "GHT-Nord", "count": 9}], "motif_boucles": [{"hospital_group": "GHT-Sud", "count": 7}, {"hospital_group": "GHT-Atlantique", "count": 16}, {"hospital_group": "GHT-Nord", "count": 8}], "motif_multi_admissions": [{"hospital_group": "GHT-Sud", "count": 1249}, {"hospital_group": "GHT-Atlantique", "count": 2231}, {"hospital_group": "GHT-Nord", "count": 1968}], "alertes_patients": [{"hospital_group": "GHT-Nord", "count": 1}, {"hospital_group": "GHT-Atlantique", "count": 1}], "alertes_reception": [{"hospital_group": "GHT-Sud", "count": 1}, {"hospital_group": "GHT-Atlantique", "count": 1}, {"hospital_group": "GHT-Nord", "count": 2}], "validation_alertes": {"graine": 42, "patients_4_transferts_attendus": ["P-07906", "P-08942"], "patients_4_transferts_retrouves": ["P-07906", "P-08942"], "patients_4_transferts_hors_scenario": [], "reception_scenario": "F-027", "reception_scenario_detectee": true, "boucle_scenario": ["F-014", "F-005"], "boucles_paire_scenario": 10, "inter_ght_scenario": ["F-026", "F-013"], "transferts_liaison_scenario": 8, "patient_multi_admissions_scenario": "P-13872", "multi_admissions_patient_scenario": 6}}
+26/11/30 15:26:50 WARN Dispatcher: Message RemoteProcessDisconnected(172.22.0.6:59546) dropped. Could not find BlockManagerEndpoint1.

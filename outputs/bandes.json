@@ -1,0 +1,34 @@
+{
+  "bornes": [
+    {
+      "m": 14,
+      "udf": "court",
+      "native": "court"
+    },
+    {
+      "m": 15,
+      "udf": "moyen",
+      "native": "moyen"
+    },
+    {
+      "m": 45,
+      "udf": "moyen",
+      "native": "moyen"
+    },
+    {
+      "m": 46,
+      "udf": "long",
+      "native": "long"
+    },
+    {
+      "m": null,
+      "udf": null,
+      "native": null
+    }
+  ],
+  "distribution": {
+    "long": 4180,
+    "moyen": 7571,
+    "court": 341
+  }
+}

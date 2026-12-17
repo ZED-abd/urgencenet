@@ -1,0 +1,41 @@
+[
+  {
+    "methode": "RDD",
+    "action": "collect",
+    "essai": 1,
+    "secondes": 0.3383169174194336,
+    "cache": "entree dedoublonnee materialisee",
+    "application_id": "app-20261130151156-0001",
+    "jobs": "12",
+    "stages": "26 27 28",
+    "nb_stages": 3,
+    "sha256": "9c4e4fcd2318de654a74ac73b184bddac2d5cc6684d23e05867d5047f127c28b",
+    "mediane_s": 0.4735887050628662
+  },
+  {
+    "methode": "RDD",
+    "action": "collect",
+    "essai": 2,
+    "secondes": 0.4855625629425049,
+    "cache": "entree dedoublonnee materialisee",
+    "application_id": "app-20261130151156-0001",
+    "jobs": "13",
+    "stages": "29 30 31",
+    "nb_stages": 3,
+    "sha256": "9c4e4fcd2318de654a74ac73b184bddac2d5cc6684d23e05867d5047f127c28b",
+    "mediane_s": 0.4735887050628662
+  },
+  {
+    "methode": "RDD",
+    "action": "collect",
+    "essai": 3,
+    "secondes": 0.4735887050628662,
+    "cache": "entree dedoublonnee materialisee",
+    "application_id": "app-20261130151156-0001",
+    "jobs": "14",
+    "stages": "32 33 34",
+    "nb_stages": 3,
+    "sha256": "9c4e4fcd2318de654a74ac73b184bddac2d5cc6684d23e05867d5047f127c28b",
+    "mediane_s": 0.4735887050628662
+  }
+]

@@ -1,0 +1,13 @@
+(2) PythonRDD[24] at collect at /tmp/ipykernel_253/4128544792.py:7 []
+ |  MapPartitionsRDD[23] at mapPartitions at PythonRDD.scala:160 []
+ |  ShuffledRDD[22] at partitionBy at NativeMethodAccessorImpl.java:0 []
+ +-(2) PairwiseRDD[21] at reduceByKey at /tmp/ipykernel_253/4128544792.py:6 []
+    |  PythonRDD[20] at reduceByKey at /tmp/ipykernel_253/4128544792.py:6 []
+    |  PythonRDD[11] at RDD at PythonRDD.scala:53 []
+    |      CachedPartitions: 2; MemorySize: 1842.1 KiB; DiskSize: 0.0 B
+    |  MapPartitionsRDD[10] at mapPartitions at PythonRDD.scala:160 []
+    |  ShuffledRDD[9] at partitionBy at NativeMethodAccessorImpl.java:0 []
+    +-(2) PairwiseRDD[8] at reduceByKey at /tmp/ipykernel_253/2639405952.py:18 []
+       |  PythonRDD[7] at reduceByKey at /tmp/ipykernel_253/2639405952.py:18 []
+       |  s3a://lake/bronze/history/urgences_history.jsonl MapPartitionsRDD[5] at textFile at NativeMethodAccessorImpl.java:0 []
+       |  s3a://lake/bronze/history/urgences_history.jsonl HadoopRDD[4] at textFile at NativeMethodAccessorImpl.java:0 []

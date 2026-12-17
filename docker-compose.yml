@@ -9,11 +9,11 @@ services:
       CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
       KAFKA_NODE_ID: "1"
       KAFKA_PROCESS_ROLES: broker,controller
-      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
-      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093,HOST://:29092
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,HOST://127.0.0.1:9092
       KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
       KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
-      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT,HOST:PLAINTEXT
       KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
       KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: "1"
       KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: "1"
@@ -21,14 +21,18 @@ services:
       KAFKA_LOG_DIRS: /var/lib/kafka/data
       KAFKA_HEAP_OPTS: -Xms256m -Xmx384m
     volumes: [kafka-data:/var/lib/kafka/data]
+    ports: ["127.0.0.1:9092:29092"]
   minio:
+    platform: linux/amd64
     image: urgencenet/minio:RELEASE.2025-04-22T22-12-26Z
     build:
       context: .
       dockerfile: Dockerfile.minio
       args:
         MINIO_REPO: minio
-        MINIO_RELEASE: RELEASE.2025-04-22T22-12-26Z
+        PACKAGE_BINARY: minio
+        PACKAGE_URL: https://github.com/minio/minio/releases/download/RELEASE.2025-04-22T22-12-26Z/minio_20250422221226.0.0_amd64.deb
+        PACKAGE_SHA256: d8898351831761e083e7ba6b74ea7ec478b9a6680794fe92e5e838145341c9c5
     command: [server, /data, --console-address, ":9001"]
     environment: &minio-environment
       MINIO_ROOT_USER: ${MINIO_ROOT_USER:-urgencenet}
@@ -36,13 +40,16 @@ services:
     ports: ["127.0.0.1:9000:9000", "127.0.0.1:9001:9001"]
     volumes: [minio-data:/data]
   mc:
+    platform: linux/amd64
     image: urgencenet/mc:RELEASE.2025-04-16T18-13-26Z
     build:
       context: .
       dockerfile: Dockerfile.minio
       args:
         MINIO_REPO: mc
-        MINIO_RELEASE: RELEASE.2025-04-16T18-13-26Z
+        PACKAGE_BINARY: mcli
+        PACKAGE_URL: https://github.com/minio/mc/releases/download/RELEASE.2025-04-16T18-13-26Z/mcli_20250416181326.0.0_amd64.deb
+        PACKAGE_SHA256: e4e100c6cb5cb7087527602f9a618c60599da345834e497d66f41af18ce730f1
     entrypoint: ["/bin/sh", "-c"]
     command: ["while :; do sleep 3600; done"]
     environment: *minio-environment
@@ -73,7 +80,7 @@ services:
       <<: *minio-environment
       JUPYTER_TOKEN: ${JUPYTER_TOKEN:-urgencenet-local}
       PYSPARK_SUBMIT_ARGS: --driver-memory 768m pyspark-shell
-    command: [jupyter, lab, --ip=0.0.0.0, --no-browser, --allow-root]
+    command: [sh, -ec, "mkdir -p /ivy/cache /ivy/jars /spark-events; exec jupyter lab --ip=0.0.0.0 --no-browser --allow-root"]
     ports: ["127.0.0.1:8888:8888", "127.0.0.1:4040:4040"]
     volumes: ["./:/projet", spark-events:/spark-events, ivy:/ivy]
   spark-history:

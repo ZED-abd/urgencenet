@@ -1,5 +1,7 @@
 # Contrôle final · UrgenceNet.ma
 
+Ce tableau conserve l’état du Jalon 1 avant la validation du cluster. Les résultats distribués des Parties 1 à 3 figurent dans `outputs/versions.txt`, `outputs/comparaison.json` et `outputs/silver.json`. Le rapport des six parties et les preuves actuelles sont dans `rapport/rapport_final.pdf`, `outputs/preuves/` et `outputs/captures/`.
+
 Le statut « vérifié » d’un calcul local s’appuie sur les fichiers de la session locale. Le déploiement standalone, les captures du cluster et le stockage S3A exigent Docker. L’équivalence informatique se vérifie sur la même empreinte SHA-256.
 
 | Exigence de la section B | Fichier ou sortie | Statut |

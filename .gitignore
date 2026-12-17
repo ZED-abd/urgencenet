@@ -7,4 +7,8 @@ hs_err_pid*.log
 outputs/silver-local/**/*.crc
 outputs/spark-events-local/
 outputs/enonce.txt
+.local-runtime/
+data/officiel/urgences_history.jsonl
+outputs/silver-official-local/
+outputs/graph-local/
 

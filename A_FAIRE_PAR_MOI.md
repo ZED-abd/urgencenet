@@ -1,4 +1,4 @@
-# Vérifications restantes sur le cluster
+# Captures du cluster pour la remise
 
 Depuis PowerShell, entrer dans le dossier `urgencenet` puis ouvrir Git Bash ou lancer la commande suivante. Utiliser un poste Docker avec accès au registre et aux dépendances Maven.
 
@@ -11,5 +11,6 @@ Depuis PowerShell, entrer dans le dossier `urgencenet` puis ouvrir Git Bash ou l
 3. Dans la même interface, ouvrir **UrgenceNet-03-DataFrames**, onglet SQL, choisir l’agrégation avec la jointure broadcast et ouvrir son Job ID. Capturer `03_df_dag.png` et `03_df_stages.png`. Dans le notebook sur `http://localhost:8888/`, cadrer les en-têtes du plan et l’opérateur physique dans `03_explain.png` et conserver `outputs/explain.txt`.
 4. Dans un terminal de la racine, exécuter `docker compose exec -T mc mc ls --recursive local/lake/`. Cadrer la commande, l’objet Bronze et les fichiers Parquet dans les préfixes `city=…` pour `03_mc_ls.png`. Vérifier la relecture `outputs/silver.json`.
 5. Ouvrir `outputs/comparaison.json`, les résultats et `outputs/timings.csv` du cluster. Reporter leurs résultats et leur contexte dans le PDF, ajouter les captures et actualiser les statuts du plan et du contrôle final.
-6. Publier sur le dépôt GitHub ou GitLab choisi par le binôme puis vérifier le lien de remise. Le projet est actuellement un dépôt Git local. Si le cours impose une adresse ou un dépôt déjà créé, utiliser cette destination.
+6. Exécuter `sh scripts/run_stream_demo.sh` puis `sh scripts/run_graphs.sh`. Archiver plusieurs micro-batchs, le journal de reprise et l’historique Delta. Les exports des graphes et les métriques sont contrôlés avec le script de comparaison.
+7. Mettre à jour le rapport avec `python rapport/build_final.py` dans un environnement où ReportLab est installé. Le dépôt du binôme est [ZED-abd/urgencenet](https://github.com/ZED-abd/urgencenet).
 

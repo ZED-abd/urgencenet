@@ -1,0 +1,9 @@
+NAME                          IMAGE                                                                     COMMAND                  SERVICE          CREATED              STATUS              PORTS
+urgencenet-jupyter-1          urgencenet/spark-jupyter:3.5.6                                            "/opt/entrypoint.sh …"   jupyter          5 seconds ago        Up 1 second         127.0.0.1:4040->4040/tcp, 127.0.0.1:8888->8888/tcp
+urgencenet-kafka-1            apache/kafka:3.9.1                                                        "/__cacert_entrypoin…"   kafka            10 minutes ago       Up 10 minutes       127.0.0.1:9092->29092/tcp
+urgencenet-mc-1               urgencenet/mc:RELEASE.2025-04-16T18-13-26Z                                "/bin/sh -c 'while :…"   mc               9 seconds ago        Up 2 seconds        
+urgencenet-minio-1            urgencenet/minio:RELEASE.2025-04-22T22-12-26Z                             "/usr/local/bin/mini…"   minio            11 seconds ago       Up 3 seconds        127.0.0.1:9000-9001->9000-9001/tcp
+urgencenet-spark-history-1    sha256:0dd8e4dea4deb8e42015e35c256c2414420e134162cedc59705b6396a23924d3   "/opt/entrypoint.sh …"   spark-history    About a minute ago   Up About a minute   127.0.0.1:18080->18080/tcp
+urgencenet-spark-master-1     urgencenet/spark-jupyter:3.5.6                                            "/opt/entrypoint.sh …"   spark-master     11 seconds ago       Up 3 seconds        127.0.0.1:8080->8080/tcp
+urgencenet-spark-worker-1-1   urgencenet/spark-jupyter:3.5.6                                            "/opt/entrypoint.sh …"   spark-worker-1   9 seconds ago        Up 2 seconds        
+urgencenet-spark-worker-2-1   urgencenet/spark-jupyter:3.5.6                                            "/opt/entrypoint.sh …"   spark-worker-2   9 seconds ago        Up 2 seconds        

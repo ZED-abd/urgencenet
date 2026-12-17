@@ -1,0 +1,294 @@
+{
+  "etablissements": 40,
+  "ecarts_degres": 0,
+  "comparaison_secondes": 8.126,
+  "groupes": {
+    "GHT-Atlantique": {
+      "etablissements": 14,
+      "composantes": 1,
+      "transferts_internes": 200,
+      "en_tete": "F-001",
+      "pagerank_en_tete": 0.35071,
+      "graphx_degres_secondes": 1.549
+    },
+    "GHT-Nord": {
+      "etablissements": 16,
+      "composantes": 1,
+      "transferts_internes": 191,
+      "en_tete": "F-015",
+      "pagerank_en_tete": 0.3225,
+      "graphx_degres_secondes": 0.375
+    },
+    "GHT-Sud": {
+      "etablissements": 10,
+      "composantes": 1,
+      "transferts_internes": 129,
+      "en_tete": "F-031",
+      "pagerank_en_tete": 0.42377,
+      "graphx_degres_secondes": 0.346
+    }
+  },
+  "synthese_sommets": [
+    {
+      "vertex_type": "PATIENT",
+      "count": 2816,
+      "hospital_group": "GHT-Atlantique"
+    },
+    {
+      "vertex_type": "FACILITY",
+      "count": 14,
+      "hospital_group": "GHT-Atlantique"
+    },
+    {
+      "vertex_type": "DEPARTMENT",
+      "count": 65,
+      "hospital_group": "GHT-Atlantique"
+    },
+    {
+      "vertex_type": "FACILITY",
+      "count": 16,
+      "hospital_group": "GHT-Nord"
+    },
+    {
+      "vertex_type": "DEPARTMENT",
+      "count": 77,
+      "hospital_group": "GHT-Nord"
+    },
+    {
+      "vertex_type": "PATIENT",
+      "count": 2959,
+      "hospital_group": "GHT-Nord"
+    },
+    {
+      "vertex_type": "FACILITY",
+      "count": 10,
+      "hospital_group": "GHT-Sud"
+    },
+    {
+      "vertex_type": "PATIENT",
+      "count": 1812,
+      "hospital_group": "GHT-Sud"
+    },
+    {
+      "vertex_type": "DEPARTMENT",
+      "count": 48,
+      "hospital_group": "GHT-Sud"
+    }
+  ],
+  "synthese_aretes": [
+    {
+      "edge_type": "ADMITTED_AT",
+      "count": 4667,
+      "hospital_group": "GHT-Atlantique"
+    },
+    {
+      "edge_type": "TREATED_IN",
+      "count": 4524,
+      "hospital_group": "GHT-Atlantique"
+    },
+    {
+      "edge_type": "HAS_DEPARTMENT",
+      "count": 65,
+      "hospital_group": "GHT-Atlantique"
+    },
+    {
+      "edge_type": "TRANSFERRED_TO",
+      "count": 218,
+      "hospital_group": "GHT-Atlantique"
+    },
+    {
+      "edge_type": "HAS_DEPARTMENT",
+      "count": 77,
+      "hospital_group": "GHT-Nord"
+    },
+    {
+      "edge_type": "ADMITTED_AT",
+      "count": 4854,
+      "hospital_group": "GHT-Nord"
+    },
+    {
+      "edge_type": "TREATED_IN",
+      "count": 4739,
+      "hospital_group": "GHT-Nord"
+    },
+    {
+      "edge_type": "TRANSFERRED_TO",
+      "count": 204,
+      "hospital_group": "GHT-Nord"
+    },
+    {
+      "edge_type": "ADMITTED_AT",
+      "count": 2956,
+      "hospital_group": "GHT-Sud"
+    },
+    {
+      "edge_type": "TREATED_IN",
+      "count": 2882,
+      "hospital_group": "GHT-Sud"
+    },
+    {
+      "edge_type": "HAS_DEPARTMENT",
+      "count": 48,
+      "hospital_group": "GHT-Sud"
+    },
+    {
+      "edge_type": "TRANSFERRED_TO",
+      "count": 143,
+      "hospital_group": "GHT-Sud"
+    }
+  ],
+  "synthese_transferts": [
+    {
+      "decision": "intra_groupe",
+      "count": 200,
+      "hospital_group": "GHT-Atlantique"
+    },
+    {
+      "decision": "destination_inconnue",
+      "count": 1,
+      "hospital_group": "GHT-Atlantique"
+    },
+    {
+      "decision": "auto_transfert",
+      "count": 2,
+      "hospital_group": "GHT-Atlantique"
+    },
+    {
+      "decision": "inter_groupe_chu",
+      "count": 18,
+      "hospital_group": "GHT-Atlantique"
+    },
+    {
+      "decision": "auto_transfert",
+      "count": 1,
+      "hospital_group": "GHT-Nord"
+    },
+    {
+      "decision": "destination_inconnue",
+      "count": 2,
+      "hospital_group": "GHT-Nord"
+    },
+    {
+      "decision": "inter_groupe_chu",
+      "count": 13,
+      "hospital_group": "GHT-Nord"
+    },
+    {
+      "decision": "intra_groupe",
+      "count": 191,
+      "hospital_group": "GHT-Nord"
+    },
+    {
+      "decision": "inter_groupe_non_chu",
+      "count": 10,
+      "hospital_group": "GHT-Nord"
+    },
+    {
+      "decision": "intra_groupe",
+      "count": 129,
+      "hospital_group": "GHT-Sud"
+    },
+    {
+      "decision": "inter_groupe_chu",
+      "count": 14,
+      "hospital_group": "GHT-Sud"
+    },
+    {
+      "decision": "destination_inconnue",
+      "count": 1,
+      "hospital_group": "GHT-Sud"
+    }
+  ],
+  "motif_chaines": [
+    {
+      "hospital_group": "GHT-Sud",
+      "count": 3
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "count": 10
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "count": 9
+    }
+  ],
+  "motif_boucles": [
+    {
+      "hospital_group": "GHT-Sud",
+      "count": 7
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "count": 16
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "count": 8
+    }
+  ],
+  "motif_multi_admissions": [
+    {
+      "hospital_group": "GHT-Sud",
+      "count": 1249
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "count": 2231
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "count": 1968
+    }
+  ],
+  "alertes_patients": [
+    {
+      "hospital_group": "GHT-Nord",
+      "count": 1
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "count": 1
+    }
+  ],
+  "alertes_reception": [
+    {
+      "hospital_group": "GHT-Sud",
+      "count": 1
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "count": 1
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "count": 2
+    }
+  ],
+  "validation_alertes": {
+    "graine": 42,
+    "patients_4_transferts_attendus": [
+      "P-07906",
+      "P-08942"
+    ],
+    "patients_4_transferts_retrouves": [
+      "P-07906",
+      "P-08942"
+    ],
+    "patients_4_transferts_hors_scenario": [],
+    "reception_scenario": "F-027",
+    "reception_scenario_detectee": true,
+    "boucle_scenario": [
+      "F-014",
+      "F-005"
+    ],
+    "boucles_paire_scenario": 10,
+    "inter_ght_scenario": [
+      "F-026",
+      "F-013"
+    ],
+    "transferts_liaison_scenario": 8,
+    "patient_multi_admissions_scenario": "P-13872",
+    "multi_admissions_patient_scenario": 6
+  }
+}

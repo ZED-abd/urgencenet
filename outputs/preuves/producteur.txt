@@ -1,0 +1,5 @@
+Envoi vers kafka:9092 / topic urgences : ~20.0 événements/s (Ctrl+C pour arrêter)
+Préchauffage de la simulation (quelques secondes) ...
+[2026-11-30T15:15:35Z] 1 événements envoyés (0.1/s)
+[2026-11-30T15:15:45Z] 604 événements envoyés (60.1/s)
+Terminé : 800 événements en 38 s (20.8/s), statuts : {'CARE_STARTED': 204, 'TRIAGED': 215, 'DISCHARGED': 184, 'ARRIVED': 191, 'TRANSFERRED': 6}

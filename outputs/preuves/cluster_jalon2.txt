@@ -1,0 +1,11 @@
+Bucket created successfully `local/lake`.
+`/projet/data/officiel/facilities.json` -> `local/lake/bronze/reference/officiel/facilities.json`
+┌──────────┬─────────────┬──────────┬──────────────┐
+│ Total    │ Transferred │ Duration │ Speed        │
+│ 7.41 KiB │ 7.41 KiB    │ 00m00s   │ 147.28 KiB/s │
+└──────────┴─────────────┴──────────┴──────────────┘
+[2026-11-30 13:52:16 UTC]     0B lake/
+Topic: urgences	TopicId: m0t325mIT8uaGr64AoQ8sQ	PartitionCount: 3	ReplicationFactor: 1	Configs: 
+	Topic: urgences	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: urgences	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: urgences	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 

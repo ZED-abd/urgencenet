@@ -1,0 +1,491 @@
+ Container urgencenet-jupyter-run-ded8cb1b41de Creating 
+ Container urgencenet-jupyter-run-ded8cb1b41de Created 
+:: loading settings :: file = /projet/scripts/ivysettings.xml
+:: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /ivy/cache
+The jars for the packages stored in: /ivy/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+com.amazonaws#aws-java-sdk-s3 added as a dependency
+com.amazonaws#aws-java-sdk-sts added as a dependency
+com.amazonaws#aws-java-sdk-dynamodb added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+io.delta#delta-spark_2.12 added as a dependency
+io.graphframes#graphframes-spark3_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-c5a0657c-4b76-4ca8-a771-0f9b1663a37a;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in maven-central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in maven-central
+	found com.amazonaws#aws-java-sdk-s3;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-kms;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-core;1.12.262 in maven-central
+	found commons-logging#commons-logging;1.1.3 in maven-central
+	found commons-codec#commons-codec;1.15 in maven-central
+	found org.apache.httpcomponents#httpclient;4.5.13 in maven-central
+	found org.apache.httpcomponents#httpcore;4.4.13 in maven-central
+	found software.amazon.ion#ion-java;1.0.2 in maven-central
+	found com.fasterxml.jackson.core#jackson-databind;2.12.6.1 in maven-central
+	found com.fasterxml.jackson.core#jackson-annotations;2.12.6 in maven-central
+	found com.fasterxml.jackson.core#jackson-core;2.12.6 in maven-central
+	found com.fasterxml.jackson.dataformat#jackson-dataformat-cbor;2.12.6 in maven-central
+	found joda-time#joda-time;2.8.1 in maven-central
+	found com.amazonaws#jmespath-java;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-sts;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-dynamodb;1.12.262 in maven-central
+	found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.6 in maven-central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.6 in maven-central
+	found org.apache.kafka#kafka-clients;3.4.1 in maven-central
+	found org.lz4#lz4-java;1.8.0 in maven-central
+	found org.xerial.snappy#snappy-java;1.1.10.5 in maven-central
+	found org.slf4j#slf4j-api;2.0.7 in maven-central
+	found org.apache.hadoop#hadoop-client-runtime;3.3.4 in maven-central
+	found org.apache.hadoop#hadoop-client-api;3.3.4 in maven-central
+	found com.google.code.findbugs#jsr305;3.0.0 in maven-central
+	found org.apache.commons#commons-pool2;2.11.1 in maven-central
+	found io.delta#delta-spark_2.12;3.3.2 in maven-central
+	found io.delta#delta-storage;3.3.2 in maven-central
+	found org.antlr#antlr4-runtime;4.9.3 in maven-central
+	found io.graphframes#graphframes-spark3_2.12;0.12.3 in maven-central
+	found io.graphframes#graphframes-graphx-spark3_2.12;0.12.3 in maven-central
+	found org.apache.datasketches#datasketches-java;6.2.0 in maven-central
+	found org.apache.datasketches#datasketches-memory;3.0.2 in maven-central
+downloading https://repo.maven.apache.org/maven2/org/apache/hadoop/hadoop-aws/3.3.4/hadoop-aws-3.3.4.jar ...
+	[SUCCESSFUL ] org.apache.hadoop#hadoop-aws;3.3.4!hadoop-aws.jar (1702ms)
+downloading https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-s3/1.12.262/aws-java-sdk-s3-1.12.262.jar ...
+	[SUCCESSFUL ] com.amazonaws#aws-java-sdk-s3;1.12.262!aws-java-sdk-s3.jar (1704ms)
+downloading https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-sts/1.12.262/aws-java-sdk-sts-1.12.262.jar ...
+	[SUCCESSFUL ] com.amazonaws#aws-java-sdk-sts;1.12.262!aws-java-sdk-sts.jar (1057ms)
+downloading https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-dynamodb/1.12.262/aws-java-sdk-dynamodb-1.12.262.jar ...
+	[SUCCESSFUL ] com.amazonaws#aws-java-sdk-dynamodb;1.12.262!aws-java-sdk-dynamodb.jar (2480ms)
+downloading https://repo.maven.apache.org/maven2/org/apache/spark/spark-sql-kafka-0-10_2.12/3.5.6/spark-sql-kafka-0-10_2.12-3.5.6.jar ...
+	[SUCCESSFUL ] org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.6!spark-sql-kafka-0-10_2.12.jar (816ms)
+downloading https://repo.maven.apache.org/maven2/io/delta/delta-spark_2.12/3.3.2/delta-spark_2.12-3.3.2.jar ...
+	[SUCCESSFUL ] io.delta#delta-spark_2.12;3.3.2!delta-spark_2.12.jar (7248ms)
+downloading https://repo.maven.apache.org/maven2/io/graphframes/graphframes-spark3_2.12/0.12.3/graphframes-spark3_2.12-0.12.3.jar ...
+	[SUCCESSFUL ] io.graphframes#graphframes-spark3_2.12;0.12.3!graphframes-spark3_2.12.jar (1109ms)
+downloading https://repo.maven.apache.org/maven2/org/wildfly/openssl/wildfly-openssl/1.0.7.Final/wildfly-openssl-1.0.7.Final.jar ...
+	[SUCCESSFUL ] org.wildfly.openssl#wildfly-openssl;1.0.7.Final!wildfly-openssl.jar (561ms)
+downloading https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-kms/1.12.262/aws-java-sdk-kms-1.12.262.jar ...
+	[SUCCESSFUL ] com.amazonaws#aws-java-sdk-kms;1.12.262!aws-java-sdk-kms.jar (969ms)
+downloading https://repo.maven.apache.org/maven2/com/amazonaws/aws-java-sdk-core/1.12.262/aws-java-sdk-core-1.12.262.jar ...
+	[SUCCESSFUL ] com.amazonaws#aws-java-sdk-core;1.12.262!aws-java-sdk-core.jar (1609ms)
+downloading https://repo.maven.apache.org/maven2/com/amazonaws/jmespath-java/1.12.262/jmespath-java-1.12.262.jar ...
+	[SUCCESSFUL ] com.amazonaws#jmespath-java;1.12.262!jmespath-java.jar (474ms)
+downloading https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.jar ...
+	[SUCCESSFUL ] commons-logging#commons-logging;1.1.3!commons-logging.jar (232ms)
+downloading https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.15/commons-codec-1.15.jar ...
+	[SUCCESSFUL ] commons-codec#commons-codec;1.15!commons-codec.jar (634ms)
+downloading https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar ...
+	[SUCCESSFUL ] org.apache.httpcomponents#httpclient;4.5.13!httpclient.jar (867ms)
+downloading https://repo.maven.apache.org/maven2/software/amazon/ion/ion-java/1.0.2/ion-java-1.0.2.jar ...
+	[SUCCESSFUL ] software.amazon.ion#ion-java;1.0.2!ion-java.jar(bundle) (786ms)
+downloading https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.12.6.1/jackson-databind-2.12.6.1.jar ...
+	[SUCCESSFUL ] com.fasterxml.jackson.core#jackson-databind;2.12.6.1!jackson-databind.jar(bundle) (1622ms)
+downloading https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-cbor/2.12.6/jackson-dataformat-cbor-2.12.6.jar ...
+	[SUCCESSFUL ] com.fasterxml.jackson.dataformat#jackson-dataformat-cbor;2.12.6!jackson-dataformat-cbor.jar(bundle) (297ms)
+downloading https://repo.maven.apache.org/maven2/joda-time/joda-time/2.8.1/joda-time-2.8.1.jar ...
+	[SUCCESSFUL ] joda-time#joda-time;2.8.1!joda-time.jar (916ms)
+downloading https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar ...
+	[SUCCESSFUL ] org.apache.httpcomponents#httpcore;4.4.13!httpcore.jar (457ms)
+downloading https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.12.6/jackson-annotations-2.12.6.jar ...
+	[SUCCESSFUL ] com.fasterxml.jackson.core#jackson-annotations;2.12.6!jackson-annotations.jar(bundle) (243ms)
+downloading https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.12.6/jackson-core-2.12.6.jar ...
+	[SUCCESSFUL ] com.fasterxml.jackson.core#jackson-core;2.12.6!jackson-core.jar(bundle) (561ms)
+downloading https://repo.maven.apache.org/maven2/org/apache/spark/spark-token-provider-kafka-0-10_2.12/3.5.6/spark-token-provider-kafka-0-10_2.12-3.5.6.jar ...
+	[SUCCESSFUL ] org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.6!spark-token-provider-kafka-0-10_2.12.jar (409ms)
+downloading https://repo.maven.apache.org/maven2/org/apache/kafka/kafka-clients/3.4.1/kafka-clients-3.4.1.jar ...
+	[SUCCESSFUL ] org.apache.kafka#kafka-clients;3.4.1!kafka-clients.jar (5315ms)
+downloading https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.0/jsr305-3.0.0.jar ...
+	[SUCCESSFUL ] com.google.code.findbugs#jsr305;3.0.0!jsr305.jar (411ms)
+downloading https://repo.maven.apache.org/maven2/org/apache/commons/commons-pool2/2.11.1/commons-pool2-2.11.1.jar ...
+	[SUCCESSFUL ] org.apache.commons#commons-pool2;2.11.1!commons-pool2.jar (466ms)
+downloading https://repo.maven.apache.org/maven2/org/apache/hadoop/hadoop-client-runtime/3.3.4/hadoop-client-runtime-3.3.4.jar ...
+	[SUCCESSFUL ] org.apache.hadoop#hadoop-client-runtime;3.3.4!hadoop-client-runtime.jar (30310ms)
+downloading https://repo.maven.apache.org/maven2/org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar ...
+	[SUCCESSFUL ] org.lz4#lz4-java;1.8.0!lz4-java.jar (1207ms)
+downloading https://repo.maven.apache.org/maven2/org/xerial/snappy/snappy-java/1.1.10.5/snappy-java-1.1.10.5.jar ...
+	[SUCCESSFUL ] org.xerial.snappy#snappy-java;1.1.10.5!snappy-java.jar(bundle) (2396ms)
+downloading https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.7/slf4j-api-2.0.7.jar ...
+	[SUCCESSFUL ] org.slf4j#slf4j-api;2.0.7!slf4j-api.jar (312ms)
+downloading https://repo.maven.apache.org/maven2/org/apache/hadoop/hadoop-client-api/3.3.4/hadoop-client-api-3.3.4.jar ...
+	[SUCCESSFUL ] org.apache.hadoop#hadoop-client-api;3.3.4!hadoop-client-api.jar (20834ms)
+downloading https://repo.maven.apache.org/maven2/io/delta/delta-storage/3.3.2/delta-storage-3.3.2.jar ...
+	[SUCCESSFUL ] io.delta#delta-storage;3.3.2!delta-storage.jar (312ms)
+downloading https://repo.maven.apache.org/maven2/org/antlr/antlr4-runtime/4.9.3/antlr4-runtime-4.9.3.jar ...
+	[SUCCESSFUL ] org.antlr#antlr4-runtime;4.9.3!antlr4-runtime.jar (494ms)
+downloading https://repo.maven.apache.org/maven2/io/graphframes/graphframes-graphx-spark3_2.12/0.12.3/graphframes-graphx-spark3_2.12-0.12.3.jar ...
+	[SUCCESSFUL ] io.graphframes#graphframes-graphx-spark3_2.12;0.12.3!graphframes-graphx-spark3_2.12.jar (729ms)
+downloading https://repo.maven.apache.org/maven2/org/apache/datasketches/datasketches-java/6.2.0/datasketches-java-6.2.0.jar ...
+	[SUCCESSFUL ] org.apache.datasketches#datasketches-java;6.2.0!datasketches-java.jar (1177ms)
+downloading https://repo.maven.apache.org/maven2/org/apache/datasketches/datasketches-memory/3.0.2/datasketches-memory-3.0.2.jar ...
+	[SUCCESSFUL ] org.apache.datasketches#datasketches-memory;3.0.2!datasketches-memory.jar (410ms)
+:: resolution report :: resolve 94156ms :: artifacts dl 91198ms
+	:: evicted modules:
+	commons-logging#commons-logging;1.2 by [commons-logging#commons-logging;1.1.3] in [default]
+	commons-codec#commons-codec;1.11 by [commons-codec#commons-codec;1.15] in [default]
+	com.fasterxml.jackson.core#jackson-databind;2.12.6 by [com.fasterxml.jackson.core#jackson-databind;2.12.6.1] in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   38  |   35  |   35  |   3   ||   35  |   35  |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-c5a0657c-4b76-4ca8-a771-0f9b1663a37a
+	confs: [default]
+	35 artifacts copied, 0 already retrieved (77291kB/945ms)
+26/11/30 15:08:11 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/30 15:08:14 INFO SparkContext: Running Spark version 3.5.6
+26/11/30 15:08:14 INFO SparkContext: OS info Linux, 6.18.33.2-microsoft-standard-WSL2, amd64
+26/11/30 15:08:14 INFO SparkContext: Java version 17.0.16
+26/11/30 15:08:14 INFO ResourceUtils: ==============================================================
+26/11/30 15:08:14 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/30 15:08:14 INFO ResourceUtils: ==============================================================
+26/11/30 15:08:14 INFO SparkContext: Submitted application: UrgenceNet-S3A-Probe
+26/11/30 15:08:14 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/30 15:08:14 INFO ResourceProfile: Limiting resource is cpu
+26/11/30 15:08:14 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/30 15:08:15 INFO SecurityManager: Changing view acls to: root
+26/11/30 15:08:15 INFO SecurityManager: Changing modify acls to: root
+26/11/30 15:08:15 INFO SecurityManager: Changing view acls groups to: 
+26/11/30 15:08:15 INFO SecurityManager: Changing modify acls groups to: 
+26/11/30 15:08:15 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/11/30 15:08:15 INFO Utils: Successfully started service 'sparkDriver' on port 44129.
+26/11/30 15:08:16 INFO SparkEnv: Registering MapOutputTracker
+26/11/30 15:08:16 INFO SparkEnv: Registering BlockManagerMaster
+26/11/30 15:08:16 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/30 15:08:16 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/30 15:08:16 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/30 15:08:16 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-8716fa49-3364-4d24-8313-868822427dd8
+26/11/30 15:08:16 INFO MemoryStore: MemoryStore started with capacity 127.2 MiB
+26/11/30 15:08:16 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/30 15:08:16 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/30 15:08:16 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar at spark://jupyter:44129/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/com.amazonaws_aws-java-sdk-s3-1.12.262.jar at spark://jupyter:44129/jars/com.amazonaws_aws-java-sdk-s3-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/com.amazonaws_aws-java-sdk-sts-1.12.262.jar at spark://jupyter:44129/jars/com.amazonaws_aws-java-sdk-sts-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/com.amazonaws_aws-java-sdk-dynamodb-1.12.262.jar at spark://jupyter:44129/jars/com.amazonaws_aws-java-sdk-dynamodb-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar at spark://jupyter:44129/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/io.delta_delta-spark_2.12-3.3.2.jar at spark://jupyter:44129/jars/io.delta_delta-spark_2.12-3.3.2.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/io.graphframes_graphframes-spark3_2.12-0.12.3.jar at spark://jupyter:44129/jars/io.graphframes_graphframes-spark3_2.12-0.12.3.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar at spark://jupyter:44129/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/com.amazonaws_aws-java-sdk-kms-1.12.262.jar at spark://jupyter:44129/jars/com.amazonaws_aws-java-sdk-kms-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/com.amazonaws_aws-java-sdk-core-1.12.262.jar at spark://jupyter:44129/jars/com.amazonaws_aws-java-sdk-core-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/com.amazonaws_jmespath-java-1.12.262.jar at spark://jupyter:44129/jars/com.amazonaws_jmespath-java-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/commons-logging_commons-logging-1.1.3.jar at spark://jupyter:44129/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/commons-codec_commons-codec-1.15.jar at spark://jupyter:44129/jars/commons-codec_commons-codec-1.15.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.apache.httpcomponents_httpclient-4.5.13.jar at spark://jupyter:44129/jars/org.apache.httpcomponents_httpclient-4.5.13.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/software.amazon.ion_ion-java-1.0.2.jar at spark://jupyter:44129/jars/software.amazon.ion_ion-java-1.0.2.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/com.fasterxml.jackson.core_jackson-databind-2.12.6.1.jar at spark://jupyter:44129/jars/com.fasterxml.jackson.core_jackson-databind-2.12.6.1.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/com.fasterxml.jackson.dataformat_jackson-dataformat-cbor-2.12.6.jar at spark://jupyter:44129/jars/com.fasterxml.jackson.dataformat_jackson-dataformat-cbor-2.12.6.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/joda-time_joda-time-2.8.1.jar at spark://jupyter:44129/jars/joda-time_joda-time-2.8.1.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.apache.httpcomponents_httpcore-4.4.13.jar at spark://jupyter:44129/jars/org.apache.httpcomponents_httpcore-4.4.13.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/com.fasterxml.jackson.core_jackson-annotations-2.12.6.jar at spark://jupyter:44129/jars/com.fasterxml.jackson.core_jackson-annotations-2.12.6.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/com.fasterxml.jackson.core_jackson-core-2.12.6.jar at spark://jupyter:44129/jars/com.fasterxml.jackson.core_jackson-core-2.12.6.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar at spark://jupyter:44129/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.apache.kafka_kafka-clients-3.4.1.jar at spark://jupyter:44129/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/com.google.code.findbugs_jsr305-3.0.0.jar at spark://jupyter:44129/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.apache.commons_commons-pool2-2.11.1.jar at spark://jupyter:44129/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar at spark://jupyter:44129/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.lz4_lz4-java-1.8.0.jar at spark://jupyter:44129/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar at spark://jupyter:44129/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.slf4j_slf4j-api-2.0.7.jar at spark://jupyter:44129/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar at spark://jupyter:44129/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/io.delta_delta-storage-3.3.2.jar at spark://jupyter:44129/jars/io.delta_delta-storage-3.3.2.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.antlr_antlr4-runtime-4.9.3.jar at spark://jupyter:44129/jars/org.antlr_antlr4-runtime-4.9.3.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/io.graphframes_graphframes-graphx-spark3_2.12-0.12.3.jar at spark://jupyter:44129/jars/io.graphframes_graphframes-graphx-spark3_2.12-0.12.3.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.apache.datasketches_datasketches-java-6.2.0.jar at spark://jupyter:44129/jars/org.apache.datasketches_datasketches-java-6.2.0.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added JAR file:///ivy/jars/org.apache.datasketches_datasketches-memory-3.0.2.jar at spark://jupyter:44129/jars/org.apache.datasketches_datasketches-memory-3.0.2.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO SparkContext: Added file file:///ivy/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar at file:///ivy/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO Utils: Copying /ivy/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.hadoop_hadoop-aws-3.3.4.jar
+26/11/30 15:08:16 INFO SparkContext: Added file file:///ivy/jars/com.amazonaws_aws-java-sdk-s3-1.12.262.jar at file:///ivy/jars/com.amazonaws_aws-java-sdk-s3-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO Utils: Copying /ivy/jars/com.amazonaws_aws-java-sdk-s3-1.12.262.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-s3-1.12.262.jar
+26/11/30 15:08:16 INFO SparkContext: Added file file:///ivy/jars/com.amazonaws_aws-java-sdk-sts-1.12.262.jar at file:///ivy/jars/com.amazonaws_aws-java-sdk-sts-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO Utils: Copying /ivy/jars/com.amazonaws_aws-java-sdk-sts-1.12.262.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-sts-1.12.262.jar
+26/11/30 15:08:16 INFO SparkContext: Added file file:///ivy/jars/com.amazonaws_aws-java-sdk-dynamodb-1.12.262.jar at file:///ivy/jars/com.amazonaws_aws-java-sdk-dynamodb-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO Utils: Copying /ivy/jars/com.amazonaws_aws-java-sdk-dynamodb-1.12.262.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-dynamodb-1.12.262.jar
+26/11/30 15:08:16 INFO SparkContext: Added file file:///ivy/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar at file:///ivy/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO Utils: Copying /ivy/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar
+26/11/30 15:08:16 INFO SparkContext: Added file file:///ivy/jars/io.delta_delta-spark_2.12-3.3.2.jar at file:///ivy/jars/io.delta_delta-spark_2.12-3.3.2.jar with timestamp 1796051294786
+26/11/30 15:08:16 INFO Utils: Copying /ivy/jars/io.delta_delta-spark_2.12-3.3.2.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.delta_delta-spark_2.12-3.3.2.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/io.graphframes_graphframes-spark3_2.12-0.12.3.jar at file:///ivy/jars/io.graphframes_graphframes-spark3_2.12-0.12.3.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/io.graphframes_graphframes-spark3_2.12-0.12.3.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.graphframes_graphframes-spark3_2.12-0.12.3.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar at file:///ivy/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/com.amazonaws_aws-java-sdk-kms-1.12.262.jar at file:///ivy/jars/com.amazonaws_aws-java-sdk-kms-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/com.amazonaws_aws-java-sdk-kms-1.12.262.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-kms-1.12.262.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/com.amazonaws_aws-java-sdk-core-1.12.262.jar at file:///ivy/jars/com.amazonaws_aws-java-sdk-core-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/com.amazonaws_aws-java-sdk-core-1.12.262.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-core-1.12.262.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/com.amazonaws_jmespath-java-1.12.262.jar at file:///ivy/jars/com.amazonaws_jmespath-java-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/com.amazonaws_jmespath-java-1.12.262.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_jmespath-java-1.12.262.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/commons-logging_commons-logging-1.1.3.jar at file:///ivy/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/commons-logging_commons-logging-1.1.3.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/commons-logging_commons-logging-1.1.3.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/commons-codec_commons-codec-1.15.jar at file:///ivy/jars/commons-codec_commons-codec-1.15.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/commons-codec_commons-codec-1.15.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/commons-codec_commons-codec-1.15.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/org.apache.httpcomponents_httpclient-4.5.13.jar at file:///ivy/jars/org.apache.httpcomponents_httpclient-4.5.13.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/org.apache.httpcomponents_httpclient-4.5.13.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.httpcomponents_httpclient-4.5.13.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/software.amazon.ion_ion-java-1.0.2.jar at file:///ivy/jars/software.amazon.ion_ion-java-1.0.2.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/software.amazon.ion_ion-java-1.0.2.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/software.amazon.ion_ion-java-1.0.2.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/com.fasterxml.jackson.core_jackson-databind-2.12.6.1.jar at file:///ivy/jars/com.fasterxml.jackson.core_jackson-databind-2.12.6.1.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/com.fasterxml.jackson.core_jackson-databind-2.12.6.1.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.core_jackson-databind-2.12.6.1.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/com.fasterxml.jackson.dataformat_jackson-dataformat-cbor-2.12.6.jar at file:///ivy/jars/com.fasterxml.jackson.dataformat_jackson-dataformat-cbor-2.12.6.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/com.fasterxml.jackson.dataformat_jackson-dataformat-cbor-2.12.6.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.dataformat_jackson-dataformat-cbor-2.12.6.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/joda-time_joda-time-2.8.1.jar at file:///ivy/jars/joda-time_joda-time-2.8.1.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/joda-time_joda-time-2.8.1.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/joda-time_joda-time-2.8.1.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/org.apache.httpcomponents_httpcore-4.4.13.jar at file:///ivy/jars/org.apache.httpcomponents_httpcore-4.4.13.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/org.apache.httpcomponents_httpcore-4.4.13.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.httpcomponents_httpcore-4.4.13.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/com.fasterxml.jackson.core_jackson-annotations-2.12.6.jar at file:///ivy/jars/com.fasterxml.jackson.core_jackson-annotations-2.12.6.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/com.fasterxml.jackson.core_jackson-annotations-2.12.6.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.core_jackson-annotations-2.12.6.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/com.fasterxml.jackson.core_jackson-core-2.12.6.jar at file:///ivy/jars/com.fasterxml.jackson.core_jackson-core-2.12.6.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/com.fasterxml.jackson.core_jackson-core-2.12.6.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.core_jackson-core-2.12.6.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar at file:///ivy/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/org.apache.kafka_kafka-clients-3.4.1.jar at file:///ivy/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/org.apache.kafka_kafka-clients-3.4.1.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.kafka_kafka-clients-3.4.1.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/com.google.code.findbugs_jsr305-3.0.0.jar at file:///ivy/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.google.code.findbugs_jsr305-3.0.0.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/org.apache.commons_commons-pool2-2.11.1.jar at file:///ivy/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/org.apache.commons_commons-pool2-2.11.1.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.commons_commons-pool2-2.11.1.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar at file:///ivy/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/org.lz4_lz4-java-1.8.0.jar at file:///ivy/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/org.lz4_lz4-java-1.8.0.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.lz4_lz4-java-1.8.0.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar at file:///ivy/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.xerial.snappy_snappy-java-1.1.10.5.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/org.slf4j_slf4j-api-2.0.7.jar at file:///ivy/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/org.slf4j_slf4j-api-2.0.7.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.slf4j_slf4j-api-2.0.7.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar at file:///ivy/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.hadoop_hadoop-client-api-3.3.4.jar
+26/11/30 15:08:17 INFO SparkContext: Added file file:///ivy/jars/io.delta_delta-storage-3.3.2.jar at file:///ivy/jars/io.delta_delta-storage-3.3.2.jar with timestamp 1796051294786
+26/11/30 15:08:17 INFO Utils: Copying /ivy/jars/io.delta_delta-storage-3.3.2.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.delta_delta-storage-3.3.2.jar
+26/11/30 15:08:18 INFO SparkContext: Added file file:///ivy/jars/org.antlr_antlr4-runtime-4.9.3.jar at file:///ivy/jars/org.antlr_antlr4-runtime-4.9.3.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: Copying /ivy/jars/org.antlr_antlr4-runtime-4.9.3.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.antlr_antlr4-runtime-4.9.3.jar
+26/11/30 15:08:18 INFO SparkContext: Added file file:///ivy/jars/io.graphframes_graphframes-graphx-spark3_2.12-0.12.3.jar at file:///ivy/jars/io.graphframes_graphframes-graphx-spark3_2.12-0.12.3.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: Copying /ivy/jars/io.graphframes_graphframes-graphx-spark3_2.12-0.12.3.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.graphframes_graphframes-graphx-spark3_2.12-0.12.3.jar
+26/11/30 15:08:18 INFO SparkContext: Added file file:///ivy/jars/org.apache.datasketches_datasketches-java-6.2.0.jar at file:///ivy/jars/org.apache.datasketches_datasketches-java-6.2.0.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: Copying /ivy/jars/org.apache.datasketches_datasketches-java-6.2.0.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.datasketches_datasketches-java-6.2.0.jar
+26/11/30 15:08:18 INFO SparkContext: Added file file:///ivy/jars/org.apache.datasketches_datasketches-memory-3.0.2.jar at file:///ivy/jars/org.apache.datasketches_datasketches-memory-3.0.2.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: Copying /ivy/jars/org.apache.datasketches_datasketches-memory-3.0.2.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.datasketches_datasketches-memory-3.0.2.jar
+26/11/30 15:08:18 INFO Executor: Starting executor ID driver on host jupyter
+26/11/30 15:08:18 INFO Executor: OS info Linux, 6.18.33.2-microsoft-standard-WSL2, amd64
+26/11/30 15:08:18 INFO Executor: Java version 17.0.16
+26/11/30 15:08:18 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/11/30 15:08:18 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@49ab8f3a for default.
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.hadoop_hadoop-client-api-3.3.4.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/com.google.code.findbugs_jsr305-3.0.0.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.google.code.findbugs_jsr305-3.0.0.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/commons-codec_commons-codec-1.15.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/commons-codec_commons-codec-1.15.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/commons-codec_commons-codec-1.15.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/io.graphframes_graphframes-spark3_2.12-0.12.3.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/io.graphframes_graphframes-spark3_2.12-0.12.3.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.graphframes_graphframes-spark3_2.12-0.12.3.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/com.amazonaws_aws-java-sdk-s3-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/com.amazonaws_aws-java-sdk-s3-1.12.262.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-s3-1.12.262.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.lz4_lz4-java-1.8.0.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.lz4_lz4-java-1.8.0.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/com.fasterxml.jackson.core_jackson-annotations-2.12.6.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/com.fasterxml.jackson.core_jackson-annotations-2.12.6.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.core_jackson-annotations-2.12.6.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/io.delta_delta-spark_2.12-3.3.2.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/io.delta_delta-spark_2.12-3.3.2.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.delta_delta-spark_2.12-3.3.2.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/com.amazonaws_aws-java-sdk-sts-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/com.amazonaws_aws-java-sdk-sts-1.12.262.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-sts-1.12.262.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.apache.datasketches_datasketches-java-6.2.0.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.apache.datasketches_datasketches-java-6.2.0.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.datasketches_datasketches-java-6.2.0.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/com.fasterxml.jackson.core_jackson-core-2.12.6.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/com.fasterxml.jackson.core_jackson-core-2.12.6.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.core_jackson-core-2.12.6.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.slf4j_slf4j-api-2.0.7.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.slf4j_slf4j-api-2.0.7.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/joda-time_joda-time-2.8.1.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/joda-time_joda-time-2.8.1.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/joda-time_joda-time-2.8.1.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/com.amazonaws_jmespath-java-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/com.amazonaws_jmespath-java-1.12.262.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_jmespath-java-1.12.262.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/com.fasterxml.jackson.dataformat_jackson-dataformat-cbor-2.12.6.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/com.fasterxml.jackson.dataformat_jackson-dataformat-cbor-2.12.6.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.dataformat_jackson-dataformat-cbor-2.12.6.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.apache.httpcomponents_httpclient-4.5.13.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.apache.httpcomponents_httpclient-4.5.13.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.httpcomponents_httpclient-4.5.13.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/io.graphframes_graphframes-graphx-spark3_2.12-0.12.3.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/io.graphframes_graphframes-graphx-spark3_2.12-0.12.3.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.graphframes_graphframes-graphx-spark3_2.12-0.12.3.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.antlr_antlr4-runtime-4.9.3.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.antlr_antlr4-runtime-4.9.3.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.antlr_antlr4-runtime-4.9.3.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.apache.kafka_kafka-clients-3.4.1.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.kafka_kafka-clients-3.4.1.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/io.delta_delta-storage-3.3.2.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/io.delta_delta-storage-3.3.2.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.delta_delta-storage-3.3.2.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/com.amazonaws_aws-java-sdk-core-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/com.amazonaws_aws-java-sdk-core-1.12.262.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-core-1.12.262.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.apache.httpcomponents_httpcore-4.4.13.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.apache.httpcomponents_httpcore-4.4.13.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.httpcomponents_httpcore-4.4.13.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.apache.datasketches_datasketches-memory-3.0.2.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.apache.datasketches_datasketches-memory-3.0.2.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.datasketches_datasketches-memory-3.0.2.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.apache.commons_commons-pool2-2.11.1.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.commons_commons-pool2-2.11.1.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/com.amazonaws_aws-java-sdk-dynamodb-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/com.amazonaws_aws-java-sdk-dynamodb-1.12.262.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-dynamodb-1.12.262.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/com.fasterxml.jackson.core_jackson-databind-2.12.6.1.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/com.fasterxml.jackson.core_jackson-databind-2.12.6.1.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.core_jackson-databind-2.12.6.1.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/com.amazonaws_aws-java-sdk-kms-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/com.amazonaws_aws-java-sdk-kms-1.12.262.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-kms-1.12.262.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/commons-logging_commons-logging-1.1.3.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/commons-logging_commons-logging-1.1.3.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.xerial.snappy_snappy-java-1.1.10.5.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/software.amazon.ion_ion-java-1.0.2.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/software.amazon.ion_ion-java-1.0.2.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/software.amazon.ion_ion-java-1.0.2.jar
+26/11/30 15:08:18 INFO Executor: Fetching file:///ivy/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO Utils: /ivy/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.hadoop_hadoop-aws-3.3.4.jar
+26/11/30 15:08:18 INFO Executor: Fetching spark://jupyter:44129/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1796051294786
+26/11/30 15:08:18 INFO TransportClientFactory: Successfully created connection to jupyter/172.22.0.8:44129 after 62 ms (0 ms spent in bootstraps)
+26/11/30 15:08:18 INFO Utils: Fetching spark://jupyter:44129/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp15147431354599144305.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp15147431354599144305.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp3920827979516655636.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp3920827979516655636.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.6.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp10171615106363416459.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp10171615106363416459.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.6.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp14261872551680246380.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp14261872551680246380.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.hadoop_hadoop-client-api-3.3.4.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.hadoop_hadoop-client-api-3.3.4.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/com.fasterxml.jackson.core_jackson-annotations-2.12.6.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/com.fasterxml.jackson.core_jackson-annotations-2.12.6.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp9203753348536380703.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp9203753348536380703.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.core_jackson-annotations-2.12.6.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.core_jackson-annotations-2.12.6.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/org.apache.httpcomponents_httpclient-4.5.13.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/org.apache.httpcomponents_httpclient-4.5.13.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp16169736740853468489.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp16169736740853468489.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.httpcomponents_httpclient-4.5.13.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.httpcomponents_httpclient-4.5.13.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/com.amazonaws_jmespath-java-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/com.amazonaws_jmespath-java-1.12.262.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp13505964886130349500.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp13505964886130349500.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_jmespath-java-1.12.262.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_jmespath-java-1.12.262.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/commons-logging_commons-logging-1.1.3.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp15677406759683909593.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp15677406759683909593.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/commons-logging_commons-logging-1.1.3.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/commons-logging_commons-logging-1.1.3.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/io.delta_delta-spark_2.12-3.3.2.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/io.delta_delta-spark_2.12-3.3.2.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp13034434577802167159.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp13034434577802167159.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.delta_delta-spark_2.12-3.3.2.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.delta_delta-spark_2.12-3.3.2.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/com.amazonaws_aws-java-sdk-dynamodb-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/com.amazonaws_aws-java-sdk-dynamodb-1.12.262.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp4982019573792237521.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp4982019573792237521.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-dynamodb-1.12.262.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-dynamodb-1.12.262.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/org.xerial.snappy_snappy-java-1.1.10.5.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp14513968732283195548.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp14513968732283195548.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.xerial.snappy_snappy-java-1.1.10.5.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.xerial.snappy_snappy-java-1.1.10.5.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/com.amazonaws_aws-java-sdk-kms-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/com.amazonaws_aws-java-sdk-kms-1.12.262.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp5097555744214526935.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp5097555744214526935.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-kms-1.12.262.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-kms-1.12.262.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/commons-codec_commons-codec-1.15.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/commons-codec_commons-codec-1.15.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp16357294500189055589.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp16357294500189055589.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/commons-codec_commons-codec-1.15.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/commons-codec_commons-codec-1.15.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp3232098546186801675.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp3232098546186801675.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.google.code.findbugs_jsr305-3.0.0.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.google.code.findbugs_jsr305-3.0.0.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/com.fasterxml.jackson.core_jackson-core-2.12.6.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/com.fasterxml.jackson.core_jackson-core-2.12.6.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp4214270605540510249.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp4214270605540510249.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.core_jackson-core-2.12.6.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.core_jackson-core-2.12.6.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/org.apache.commons_commons-pool2-2.11.1.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp11451685074641200758.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp11451685074641200758.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.commons_commons-pool2-2.11.1.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.commons_commons-pool2-2.11.1.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp5877192629413421501.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp5877192629413421501.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.wildfly.openssl_wildfly-openssl-1.0.7.Final.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/org.lz4_lz4-java-1.8.0.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp13523454415939707748.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp13523454415939707748.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.lz4_lz4-java-1.8.0.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.lz4_lz4-java-1.8.0.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/software.amazon.ion_ion-java-1.0.2.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/software.amazon.ion_ion-java-1.0.2.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp18074845968457238535.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp18074845968457238535.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/software.amazon.ion_ion-java-1.0.2.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/software.amazon.ion_ion-java-1.0.2.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/com.amazonaws_aws-java-sdk-core-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/com.amazonaws_aws-java-sdk-core-1.12.262.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp4591484304220912534.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp4591484304220912534.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-core-1.12.262.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-core-1.12.262.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/org.apache.kafka_kafka-clients-3.4.1.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp6825234835810479621.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp6825234835810479621.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.kafka_kafka-clients-3.4.1.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.kafka_kafka-clients-3.4.1.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/io.graphframes_graphframes-spark3_2.12-0.12.3.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/io.graphframes_graphframes-spark3_2.12-0.12.3.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp10691471651229100504.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp10691471651229100504.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.graphframes_graphframes-spark3_2.12-0.12.3.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.graphframes_graphframes-spark3_2.12-0.12.3.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/org.apache.hadoop_hadoop-aws-3.3.4.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp15743421747562810825.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp15743421747562810825.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.hadoop_hadoop-aws-3.3.4.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.hadoop_hadoop-aws-3.3.4.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/org.apache.datasketches_datasketches-java-6.2.0.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/org.apache.datasketches_datasketches-java-6.2.0.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp7944888167900282992.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp7944888167900282992.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.datasketches_datasketches-java-6.2.0.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.datasketches_datasketches-java-6.2.0.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/org.slf4j_slf4j-api-2.0.7.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp16726929141178421217.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp16726929141178421217.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.slf4j_slf4j-api-2.0.7.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.slf4j_slf4j-api-2.0.7.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/com.fasterxml.jackson.core_jackson-databind-2.12.6.1.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/com.fasterxml.jackson.core_jackson-databind-2.12.6.1.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp14519216775202730771.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp14519216775202730771.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.core_jackson-databind-2.12.6.1.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.core_jackson-databind-2.12.6.1.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/com.amazonaws_aws-java-sdk-sts-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/com.amazonaws_aws-java-sdk-sts-1.12.262.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp5614197553043008195.tmp
+26/11/30 15:08:20 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp5614197553043008195.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-sts-1.12.262.jar
+26/11/30 15:08:20 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-sts-1.12.262.jar to class loader default
+26/11/30 15:08:20 INFO Executor: Fetching spark://jupyter:44129/jars/com.amazonaws_aws-java-sdk-s3-1.12.262.jar with timestamp 1796051294786
+26/11/30 15:08:20 INFO Utils: Fetching spark://jupyter:44129/jars/com.amazonaws_aws-java-sdk-s3-1.12.262.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp12069416760774310258.tmp
+26/11/30 15:08:21 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp12069416760774310258.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-s3-1.12.262.jar
+26/11/30 15:08:21 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.amazonaws_aws-java-sdk-s3-1.12.262.jar to class loader default
+26/11/30 15:08:21 INFO Executor: Fetching spark://jupyter:44129/jars/org.antlr_antlr4-runtime-4.9.3.jar with timestamp 1796051294786
+26/11/30 15:08:21 INFO Utils: Fetching spark://jupyter:44129/jars/org.antlr_antlr4-runtime-4.9.3.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp10063482674304901319.tmp
+26/11/30 15:08:21 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp10063482674304901319.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.antlr_antlr4-runtime-4.9.3.jar
+26/11/30 15:08:21 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.antlr_antlr4-runtime-4.9.3.jar to class loader default
+26/11/30 15:08:21 INFO Executor: Fetching spark://jupyter:44129/jars/joda-time_joda-time-2.8.1.jar with timestamp 1796051294786
+26/11/30 15:08:21 INFO Utils: Fetching spark://jupyter:44129/jars/joda-time_joda-time-2.8.1.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp1790536992101320090.tmp
+26/11/30 15:08:21 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp1790536992101320090.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/joda-time_joda-time-2.8.1.jar
+26/11/30 15:08:21 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/joda-time_joda-time-2.8.1.jar to class loader default
+26/11/30 15:08:21 INFO Executor: Fetching spark://jupyter:44129/jars/org.apache.httpcomponents_httpcore-4.4.13.jar with timestamp 1796051294786
+26/11/30 15:08:21 INFO Utils: Fetching spark://jupyter:44129/jars/org.apache.httpcomponents_httpcore-4.4.13.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp8857913557006361511.tmp
+26/11/30 15:08:21 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp8857913557006361511.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.httpcomponents_httpcore-4.4.13.jar
+26/11/30 15:08:21 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.httpcomponents_httpcore-4.4.13.jar to class loader default
+26/11/30 15:08:21 INFO Executor: Fetching spark://jupyter:44129/jars/com.fasterxml.jackson.dataformat_jackson-dataformat-cbor-2.12.6.jar with timestamp 1796051294786
+26/11/30 15:08:21 INFO Utils: Fetching spark://jupyter:44129/jars/com.fasterxml.jackson.dataformat_jackson-dataformat-cbor-2.12.6.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp957661453950769979.tmp
+26/11/30 15:08:21 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp957661453950769979.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.dataformat_jackson-dataformat-cbor-2.12.6.jar
+26/11/30 15:08:21 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/com.fasterxml.jackson.dataformat_jackson-dataformat-cbor-2.12.6.jar to class loader default
+26/11/30 15:08:21 INFO Executor: Fetching spark://jupyter:44129/jars/io.delta_delta-storage-3.3.2.jar with timestamp 1796051294786
+26/11/30 15:08:21 INFO Utils: Fetching spark://jupyter:44129/jars/io.delta_delta-storage-3.3.2.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp1151699553125652613.tmp
+26/11/30 15:08:21 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp1151699553125652613.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.delta_delta-storage-3.3.2.jar
+26/11/30 15:08:21 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.delta_delta-storage-3.3.2.jar to class loader default
+26/11/30 15:08:21 INFO Executor: Fetching spark://jupyter:44129/jars/io.graphframes_graphframes-graphx-spark3_2.12-0.12.3.jar with timestamp 1796051294786
+26/11/30 15:08:21 INFO Utils: Fetching spark://jupyter:44129/jars/io.graphframes_graphframes-graphx-spark3_2.12-0.12.3.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp2679779760435746152.tmp
+26/11/30 15:08:21 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp2679779760435746152.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.graphframes_graphframes-graphx-spark3_2.12-0.12.3.jar
+26/11/30 15:08:21 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/io.graphframes_graphframes-graphx-spark3_2.12-0.12.3.jar to class loader default
+26/11/30 15:08:21 INFO Executor: Fetching spark://jupyter:44129/jars/org.apache.datasketches_datasketches-memory-3.0.2.jar with timestamp 1796051294786
+26/11/30 15:08:21 INFO Utils: Fetching spark://jupyter:44129/jars/org.apache.datasketches_datasketches-memory-3.0.2.jar to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp8067519401059080404.tmp
+26/11/30 15:08:21 INFO Utils: /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/fetchFileTemp8067519401059080404.tmp has been previously copied to /tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.datasketches_datasketches-memory-3.0.2.jar
+26/11/30 15:08:21 INFO Executor: Adding file:/tmp/spark-119f0d13-e31c-4060-b970-5ee6c08bac65/userFiles-4dfebcc2-1d3e-4908-b67b-c51ff9164d39/org.apache.datasketches_datasketches-memory-3.0.2.jar to class loader default
+26/11/30 15:08:21 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33205.
+26/11/30 15:08:21 INFO NettyBlockTransferService: Server created on jupyter:33205
+26/11/30 15:08:21 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/30 15:08:21 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, jupyter, 33205, None)
+26/11/30 15:08:21 INFO BlockManagerMasterEndpoint: Registering block manager jupyter:33205 with 127.2 MiB RAM, BlockManagerId(driver, jupyter, 33205, None)
+26/11/30 15:08:21 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, jupyter, 33205, None)
+26/11/30 15:08:21 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, jupyter, 33205, None)
+26/11/30 15:08:23 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+Spark 3.5.6 S3A MinIO : 40 établissements relus

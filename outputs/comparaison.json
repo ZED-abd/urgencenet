@@ -1,0 +1,13 @@
+{
+  "identiques": true,
+  "colonnes": [
+    "sha256",
+    "brut",
+    "net",
+    "doublons",
+    "ville",
+    "priorite",
+    "top"
+  ],
+  "sha256": "9c4e4fcd2318de654a74ac73b184bddac2d5cc6684d23e05867d5047f127c28b"
+}

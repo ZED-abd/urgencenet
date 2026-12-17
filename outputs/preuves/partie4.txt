@@ -1,0 +1,357 @@
+:: loading settings :: file = /projet/scripts/ivysettings.xml
+:: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /ivy/cache
+The jars for the packages stored in: /ivy/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+com.amazonaws#aws-java-sdk-s3 added as a dependency
+com.amazonaws#aws-java-sdk-sts added as a dependency
+com.amazonaws#aws-java-sdk-dynamodb added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-bedbc4ea-c0c8-468d-bd20-040fd1fa2ef1;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in maven-central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in maven-central
+	found com.amazonaws#aws-java-sdk-s3;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-kms;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-core;1.12.262 in maven-central
+	found commons-logging#commons-logging;1.1.3 in maven-central
+	found commons-codec#commons-codec;1.15 in maven-central
+	found org.apache.httpcomponents#httpclient;4.5.13 in maven-central
+	found org.apache.httpcomponents#httpcore;4.4.13 in maven-central
+	found software.amazon.ion#ion-java;1.0.2 in maven-central
+	found com.fasterxml.jackson.core#jackson-databind;2.12.6.1 in maven-central
+	found com.fasterxml.jackson.core#jackson-annotations;2.12.6 in maven-central
+	found com.fasterxml.jackson.core#jackson-core;2.12.6 in maven-central
+	found com.fasterxml.jackson.dataformat#jackson-dataformat-cbor;2.12.6 in maven-central
+	found joda-time#joda-time;2.8.1 in maven-central
+	found com.amazonaws#jmespath-java;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-sts;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-dynamodb;1.12.262 in maven-central
+	found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.6 in maven-central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.6 in maven-central
+	found org.apache.kafka#kafka-clients;3.4.1 in maven-central
+	found org.lz4#lz4-java;1.8.0 in maven-central
+	found org.xerial.snappy#snappy-java;1.1.10.5 in maven-central
+	found org.slf4j#slf4j-api;2.0.7 in maven-central
+	found org.apache.hadoop#hadoop-client-runtime;3.3.4 in maven-central
+	found org.apache.hadoop#hadoop-client-api;3.3.4 in maven-central
+	found com.google.code.findbugs#jsr305;3.0.0 in maven-central
+	found org.apache.commons#commons-pool2;2.11.1 in maven-central
+:: resolution report :: resolve 2699ms :: artifacts dl 51ms
+	:: evicted modules:
+	commons-logging#commons-logging;1.2 by [commons-logging#commons-logging;1.1.3] in [default]
+	commons-codec#commons-codec;1.11 by [commons-codec#commons-codec;1.15] in [default]
+	com.fasterxml.jackson.core#jackson-databind;2.12.6 by [com.fasterxml.jackson.core#jackson-databind;2.12.6.1] in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   31  |   0   |   0   |   3   ||   28  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-bedbc4ea-c0c8-468d-bd20-040fd1fa2ef1
+	confs: [default]
+	0 artifacts copied, 28 already retrieved (0kB/26ms)
+26/11/30 15:14:18 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/30 15:14:28 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+26/11/30 15:14:32 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/11/30 15:14:34 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/11/30 15:14:34 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/11/30 15:14:34 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/11/30 15:14:34 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/11/30 15:14:35 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/11/30 15:14:35 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+Requêtes Partie 4 actives
+26/11/30 15:14:36 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+[Stage 0:>                                                          (0 + 1) / 1][Stage 0:>                  (0 + 1) / 1][Stage 1:>                  (0 + 1) / 1][Stage 0:>    (0 + 1) / 1][Stage 1:>    (0 + 1) / 1][Stage 3:>    (0 + 0) / 4]                                                                                -------------------------------------------
+Batch: 0
+-------------------------------------------
++-----+---------+------+
+|value|partition|offset|
++-----+---------+------+
++-----+---------+------+
+
+[Stage 1:>    (0 + 1) / 1][Stage 3:>    (0 + 1) / 4][Stage 5:>    (0 + 0) / 4]                                                                                [Stage 3:>                  (0 + 2) / 4][Stage 5:>                  (0 + 0) / 4][Stage 3:=========>         (2 + 2) / 4][Stage 5:>                  (0 + 0) / 4][Stage 3:==============>    (3 + 1) / 4][Stage 5:>                  (0 + 1) / 4]                                                                                -------------------------------------------
+Batch: 0
+-------------------------------------------
++----+--------+-----+
+|city|priority|count|
++----+--------+-----+
++----+--------+-----+
+
+26/11/30 15:14:46 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 11048 milliseconds
+[Stage 5:>                                                          (0 + 2) / 4][Stage 5:=============================>                             (2 + 2) / 4]                                                                                -------------------------------------------
+Batch: 0
+-------------------------------------------
++------+----+--------+-----+
+|window|city|priority|count|
++------+----+--------+-----+
++------+----+--------+-----+
+
+26/11/30 15:14:47 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 11104 milliseconds
+[Stage 6:>                  (0 + 1) / 1][Stage 7:>                  (0 + 0) / 1][Stage 6:>    (0 + 1) / 1][Stage 7:>    (0 + 0) / 1][Stage 8:>    (0 + 0) / 1]                                                                                -------------------------------------------
+Batch: 1
+-------------------------------------------
+[Stage 7:>    (0 + 1) / 1][Stage 8:>    (0 + 0) / 1][Stage 10:>   (0 + 0) / 1]                                                                                [Stage 8:>                  (0 + 1) / 1][Stage 10:>                 (0 + 0) / 1]+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+------+
+|value                                                                                                                                                                                                                                                  |partition|offset|
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+------+
+|{"visit_id": "V-DEMO-20261130151438-kpi", "patient_id": "P-DEMO", "facility_id": "F-001", "city": "Casablanca", "status": "ARRIVED", "event_time": "2026-11-30T14:39:38Z", "department": "Médecine générale"}                                          |1        |42    |
+|{"visit_id": "V-DEMO-20261130151438-kpi", "patient_id": "P-DEMO", "facility_id": "F-001", "city": "Casablanca", "status": "TRIAGED", "event_time": "2026-11-30T14:40:38Z", "department": "Médecine générale", "priority": 2, "desk_id": "T-CAS-01"}    |1        |43    |
+|{"visit_id": "V-DEMO-20261130151438-kpi", "patient_id": "P-DEMO", "facility_id": "F-001", "city": "Casablanca", "status": "CARE_STARTED", "event_time": "2026-11-30T14:44:38Z", "department": "Médecine générale", "priority": 2, "wait_minutes": 5}   |1        |44    |
+|{"visit_id": "V-DEMO-20261130151438-advance", "patient_id": "P-DEMO", "facility_id": "F-001", "city": "Casablanca", "status": "TRIAGED", "event_time": "2026-11-30T15:09:38Z", "department": "Médecine générale", "priority": 3, "desk_id": "T-CAS-01"}|1        |45    |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+------+
+
+[Stage 10:>                                                         (0 + 1) / 1][Stage 9:====>              (1 + 1) / 4][Stage 10:>                 (0 + 1) / 1][Stage 9:==============>                                            (1 + 2) / 4][Stage 9:=============================>                             (2 + 1) / 4][Stage 9:==============>    (3 + 1) / 4][Stage 11:>                 (0 + 1) / 4]                                                                                -------------------------------------------
+Batch: 1
+-------------------------------------------
++----------+--------+-----+
+|      city|priority|count|
++----------+--------+-----+
+|Casablanca|       2|    1|
+|Casablanca|       3|    1|
++----------+--------+-----+
+
+[Stage 11:==============>                                           (1 + 2) / 4][Stage 11:===========================================>              (3 + 1) / 4]                                                                                -------------------------------------------
+Batch: 1
+-------------------------------------------
++------------------------------------------+----------+--------+-----+
+|window                                    |city      |priority|count|
++------------------------------------------+----------+--------+-----+
+|{2026-11-30 14:40:00, 2026-11-30 14:41:00}|Casablanca|2       |1    |
+|{2026-11-30 15:09:00, 2026-11-30 15:10:00}|Casablanca|3       |1    |
++------------------------------------------+----------+--------+-----+
+
+{"query": "triage_watermark", "batch": 1, "input_rows": 4, "event_time": {"avg": "2026-11-30T14:55:08.000Z", "max": "2026-11-30T15:09:38.000Z", "min": "2026-11-30T14:40:38.000Z", "watermark": "1970-01-01T00:00:00.000Z"}, "rows_dropped_by_watermark": 0}
+[Stage 13:>                                                         (0 + 2) / 4][Stage 13:=============================>                            (2 + 2) / 4][Stage 13:===========================================>              (3 + 1) / 4]-------------------------------------------
+Batch: 2
+-------------------------------------------
+                                                                                +------+----+--------+-----+
+|window|city|priority|count|
++------+----+--------+-----+
++------+----+--------+-----+
+
+[Stage 14:>                                                         (0 + 1) / 1][Stage 14:>                 (0 + 1) / 1][Stage 15:>                 (0 + 0) / 1][Stage 14:>   (0 + 1) / 1][Stage 15:>   (0 + 0) / 1][Stage 16:>   (0 + 0) / 1]                                                                                [Stage 15:>   (0 + 1) / 1][Stage 16:>   (0 + 0) / 1][Stage 18:>   (0 + 0) / 1]                                                                                -------------------------------------------
+Batch: 2
+-------------------------------------------
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+------+
+|value                                                                                                                                                                                                                                               |partition|offset|
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+------+
+|{"visit_id": "V-DEMO-20261130151438-late", "patient_id": "P-DEMO", "facility_id": "F-001", "city": "Casablanca", "status": "TRIAGED", "event_time": "2026-11-30T14:54:38Z", "department": "Médecine générale", "priority": 1, "desk_id": "T-CAS-01"}|0        |33    |
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+------+
+
+[Stage 16:>                 (0 + 1) / 1][Stage 18:>                 (0 + 0) / 1][Stage 18:>                                                         (0 + 1) / 1][Stage 17:>                 (0 + 1) / 4][Stage 18:>                 (0 + 1) / 1][Stage 17:====>             (1 + 1) / 4][Stage 18:>                 (0 + 1) / 1][Stage 17:==============>                                           (1 + 2) / 4][Stage 17:=============================>                            (2 + 1) / 4][Stage 17:===========================================>              (3 + 1) / 4][Stage 17:=============>    (3 + 1) / 4][Stage 19:>                 (0 + 1) / 4]-------------------------------------------
+Batch: 2
+-------------------------------------------
+                                                                                +----------+--------+-----+
+|      city|priority|count|
++----------+--------+-----+
+|Casablanca|       2|    1|
+|Casablanca|       1|    1|
+|Casablanca|       3|    1|
++----------+--------+-----+
+
+[Stage 19:=============================>                            (2 + 2) / 4][Stage 19:===========================================>              (3 + 1) / 4]                                                                                -------------------------------------------
+Batch: 3
+-------------------------------------------
++------+----+--------+-----+
+|window|city|priority|count|
++------+----+--------+-----+
++------+----+--------+-----+
+
+{"query": "triage_watermark", "batch": 3, "input_rows": 1, "event_time": {"avg": "2026-11-30T14:54:38.000Z", "max": "2026-11-30T14:54:38.000Z", "min": "2026-11-30T14:54:38.000Z", "watermark": "2026-11-30T14:59:38.000Z"}, "rows_dropped_by_watermark": 1}
+[Stage 20:============>     (2 + 1) / 3][Stage 21:>                 (0 + 1) / 3]                                                                                -------------------------------------------
+Batch: 3
+-------------------------------------------
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+------+
+|value                                                                                                                                                                                                                                                                          |partition|offset|
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+------+
+|{"visit_id": "V-605215236", "patient_id": "P-04870", "facility_id": "F-014", "city": "Casablanca", "status": "CARE_STARTED", "priority": 4, "wait_minutes": 198, "department": "Médecine générale", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:02:13Z"}|1        |46    |
+|{"visit_id": "V-605273870", "patient_id": "P-16883", "facility_id": "F-001", "city": "Casablanca", "status": "TRIAGED", "priority": 4, "wait_minutes": null, "department": "Cardiologie", "desk_id": "T-CAS-02", "transfer_to": null, "event_time": "2026-11-30T15:15:16Z"}    |1        |47    |
+|{"visit_id": "V-605218262", "patient_id": "P-01961", "facility_id": "F-016", "city": "Rabat", "status": "DISCHARGED", "priority": 5, "wait_minutes": null, "department": "Traumatologie", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:15:16Z"}          |1        |48    |
+|{"visit_id": "V-605255085", "patient_id": "P-09135", "facility_id": "F-031", "city": "Marrakech", "status": "CARE_STARTED", "priority": 4, "wait_minutes": 78, "department": "Pneumologie", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:15:17Z"}        |1        |49    |
+|{"visit_id": "V-605279144", "patient_id": "P-01774", "facility_id": "F-034", "city": "Marrakech", "status": "ARRIVED", "priority": null, "wait_minutes": null, "department": "Traumatologie", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:15:17Z"}      |1        |50    |
+|{"visit_id": "V-605252189", "patient_id": "P-06769", "facility_id": "F-038", "city": "Marrakech", "status": "DISCHARGED", "priority": 3, "wait_minutes": null, "department": "Médecine générale", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:15:17Z"}  |1        |51    |
+|{"visit_id": "V-605277059", "patient_id": "P-17924", "facility_id": "F-025", "city": "Tanger", "status": "TRIAGED", "priority": 3, "wait_minutes": null, "department": "Médecine générale", "desk_id": "T-TAN-07", "transfer_to": null, "event_time": "2026-11-30T15:15:17Z"}  |1        |52    |
+|{"visit_id": "V-605272520", "patient_id": "P-18016", "facility_id": "F-016", "city": "Rabat", "status": "TRIAGED", "priority": 3, "wait_minutes": null, "department": "Médecine générale", "desk_id": "T-RAB-05", "transfer_to": null, "event_time": "2026-11-30T15:15:17Z"}   |1        |53    |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+------+
+only showing top 8 rows
+
+[Stage 21:==> (2 + 1) / 3][Stage 22:=>  (1 + 0) / 3][Stage 24:>   (0 + 1) / 3]                                                                                [Stage 22:============>     (2 + 1) / 3][Stage 24:======>           (1 + 0) / 3][Stage 24:===================>                                      (1 + 1) / 3][Stage 24:======================================>                   (2 + 0) / 3][Stage 23:=========>        (2 + 2) / 4][Stage 24:============>     (2 + 0) / 3]                                                                                -------------------------------------------
+Batch: 3
+-------------------------------------------
++----------+--------+-----+
+|      city|priority|count|
++----------+--------+-----+
+|Casablanca|       5|   11|
+|     Rabat|       4|    8|
+|    Tanger|       5|    2|
+|    Tanger|       3|   10|
+|    Tanger|       2|    2|
+|     Rabat|       5|    5|
+|     Rabat|       2|    1|
+| Marrakech|       5|    4|
+| Marrakech|       3|    5|
+| Marrakech|       4|    9|
+| Marrakech|       1|    2|
+|Casablanca|       2|   11|
+|    Tanger|       4|    8|
+| Marrakech|       2|    2|
+|Casablanca|       1|    2|
+|Casablanca|       4|   18|
+|Casablanca|       3|   19|
+|     Rabat|       3|    5|
++----------+--------+-----+
+
+[Stage 25:=============================>                            (2 + 2) / 4]                                                                                -------------------------------------------
+Batch: 4
+-------------------------------------------
++------------------------------------------+---------+--------+-----+
+|window                                    |city     |priority|count|
++------------------------------------------+---------+--------+-----+
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Rabat    |3       |5    |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Marrakech|3       |4    |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Marrakech|1       |2    |
+|{2026-11-30 15:14:00, 2026-11-30 15:15:00}|Marrakech|3       |1    |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Marrakech|5       |4    |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Tanger   |4       |8    |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Tanger   |2       |2    |
+|{2026-11-30 15:14:00, 2026-11-30 15:15:00}|Marrakech|2       |1    |
++------------------------------------------+---------+--------+-----+
+only showing top 8 rows
+
+{"query": "triage_watermark", "batch": 4, "input_rows": 471, "event_time": {"avg": "2026-11-30T15:15:16.347Z", "max": "2026-11-30T15:15:39.000Z", "min": "2026-11-30T15:05:02.000Z", "watermark": "2026-11-30T14:59:38.000Z"}, "rows_dropped_by_watermark": 0}
+[Stage 26:============>     (2 + 1) / 3][Stage 27:>                 (0 + 1) / 3]                                                                                -------------------------------------------
+Batch: 4
+-------------------------------------------
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+------+
+|value                                                                                                                                                                                                                                                                        |partition|offset|
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+------+
+|{"visit_id": "V-605224091", "patient_id": "P-17362", "facility_id": "F-015", "city": "Rabat", "status": "DISCHARGED", "priority": 3, "wait_minutes": null, "department": "Chirurgie viscérale", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:15:40Z"}  |1        |209   |
+|{"visit_id": "V-605274905", "patient_id": "P-18142", "facility_id": "F-001", "city": "Casablanca", "status": "TRIAGED", "priority": 4, "wait_minutes": null, "department": "Neurologie", "desk_id": "T-CAS-03", "transfer_to": null, "event_time": "2026-11-30T15:15:40Z"}   |1        |210   |
+|{"visit_id": "V-605275829", "patient_id": "P-12874", "facility_id": "F-001", "city": "Casablanca", "status": "TRIAGED", "priority": 5, "wait_minutes": null, "department": "Cardiologie", "desk_id": "T-CAS-02", "transfer_to": null, "event_time": "2026-11-30T15:15:40Z"}  |1        |211   |
+|{"visit_id": "V-605279267", "patient_id": "P-05930", "facility_id": "F-028", "city": "Tanger", "status": "ARRIVED", "priority": null, "wait_minutes": null, "department": "Traumatologie", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:15:40Z"}       |1        |212   |
+|{"visit_id": "V-605238946", "patient_id": "P-04814", "facility_id": "F-001", "city": "Casablanca", "status": "DISCHARGED", "priority": 3, "wait_minutes": null, "department": "Pédiatrie", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:15:40Z"}       |1        |213   |
+|{"visit_id": "V-605278879", "patient_id": "P-11607", "facility_id": "F-030", "city": "Tanger", "status": "ARRIVED", "priority": null, "wait_minutes": null, "department": "Médecine générale", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:14:25Z"}   |1        |214   |
+|{"visit_id": "V-605277159", "patient_id": "P-14407", "facility_id": "F-023", "city": "Rabat", "status": "TRIAGED", "priority": 5, "wait_minutes": null, "department": "Médecine générale", "desk_id": "T-RAB-19", "transfer_to": null, "event_time": "2026-11-30T15:15:40Z"} |1        |215   |
+|{"visit_id": "V-605279268", "patient_id": "P-13742", "facility_id": "F-032", "city": "Marrakech", "status": "ARRIVED", "priority": null, "wait_minutes": null, "department": "Médecine générale", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:15:40Z"}|1        |216   |
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+------+
+only showing top 8 rows
+
+[Stage 30:===================>                                      (1 + 1) / 3][Stage 30:======================================>                   (2 + 0) / 3][Stage 29:=============>    (3 + 1) / 4][Stage 30:============>     (2 + 0) / 3]                                                                                -------------------------------------------
+Batch: 4
+-------------------------------------------
++----------+--------+-----+
+|      city|priority|count|
++----------+--------+-----+
+|     Rabat|       1|    2|
+|Casablanca|       5|   15|
+|    Tanger|       2|    3|
+|     Rabat|       4|   14|
+|    Tanger|       5|    6|
+|    Tanger|       3|   16|
+|     Rabat|       5|    6|
+|     Rabat|       2|    1|
+| Marrakech|       5|    5|
+|    Tanger|       1|    1|
+| Marrakech|       3|   12|
+| Marrakech|       4|   11|
+| Marrakech|       1|    2|
+|Casablanca|       2|   11|
+|    Tanger|       4|   12|
+|Casablanca|       1|    2|
+|Casablanca|       3|   26|
+| Marrakech|       2|    3|
+|Casablanca|       4|   30|
+|     Rabat|       3|   10|
++----------+--------+-----+
+
+-------------------------------------------
+Batch: 5
+-------------------------------------------
++------------------------------------------+----------+--------+-----+
+|window                                    |city      |priority|count|
++------------------------------------------+----------+--------+-----+
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Marrakech |3       |11   |
+|{2026-11-30 15:12:00, 2026-11-30 15:13:00}|Rabat     |4       |1    |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Rabat     |3       |10   |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Tanger    |1       |1    |
+|{2026-11-30 15:14:00, 2026-11-30 15:15:00}|Casablanca|3       |1    |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Marrakech |5       |5    |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Tanger    |4       |12   |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Tanger    |2       |3    |
++------------------------------------------+----------+--------+-----+
+only showing top 8 rows
+
+{"query": "triage_watermark", "batch": 5, "input_rows": 225, "event_time": {"avg": "2026-11-30T15:15:38.218Z", "max": "2026-11-30T15:15:49.000Z", "min": "2026-11-30T15:12:41.000Z", "watermark": "2026-11-30T15:05:39.000Z"}, "rows_dropped_by_watermark": 0}
+[Stage 32:============>     (2 + 1) / 3][Stage 33:>                 (0 + 1) / 3][Stage 32:==> (2 + 1) / 3][Stage 33:>   (0 + 1) / 3][Stage 34:>   (0 + 0) / 3]                                                                                -------------------------------------------
+Batch: 5
+-------------------------------------------
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+------+
+|value                                                                                                                                                                                                                                                                          |partition|offset|
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+------+
+|{"visit_id": "V-605203313", "patient_id": "P-15843", "facility_id": "F-030", "city": "Tanger", "status": "CARE_STARTED", "priority": 4, "wait_minutes": 252, "department": "Pédiatrie", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:15:50Z"}            |1        |286   |
+|{"visit_id": "V-605272626", "patient_id": "P-04841", "facility_id": "F-031", "city": "Marrakech", "status": "CARE_STARTED", "priority": 3, "wait_minutes": 21, "department": "Pneumologie", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:15:50Z"}        |1        |287   |
+|{"visit_id": "V-605207309", "patient_id": "P-19273", "facility_id": "F-016", "city": "Rabat", "status": "DISCHARGED", "priority": 4, "wait_minutes": null, "department": "Médecine générale", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:15:50Z"}      |1        |288   |
+|{"visit_id": "V-605214144", "patient_id": "P-07845", "facility_id": "F-015", "city": "Rabat", "status": "DISCHARGED", "priority": 2, "wait_minutes": null, "department": "Gynécologie-Obstétrique", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:15:50Z"}|1        |289   |
+|{"visit_id": "V-605275444", "patient_id": "P-16215", "facility_id": "F-012", "city": "Casablanca", "status": "TRIAGED", "priority": 3, "wait_minutes": null, "department": "Traumatologie", "desk_id": "T-CAS-22", "transfer_to": null, "event_time": "2026-11-30T15:15:50Z"}  |1        |290   |
+|{"visit_id": "V-605279314", "patient_id": "P-00964", "facility_id": "F-001", "city": "Casablanca", "status": "ARRIVED", "priority": null, "wait_minutes": null, "department": "Pédiatrie", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:15:50Z"}         |1        |291   |
+|{"visit_id": "V-605279315", "patient_id": "P-06670", "facility_id": "F-027", "city": "Tanger", "status": "ARRIVED", "priority": null, "wait_minutes": null, "department": "Traumatologie", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:15:50Z"}         |1        |292   |
+|{"visit_id": "V-605279316", "patient_id": "P-15297", "facility_id": "F-006", "city": "Casablanca", "status": "ARRIVED", "priority": null, "wait_minutes": null, "department": "Médecine générale", "desk_id": null, "transfer_to": null, "event_time": "2026-11-30T15:15:50Z"} |1        |293   |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+------+
+only showing top 8 rows
+
+[Stage 33:=>  (1 + 1) / 3][Stage 34:>   (0 + 1) / 3][Stage 36:>   (0 + 0) / 3][Stage 33:==> (2 + 1) / 3][Stage 34:=>  (1 + 0) / 3][Stage 36:>   (0 + 1) / 3]                                                                                [Stage 34:============>     (2 + 1) / 3][Stage 36:======>           (1 + 0) / 3][Stage 36:===================>                                      (1 + 1) / 3][Stage 35:=========>        (2 + 1) / 4][Stage 36:============>     (2 + 0) / 3][Stage 35:=============>    (3 + 1) / 4][Stage 36:============>     (2 + 0) / 3]                                                                                -------------------------------------------
+Batch: 5
+-------------------------------------------
++----------+--------+-----+
+|      city|priority|count|
++----------+--------+-----+
+|     Rabat|       1|    3|
+|Casablanca|       5|   18|
+|    Tanger|       2|    3|
+|     Rabat|       4|   20|
+|    Tanger|       5|    6|
+|    Tanger|       3|   18|
+|     Rabat|       5|    6|
+|     Rabat|       2|    1|
+| Marrakech|       5|    6|
+|    Tanger|       1|    1|
+| Marrakech|       3|   15|
+| Marrakech|       4|   11|
+| Marrakech|       1|    2|
+|Casablanca|       2|   12|
+|    Tanger|       4|   13|
+|Casablanca|       1|    3|
+|Casablanca|       3|   33|
+| Marrakech|       2|    3|
+|Casablanca|       4|   31|
+|     Rabat|       3|   13|
++----------+--------+-----+
+
+-------------------------------------------
+Batch: 6
+-------------------------------------------
++------------------------------------------+----------+--------+-----+
+|window                                    |city      |priority|count|
++------------------------------------------+----------+--------+-----+
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Marrakech |3       |14   |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Rabat     |3       |13   |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Marrakech |5       |6    |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Casablanca|1       |2    |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Tanger    |4       |13   |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Rabat     |1       |3    |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Tanger    |3       |16   |
+|{2026-11-30 15:15:00, 2026-11-30 15:16:00}|Rabat     |4       |19   |
++------------------------------------------+----------+--------+-----+
+only showing top 8 rows
+
+{"query": "triage_watermark", "batch": 6, "input_rows": 104, "event_time": {"avg": "2026-11-30T15:15:51.933Z", "max": "2026-11-30T15:15:54.000Z", "min": "2026-11-30T15:15:50.000Z", "watermark": "2026-11-30T15:05:49.000Z"}, "rows_dropped_by_watermark": 0}
+-------------------------------------------
+Batch: 7
+-------------------------------------------
++------+----+--------+-----+
+|window|city|priority|count|
++------+----+--------+-----+
++------+----+--------+-----+
+

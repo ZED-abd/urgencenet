@@ -1,0 +1,539 @@
+ Image urgencenet/spark-jupyter:3.5.6 Building 
+ Image urgencenet/minio:RELEASE.2025-04-22T22-12-26Z Building 
+ Image urgencenet/mc:RELEASE.2025-04-16T18-13-26Z Building 
+ Image urgencenet/spark-jupyter:3.5.6 Building 
+ Image urgencenet/spark-jupyter:3.5.6 Building 
+ Image urgencenet/spark-jupyter:3.5.6 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 4.89kB done
+#1 DONE 0.0s
+
+#2 [mc internal] load build definition from Dockerfile.minio
+#2 transferring dockerfile: 583B 0.0s done
+#2 DONE 0.1s
+
+#3 [jupyter internal] load build definition from Dockerfile
+#3 transferring dockerfile: 400B 0.0s done
+#3 DONE 0.1s
+
+#4 [spark-worker-1 internal] load metadata for docker.io/library/spark:3.5.6-scala2.12-java17-python3-ubuntu
+#4 DONE 0.1s
+
+#5 [spark-worker-2 internal] load .dockerignore
+#5 transferring context: 105B 0.0s done
+#5 DONE 0.0s
+
+#6 [spark-worker-1 1/3] FROM docker.io/library/spark:3.5.6-scala2.12-java17-python3-ubuntu@sha256:5040bcc785d7b0935040fde279add3091eaaa1fe1a122745dd1ec545e67d834b
+#6 resolve docker.io/library/spark:3.5.6-scala2.12-java17-python3-ubuntu@sha256:5040bcc785d7b0935040fde279add3091eaaa1fe1a122745dd1ec545e67d834b 0.1s done
+#6 resolve docker.io/library/spark:3.5.6-scala2.12-java17-python3-ubuntu@sha256:5040bcc785d7b0935040fde279add3091eaaa1fe1a122745dd1ec545e67d834b 0.1s done
+#6 DONE 0.1s
+
+#7 [spark-worker-2 2/3] RUN python3 -m pip install --no-cache-dir --retries 8 --timeout 60     jupyterlab==4.2.5 nbconvert==7.16.6 kafka-python==2.2.21 graphframes-py==0.12.3 matplotlib==3.10.1
+#7 CACHED
+
+#8 [jupyter 3/3] WORKDIR /projet
+#8 CACHED
+
+#9 [spark-worker-1] exporting to image
+#9 exporting layers
+#9 exporting layers 0.0s done
+#9 exporting manifest sha256:a2ad33625eeb1086e423e5e980a4d06b9a1b1d14044873214b26d24d768911a4
+#9 exporting manifest sha256:a2ad33625eeb1086e423e5e980a4d06b9a1b1d14044873214b26d24d768911a4 0.3s done
+#9 exporting config sha256:f43f26f5ba75cacaabb676134a6b86525e1fa032e4466873d503f1f65b19317c
+#9 exporting config sha256:f43f26f5ba75cacaabb676134a6b86525e1fa032e4466873d503f1f65b19317c 0.1s done
+#9 exporting attestation manifest sha256:c5f1f4b2fa5382cd5aebca07689053c41d9450b3cb45278f91e2a71213aca6bb
+#9 exporting attestation manifest sha256:c5f1f4b2fa5382cd5aebca07689053c41d9450b3cb45278f91e2a71213aca6bb 0.3s done
+#9 exporting manifest list sha256:46ac2944ef50301ae389a912614bbc9e08a157c6c89910af88ccd244b48d5559
+#9 ...
+
+#10 [jupyter] exporting to image
+#10 exporting layers 0.0s done
+#10 exporting manifest sha256:ac4fdd2948e96ff494d102d6367ea451b4ff2cc44790cbe7ceb275289b65e1b2 0.2s done
+#10 exporting config sha256:06755785904d12367d7af1dacb8563e7455a3b52372c3dfff255e7b5786f4a19 0.1s done
+#10 exporting attestation manifest sha256:8cf1689734f52127a8cb09d20ed9504520df66f1daf7422cada4b12b8d6fde5b 0.3s done
+#10 exporting manifest list sha256:1eaf9029d1fe2c191f6f898e6b38c0d55582cac133fa0f37b7d165dbc86364e5 0.1s done
+#10 naming to docker.io/urgencenet/spark-jupyter:3.5.6 0.1s done
+#10 unpacking to docker.io/urgencenet/spark-jupyter:3.5.6 0.1s done
+#10 DONE 1.1s
+
+#9 [spark-worker-1] exporting to image
+#9 exporting manifest list sha256:46ac2944ef50301ae389a912614bbc9e08a157c6c89910af88ccd244b48d5559 0.1s done
+#9 naming to docker.io/urgencenet/spark-jupyter:3.5.6 0.0s done
+#9 unpacking to docker.io/urgencenet/spark-jupyter:3.5.6 0.1s done
+#9 DONE 1.3s
+
+#11 [spark-worker-2] exporting to image
+#11 exporting layers 0.0s done
+#11 exporting manifest sha256:25a3b8782965f64d1fed9bfead3a78ec508713bfee7c630f87f00ece4985189f 0.3s done
+#11 exporting config sha256:182d8a912f65bd0aa853bad5867d964f101ed1d5eade6b8133e6d59630206bd5 0.1s done
+#11 exporting attestation manifest sha256:73a90839d34534541120848aaa42f1f82fb2f7aaa8204a8a8a156f56f34152cd 0.3s done
+#11 exporting manifest list sha256:c29db230daaca4149211d5383fb7ac394ffbc1a5924390680a7dea71daed39b4 0.1s done
+#11 naming to docker.io/urgencenet/spark-jupyter:3.5.6 0.0s done
+#11 unpacking to docker.io/urgencenet/spark-jupyter:3.5.6 0.1s done
+#11 DONE 1.3s
+
+#12 [spark-master] exporting to image
+#12 exporting layers 0.0s done
+#12 exporting manifest sha256:97c6dd0c05c3faa91efdd6cfb4205692ebb44b943bbaf78010b99c66a8e7b33d 0.4s done
+#12 exporting config sha256:6fd95d4d991cb48e5865d8ea41215fea8adbb7c2e12f3fa23c98d260b0d92aad 0.1s done
+#12 exporting attestation manifest sha256:87312d76e9a57e35a02ced85584d7b14562dd0c2d9f6365b2f3cda8997977dea 0.3s done
+#12 exporting manifest list sha256:77102f9046d927229aa231aef5cf139c84e217f74591927ef3df201b21b24127 0.1s done
+#12 naming to docker.io/urgencenet/spark-jupyter:3.5.6 0.0s done
+#12 unpacking to docker.io/urgencenet/spark-jupyter:3.5.6 0.2s done
+#12 DONE 1.4s
+
+#13 [minio internal] load metadata for docker.io/library/debian:bookworm-slim
+#13 DONE 2.1s
+
+#5 [mc internal] load .dockerignore
+#5 transferring context: 105B 0.0s done
+#5 DONE 0.0s
+
+#14 [mc unpack 2/3] ADD --checksum=sha256:e4e100c6cb5cb7087527602f9a618c60599da345834e497d66f41af18ce730f1 https://github.com/minio/mc/releases/download/RELEASE.2025-04-16T18-13-26Z/mcli_20250416181326.0.0_amd64.deb /tmp/minio-tool.deb
+#14 DONE 0.0s
+
+#15 [minio unpack 2/3] ADD --checksum=sha256:d8898351831761e083e7ba6b74ea7ec478b9a6680794fe92e5e838145341c9c5 https://github.com/minio/minio/releases/download/RELEASE.2025-04-22T22-12-26Z/minio_20250422221226.0.0_amd64.deb /tmp/minio-tool.deb
+#15 DONE 0.0s
+
+#16 [minio unpack 1/3] FROM docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
+#16 resolve docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e 0.1s done
+#16 resolve docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e 0.1s done
+#16 DONE 0.1s
+
+#17 [mc stage-1 2/3] COPY --from=unpack /minio-tool /usr/local/bin/minio-tool
+#17 CACHED
+
+#18 [mc unpack 3/3] RUN dpkg-deb -x /tmp/minio-tool.deb /tmp/package     && find /tmp/package -type f -name "mcli" -exec cp '{}' /minio-tool ;     && test -x /minio-tool
+#18 CACHED
+
+#19 [mc unpack 2/3] ADD --checksum=sha256:e4e100c6cb5cb7087527602f9a618c60599da345834e497d66f41af18ce730f1 https://github.com/minio/mc/releases/download/RELEASE.2025-04-16T18-13-26Z/mcli_20250416181326.0.0_amd64.deb /tmp/minio-tool.deb
+#19 CACHED
+
+#20 [mc stage-1 3/3] RUN ln -s /usr/local/bin/minio-tool "/usr/local/bin/mc"
+#20 CACHED
+
+#21 [minio unpack 3/3] RUN dpkg-deb -x /tmp/minio-tool.deb /tmp/package     && find /tmp/package -type f -name "minio" -exec cp '{}' /minio-tool ;     && test -x /minio-tool
+#21 CACHED
+
+#22 [minio unpack 2/3] ADD --checksum=sha256:d8898351831761e083e7ba6b74ea7ec478b9a6680794fe92e5e838145341c9c5 https://github.com/minio/minio/releases/download/RELEASE.2025-04-22T22-12-26Z/minio_20250422221226.0.0_amd64.deb /tmp/minio-tool.deb
+#22 CACHED
+
+#23 [minio stage-1 2/3] COPY --from=unpack /minio-tool /usr/local/bin/minio-tool
+#23 CACHED
+
+#24 [minio stage-1 3/3] RUN ln -s /usr/local/bin/minio-tool "/usr/local/bin/minio"
+#24 CACHED
+
+#25 [mc] exporting to image
+#25 exporting layers done
+#25 exporting manifest sha256:4198836ea5e62322a00762fff6132f3f37a8c1be10c538bfd0a980dde0cd6245 0.0s done
+#25 exporting config sha256:6c34c2b7b414d14c7b38b664d3a51defd7bb4708755c2af29e1dbbcbd70a712d 0.0s done
+#25 exporting attestation manifest sha256:fb8a7e9bdc44cd5fcac0b34a05b62a7cb1b76b6c2fe9be795639791fc70c577f
+#25 exporting attestation manifest sha256:fb8a7e9bdc44cd5fcac0b34a05b62a7cb1b76b6c2fe9be795639791fc70c577f 0.2s done
+#25 exporting manifest list sha256:4f54aa198f1c23b2d3832541491e902083259e3f9e7ec76fd62f60f07c97ef83 0.1s done
+#25 naming to docker.io/urgencenet/mc:RELEASE.2025-04-16T18-13-26Z
+#25 naming to docker.io/urgencenet/mc:RELEASE.2025-04-16T18-13-26Z 0.0s done
+#25 unpacking to docker.io/urgencenet/mc:RELEASE.2025-04-16T18-13-26Z 0.0s done
+#25 DONE 0.6s
+
+#26 [minio] exporting to image
+#26 exporting layers done
+#26 exporting manifest sha256:e4b3cec2c679d0c7c54da43e58f53917cd7300d84df45a39a8f71182ec0bf0d1 0.0s done
+#26 exporting config sha256:f0f8addb294db0d8cffb02a3d6836b1ea9bdd09e7ae14ca6bd5906c41c98e938 0.0s done
+#26 exporting attestation manifest sha256:8369af439fd810356c326ce881d93f8942aa26b4080b7147726a6cf5a5bf3cfe 0.2s done
+#26 exporting manifest list sha256:df2d7a51f709f6e5e9d327cd62da1ac6bd1db42df82730da9b527b536d48380a 0.1s done
+#26 naming to docker.io/urgencenet/minio:RELEASE.2025-04-22T22-12-26Z 0.0s done
+#26 unpacking to docker.io/urgencenet/minio:RELEASE.2025-04-22T22-12-26Z 0.0s done
+#26 DONE 0.6s
+
+#27 [spark-worker-2] resolving provenance for metadata file
+#27 DONE 0.6s
+
+#28 [jupyter] resolving provenance for metadata file
+#28 DONE 0.6s
+
+#29 [spark-worker-1] resolving provenance for metadata file
+#29 ...
+
+#30 [spark-master] resolving provenance for metadata file
+#30 DONE 0.4s
+
+#29 [spark-worker-1] resolving provenance for metadata file
+#29 DONE 0.2s
+
+#31 [mc] resolving provenance for metadata file
+#31 DONE 0.1s
+
+#32 [minio] resolving provenance for metadata file
+#32 DONE 0.2s
+ Image urgencenet/minio:RELEASE.2025-04-22T22-12-26Z Built 
+ Image urgencenet/spark-jupyter:3.5.6 Built 
+ Image urgencenet/spark-jupyter:3.5.6 Built 
+ Image urgencenet/spark-jupyter:3.5.6 Built 
+ Image urgencenet/spark-jupyter:3.5.6 Built 
+ Image urgencenet/mc:RELEASE.2025-04-16T18-13-26Z Built 
+ Container urgencenet-minio-1 Recreate 
+ Container urgencenet-kafka-1 Running 
+ Container urgencenet-spark-master-1 Recreate 
+ Container urgencenet-minio-1 Recreated 
+ Container urgencenet-mc-1 Recreate 
+ Container urgencenet-spark-master-1 Recreated 
+ Container urgencenet-spark-worker-2-1 Recreate 
+ Container urgencenet-spark-worker-1-1 Recreate 
+ Container urgencenet-spark-worker-2-1 Recreated 
+ Container urgencenet-spark-worker-1-1 Recreated 
+ Container urgencenet-jupyter-1 Recreate 
+ Container urgencenet-mc-1 Recreated 
+ Container urgencenet-jupyter-1 Recreated 
+ Container urgencenet-minio-1 Starting 
+ Container urgencenet-spark-master-1 Starting 
+ Container urgencenet-spark-master-1 Started 
+ Container urgencenet-spark-worker-2-1 Starting 
+ Container urgencenet-spark-worker-1-1 Starting 
+ Container urgencenet-minio-1 Started 
+ Container urgencenet-mc-1 Starting 
+ Container urgencenet-spark-worker-1-1 Started 
+ Container urgencenet-spark-worker-2-1 Started 
+ Container urgencenet-jupyter-1 Starting 
+ Container urgencenet-mc-1 Started 
+ Container urgencenet-jupyter-1 Started 
+[NbConvertApp] Converting notebook /projet/notebooks/01_cluster.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+:: loading settings :: file = /projet/scripts/ivysettings.xml
+:: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /ivy/cache
+The jars for the packages stored in: /ivy/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+com.amazonaws#aws-java-sdk-s3 added as a dependency
+com.amazonaws#aws-java-sdk-sts added as a dependency
+com.amazonaws#aws-java-sdk-dynamodb added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-9d8bbe18-475b-4c4f-b5cf-d122f383d4cd;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in maven-central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in maven-central
+	found com.amazonaws#aws-java-sdk-s3;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-kms;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-core;1.12.262 in maven-central
+	found commons-logging#commons-logging;1.1.3 in maven-central
+	found commons-codec#commons-codec;1.15 in maven-central
+	found org.apache.httpcomponents#httpclient;4.5.13 in maven-central
+	found org.apache.httpcomponents#httpcore;4.4.13 in maven-central
+	found software.amazon.ion#ion-java;1.0.2 in maven-central
+	found com.fasterxml.jackson.core#jackson-databind;2.12.6.1 in maven-central
+	found com.fasterxml.jackson.core#jackson-annotations;2.12.6 in maven-central
+	found com.fasterxml.jackson.core#jackson-core;2.12.6 in maven-central
+	found com.fasterxml.jackson.dataformat#jackson-dataformat-cbor;2.12.6 in maven-central
+	found joda-time#joda-time;2.8.1 in maven-central
+	found com.amazonaws#jmespath-java;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-sts;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-dynamodb;1.12.262 in maven-central
+:: resolution report :: resolve 890ms :: artifacts dl 29ms
+	:: evicted modules:
+	commons-logging#commons-logging;1.2 by [commons-logging#commons-logging;1.1.3] in [default]
+	commons-codec#commons-codec;1.11 by [commons-codec#commons-codec;1.15] in [default]
+	com.fasterxml.jackson.core#jackson-databind;2.12.6 by [com.fasterxml.jackson.core#jackson-databind;2.12.6.1] in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   21  |   0   |   0   |   3   ||   18  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-9d8bbe18-475b-4c4f-b5cf-d122f383d4cd
+	confs: [default]
+	0 artifacts copied, 18 already retrieved (0kB/21ms)
+26/11/30 15:11:02 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/30 15:11:07 WARN DAGScheduler: Barrier stage in job 0 requires 2 slots, but only 0 are available. Will retry up to 40 more times
+
+[Stage 0:>                                                          (0 + 2) / 2]
+
+[Stage 0:=============================>                             (1 + 1) / 2]
+
+                                                                                
+26/11/30 15:11:27 WARN JavaUtils: Attempt to delete using native Unix OS command failed for path = /tmp/spark-04586c99-bf94-402e-ae10-e2bd6d2c5cfe. Falling back to Java IO way
+java.io.IOException: Failed to delete: /tmp/spark-04586c99-bf94-402e-ae10-e2bd6d2c5cfe
+	at org.apache.spark.network.util.JavaUtils.deleteRecursivelyUsingUnixNative(JavaUtils.java:174)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:109)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:90)
+	at org.apache.spark.util.SparkFileUtils.deleteRecursively(SparkFileUtils.scala:121)
+	at org.apache.spark.util.SparkFileUtils.deleteRecursively$(SparkFileUtils.scala:120)
+	at org.apache.spark.util.Utils$.deleteRecursively(Utils.scala:1126)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4(ShutdownHookManager.scala:65)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4$adapted(ShutdownHookManager.scala:62)
+	at scala.collection.IndexedSeqOptimized.foreach(IndexedSeqOptimized.scala:36)
+	at scala.collection.IndexedSeqOptimized.foreach$(IndexedSeqOptimized.scala:33)
+	at scala.collection.mutable.ArrayOps$ofRef.foreach(ArrayOps.scala:198)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$2(ShutdownHookManager.scala:62)
+	at org.apache.spark.util.SparkShutdownHook.run(ShutdownHookManager.scala:214)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$2(ShutdownHookManager.scala:188)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$1(ShutdownHookManager.scala:188)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at scala.util.Try$.apply(Try.scala:213)
+	at org.apache.spark.util.SparkShutdownHookManager.runAll(ShutdownHookManager.scala:188)
+	at org.apache.spark.util.SparkShutdownHookManager$$anon$2.run(ShutdownHookManager.scala:178)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+[NbConvertApp] Writing 8934 bytes to /projet/notebooks/01_cluster.ipynb
+[NbConvertApp] Converting notebook /projet/notebooks/02_rdd.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+:: loading settings :: file = /projet/scripts/ivysettings.xml
+:: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /ivy/cache
+The jars for the packages stored in: /ivy/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+com.amazonaws#aws-java-sdk-s3 added as a dependency
+com.amazonaws#aws-java-sdk-sts added as a dependency
+com.amazonaws#aws-java-sdk-dynamodb added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-c3ccd6cc-14b7-4fed-b5ea-7c582cd758d4;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in maven-central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in maven-central
+	found com.amazonaws#aws-java-sdk-s3;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-kms;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-core;1.12.262 in maven-central
+	found commons-logging#commons-logging;1.1.3 in maven-central
+	found commons-codec#commons-codec;1.15 in maven-central
+	found org.apache.httpcomponents#httpclient;4.5.13 in maven-central
+	found org.apache.httpcomponents#httpcore;4.4.13 in maven-central
+	found software.amazon.ion#ion-java;1.0.2 in maven-central
+	found com.fasterxml.jackson.core#jackson-databind;2.12.6.1 in maven-central
+	found com.fasterxml.jackson.core#jackson-annotations;2.12.6 in maven-central
+	found com.fasterxml.jackson.core#jackson-core;2.12.6 in maven-central
+	found com.fasterxml.jackson.dataformat#jackson-dataformat-cbor;2.12.6 in maven-central
+	found joda-time#joda-time;2.8.1 in maven-central
+	found com.amazonaws#jmespath-java;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-sts;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-dynamodb;1.12.262 in maven-central
+:: resolution report :: resolve 1245ms :: artifacts dl 42ms
+	:: evicted modules:
+	commons-logging#commons-logging;1.2 by [commons-logging#commons-logging;1.1.3] in [default]
+	commons-codec#commons-codec;1.11 by [commons-codec#commons-codec;1.15] in [default]
+	com.fasterxml.jackson.core#jackson-databind;2.12.6 by [com.fasterxml.jackson.core#jackson-databind;2.12.6.1] in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   21  |   0   |   0   |   3   ||   18  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-c3ccd6cc-14b7-4fed-b5ea-7c582cd758d4
+	confs: [default]
+	0 artifacts copied, 18 already retrieved (0kB/53ms)
+26/11/30 15:11:54 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/30 15:11:58 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+
+[Stage 0:>                                                          (0 + 0) / 1]
+
+[Stage 0:>                                                          (0 + 1) / 1]
+
+                                                                                
+
+[Stage 2:>                                                          (0 + 2) / 2]
+
+[Stage 2:=============================>                             (1 + 1) / 2]
+
+                                                                                
+
+[Stage 3:>                                                          (0 + 2) / 2]
+
+[Stage 3:=============================>                             (1 + 1) / 2]
+
+[Stage 4:>                                                          (0 + 2) / 2]
+
+                                                                                
+26/11/30 15:12:24 WARN JavaUtils: Attempt to delete using native Unix OS command failed for path = /tmp/spark-d99612eb-db33-4047-97fe-9f7d22e47761/pyspark-6ce82b2d-848b-487b-b1ff-c71de2a9bafb. Falling back to Java IO way
+java.io.IOException: Failed to delete: /tmp/spark-d99612eb-db33-4047-97fe-9f7d22e47761/pyspark-6ce82b2d-848b-487b-b1ff-c71de2a9bafb
+	at org.apache.spark.network.util.JavaUtils.deleteRecursivelyUsingUnixNative(JavaUtils.java:166)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:109)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:90)
+	at org.apache.spark.util.SparkFileUtils.deleteRecursively(SparkFileUtils.scala:121)
+	at org.apache.spark.util.SparkFileUtils.deleteRecursively$(SparkFileUtils.scala:120)
+	at org.apache.spark.util.Utils$.deleteRecursively(Utils.scala:1126)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4(ShutdownHookManager.scala:65)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4$adapted(ShutdownHookManager.scala:62)
+	at scala.collection.IndexedSeqOptimized.foreach(IndexedSeqOptimized.scala:36)
+	at scala.collection.IndexedSeqOptimized.foreach$(IndexedSeqOptimized.scala:33)
+	at scala.collection.mutable.ArrayOps$ofRef.foreach(ArrayOps.scala:198)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$2(ShutdownHookManager.scala:62)
+	at org.apache.spark.util.SparkShutdownHook.run(ShutdownHookManager.scala:214)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$2(ShutdownHookManager.scala:188)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$1(ShutdownHookManager.scala:188)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at scala.util.Try$.apply(Try.scala:213)
+	at org.apache.spark.util.SparkShutdownHookManager.runAll(ShutdownHookManager.scala:188)
+	at org.apache.spark.util.SparkShutdownHookManager$$anon$2.run(ShutdownHookManager.scala:178)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.io.IOException: Cannot run program "rm": error=0, Failed to exec spawn helper: pid: 655, signal: 15
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1143)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1073)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursivelyUsingUnixNative(JavaUtils.java:162)
+	... 25 more
+Caused by: java.io.IOException: error=0, Failed to exec spawn helper: pid: 655, signal: 15
+	at java.base/java.lang.ProcessImpl.forkAndExec(Native Method)
+	at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:314)
+	at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:244)
+	at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1110)
+	... 27 more
+[NbConvertApp] Writing 16583 bytes to /projet/notebooks/02_rdd.ipynb
+[NbConvertApp] Converting notebook /projet/notebooks/03_dataframes.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+:: loading settings :: file = /projet/scripts/ivysettings.xml
+:: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /ivy/cache
+The jars for the packages stored in: /ivy/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+com.amazonaws#aws-java-sdk-s3 added as a dependency
+com.amazonaws#aws-java-sdk-sts added as a dependency
+com.amazonaws#aws-java-sdk-dynamodb added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-0a90c676-4cd2-4267-b0a0-34fb3cb5b775;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in maven-central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in maven-central
+	found com.amazonaws#aws-java-sdk-s3;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-kms;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-core;1.12.262 in maven-central
+	found commons-logging#commons-logging;1.1.3 in maven-central
+	found commons-codec#commons-codec;1.15 in maven-central
+	found org.apache.httpcomponents#httpclient;4.5.13 in maven-central
+	found org.apache.httpcomponents#httpcore;4.4.13 in maven-central
+	found software.amazon.ion#ion-java;1.0.2 in maven-central
+	found com.fasterxml.jackson.core#jackson-databind;2.12.6.1 in maven-central
+	found com.fasterxml.jackson.core#jackson-annotations;2.12.6 in maven-central
+	found com.fasterxml.jackson.core#jackson-core;2.12.6 in maven-central
+	found com.fasterxml.jackson.dataformat#jackson-dataformat-cbor;2.12.6 in maven-central
+	found joda-time#joda-time;2.8.1 in maven-central
+	found com.amazonaws#jmespath-java;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-sts;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-dynamodb;1.12.262 in maven-central
+:: resolution report :: resolve 914ms :: artifacts dl 35ms
+	:: evicted modules:
+	commons-logging#commons-logging;1.2 by [commons-logging#commons-logging;1.1.3] in [default]
+	commons-codec#commons-codec;1.11 by [commons-codec#commons-codec;1.15] in [default]
+	com.fasterxml.jackson.core#jackson-databind;2.12.6 by [com.fasterxml.jackson.core#jackson-databind;2.12.6.1] in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   21  |   0   |   0   |   3   ||   18  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-0a90c676-4cd2-4267-b0a0-34fb3cb5b775
+	confs: [default]
+	0 artifacts copied, 18 already retrieved (0kB/30ms)
+26/11/30 15:12:36 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/30 15:12:42 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+
+[Stage 0:>                                                          (0 + 0) / 1]
+
+[Stage 0:>                                                          (0 + 1) / 1]
+
+                                                                                
+
+[Stage 1:>                                                          (0 + 1) / 1]
+
+                                                                                
+
+[Stage 2:>                                                          (0 + 2) / 2]
+
+                                                                                
+
+[Stage 5:>                                                          (0 + 2) / 2]
+
+[Stage 5:=============================>                             (1 + 1) / 2]
+
+[Stage 7:>                                                          (0 + 2) / 4]
+
+[Stage 7:==============>                                            (1 + 2) / 4]
+
+[Stage 7:=============================>                             (2 + 2) / 4]
+
+[Stage 7:============================================>              (3 + 1) / 4]
+
+                                                                                
+
+[Stage 26:==============>                                           (1 + 2) / 4]
+
+[Stage 26:=============================>                            (2 + 1) / 4]
+
+[Stage 26:===========================================>              (3 + 1) / 4]
+
+                                                                                
+
+[Stage 86:>                                                         (0 + 1) / 1]
+
+                                                                                
+
+[Stage 94:>                                                         (0 + 2) / 2]
+
+[Stage 94:=============================>                            (1 + 1) / 2]
+
+                                                                                
+
+[Stage 103:>                                                        (0 + 2) / 4]
+
+[Stage 103:============================>                            (2 + 2) / 4]
+
+[Stage 103:==========================================>              (3 + 1) / 4]
+
+                                                                                
+
+[Stage 182:>                                                        (0 + 2) / 4]
+
+[Stage 182:==============>                                          (1 + 2) / 4]
+
+[Stage 182:============================>                            (2 + 2) / 4]
+
+[Stage 182:==========================================>              (3 + 1) / 4]
+
+                                                                                
+
+[Stage 189:>                                                        (0 + 2) / 2]
+
+                                                                                
+26/11/30 15:13:52 WARN JavaUtils: Attempt to delete using native Unix OS command failed for path = /tmp/spark-daa57e7b-c5b4-4113-8e05-2a7c9fa9ddc2. Falling back to Java IO way
+java.io.IOException: Failed to delete: /tmp/spark-daa57e7b-c5b4-4113-8e05-2a7c9fa9ddc2
+	at org.apache.spark.network.util.JavaUtils.deleteRecursivelyUsingUnixNative(JavaUtils.java:174)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:109)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:90)
+	at org.apache.spark.util.SparkFileUtils.deleteRecursively(SparkFileUtils.scala:121)
+	at org.apache.spark.util.SparkFileUtils.deleteRecursively$(SparkFileUtils.scala:120)
+	at org.apache.spark.util.Utils$.deleteRecursively(Utils.scala:1126)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4(ShutdownHookManager.scala:65)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4$adapted(ShutdownHookManager.scala:62)
+	at scala.collection.IndexedSeqOptimized.foreach(IndexedSeqOptimized.scala:36)
+	at scala.collection.IndexedSeqOptimized.foreach$(IndexedSeqOptimized.scala:33)
+	at scala.collection.mutable.ArrayOps$ofRef.foreach(ArrayOps.scala:198)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$2(ShutdownHookManager.scala:62)
+	at org.apache.spark.util.SparkShutdownHook.run(ShutdownHookManager.scala:214)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$2(ShutdownHookManager.scala:188)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$1(ShutdownHookManager.scala:188)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at scala.util.Try$.apply(Try.scala:213)
+	at org.apache.spark.util.SparkShutdownHookManager.runAll(ShutdownHookManager.scala:188)
+	at org.apache.spark.util.SparkShutdownHookManager$$anon$2.run(ShutdownHookManager.scala:178)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+[NbConvertApp] Writing 62200 bytes to /projet/notebooks/03_dataframes.ipynb
+ Container urgencenet-spark-history-1 Recreate 
+ Container urgencenet-spark-history-1 Recreated 
+ Container urgencenet-spark-history-1 Starting 
+ Container urgencenet-spark-history-1 Started 

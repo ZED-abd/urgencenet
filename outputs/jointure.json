@@ -1,0 +1,101 @@
+{
+  "inconnus": [],
+  "par_type_ville": [
+    {
+      "type": "CENTRE_SANTE",
+      "city": "Casablanca",
+      "effectif": 636,
+      "attente_moyenne": 40.42138364779874
+    },
+    {
+      "type": "CENTRE_SANTE",
+      "city": "Marrakech",
+      "effectif": 597,
+      "attente_moyenne": 40.55778894472362
+    },
+    {
+      "type": "CENTRE_SANTE",
+      "city": "Rabat",
+      "effectif": 615,
+      "attente_moyenne": 40.27642276422764
+    },
+    {
+      "type": "CENTRE_SANTE",
+      "city": "Tanger",
+      "effectif": 579,
+      "attente_moyenne": 39.6839378238342
+    },
+    {
+      "type": "CHU",
+      "city": "Casablanca",
+      "effectif": 944,
+      "attente_moyenne": 40.04025423728814
+    },
+    {
+      "type": "CHU",
+      "city": "Marrakech",
+      "effectif": 897,
+      "attente_moyenne": 40.67670011148272
+    },
+    {
+      "type": "CHU",
+      "city": "Rabat",
+      "effectif": 898,
+      "attente_moyenne": 39.944320712694875
+    },
+    {
+      "type": "CHU",
+      "city": "Tanger",
+      "effectif": 894,
+      "attente_moyenne": 40.08948545861298
+    },
+    {
+      "type": "CLINIQUE",
+      "city": "Casablanca",
+      "effectif": 571,
+      "attente_moyenne": 40.62521891418564
+    },
+    {
+      "type": "CLINIQUE",
+      "city": "Marrakech",
+      "effectif": 623,
+      "attente_moyenne": 40.009630818619584
+    },
+    {
+      "type": "CLINIQUE",
+      "city": "Rabat",
+      "effectif": 582,
+      "attente_moyenne": 40.25945017182131
+    },
+    {
+      "type": "CLINIQUE",
+      "city": "Tanger",
+      "effectif": 645,
+      "attente_moyenne": 40.74883720930232
+    },
+    {
+      "type": "HOPITAL_REGIONAL",
+      "city": "Casablanca",
+      "effectif": 924,
+      "attente_moyenne": 39.94047619047619
+    },
+    {
+      "type": "HOPITAL_REGIONAL",
+      "city": "Marrakech",
+      "effectif": 883,
+      "attente_moyenne": 40.067950169875424
+    },
+    {
+      "type": "HOPITAL_REGIONAL",
+      "city": "Rabat",
+      "effectif": 875,
+      "attente_moyenne": 39.693714285714286
+    },
+    {
+      "type": "HOPITAL_REGIONAL",
+      "city": "Tanger",
+      "effectif": 929,
+      "attente_moyenne": 39.70182992465016
+    }
+  ]
+}

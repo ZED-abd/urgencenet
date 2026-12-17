@@ -1,14 +1,14 @@
-FROM golang:1.24.8-bookworm AS build
-ARG MINIO_REPO
-ARG MINIO_RELEASE
-WORKDIR /src
-RUN git clone --depth 1 --branch "$MINIO_RELEASE" "https://github.com/minio/${MINIO_REPO}.git" . \
-    && CGO_ENABLED=0 go build -p 2 -trimpath -o /app .
+FROM debian:bookworm-slim AS unpack
+ARG PACKAGE_URL
+ARG PACKAGE_SHA256
+ARG PACKAGE_BINARY
+ADD --checksum=sha256:${PACKAGE_SHA256} ${PACKAGE_URL} /tmp/minio-tool.deb
+RUN dpkg-deb -x /tmp/minio-tool.deb /tmp/package \
+    && find /tmp/package -type f -name "$PACKAGE_BINARY" -exec cp '{}' /minio-tool \; \
+    && test -x /minio-tool
 
 FROM debian:bookworm-slim
 ARG MINIO_REPO
-COPY --from=build /app /usr/local/bin/minio-tool
+COPY --from=unpack /minio-tool /usr/local/bin/minio-tool
 RUN ln -s /usr/local/bin/minio-tool "/usr/local/bin/${MINIO_REPO}"
-COPY --from=build /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt
 ENTRYPOINT ["/usr/local/bin/minio-tool"]
-

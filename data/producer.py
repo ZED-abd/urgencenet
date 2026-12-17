@@ -82,7 +82,7 @@ def main():
     if args.mode == "file":
         audit_path = args.output.with_suffix(".audit.csv")
         with args.output.open("w", encoding="utf-8", newline="\n") as history, audit_path.open("w", encoding="utf-8", newline="") as audit:
-            writer = csv.writer(audit)
+            writer = csv.writer(audit, lineterminator="\n")
             writer.writerow(["visit_id", "status", "livraison_utc", "retard_minutes", "doublon"])
             for scheduled, event, late_minutes, duplicate in delivered:
                 history.write(json.dumps(event, ensure_ascii=False) + "\n")

@@ -1,0 +1,111 @@
+Topic de preuve urgences-reprise-0817c203
+:: loading settings :: file = /projet/scripts/ivysettings.xml
+:: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /ivy/cache
+The jars for the packages stored in: /ivy/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+com.amazonaws#aws-java-sdk-s3 added as a dependency
+com.amazonaws#aws-java-sdk-sts added as a dependency
+com.amazonaws#aws-java-sdk-dynamodb added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-d4250903-9428-4ba1-ae27-1ba698cb276f;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in maven-central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in maven-central
+	found com.amazonaws#aws-java-sdk-s3;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-kms;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-core;1.12.262 in maven-central
+	found commons-logging#commons-logging;1.1.3 in maven-central
+	found commons-codec#commons-codec;1.15 in maven-central
+	found org.apache.httpcomponents#httpclient;4.5.13 in maven-central
+	found org.apache.httpcomponents#httpcore;4.4.13 in maven-central
+	found software.amazon.ion#ion-java;1.0.2 in maven-central
+	found com.fasterxml.jackson.core#jackson-databind;2.12.6.1 in maven-central
+	found com.fasterxml.jackson.core#jackson-annotations;2.12.6 in maven-central
+	found com.fasterxml.jackson.core#jackson-core;2.12.6 in maven-central
+	found com.fasterxml.jackson.dataformat#jackson-dataformat-cbor;2.12.6 in maven-central
+	found joda-time#joda-time;2.8.1 in maven-central
+	found com.amazonaws#jmespath-java;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-sts;1.12.262 in maven-central
+	found com.amazonaws#aws-java-sdk-dynamodb;1.12.262 in maven-central
+	found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.6 in maven-central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.6 in maven-central
+	found org.apache.kafka#kafka-clients;3.4.1 in maven-central
+	found org.lz4#lz4-java;1.8.0 in maven-central
+	found org.xerial.snappy#snappy-java;1.1.10.5 in maven-central
+	found org.slf4j#slf4j-api;2.0.7 in maven-central
+	found org.apache.hadoop#hadoop-client-runtime;3.3.4 in maven-central
+	found org.apache.hadoop#hadoop-client-api;3.3.4 in maven-central
+	found com.google.code.findbugs#jsr305;3.0.0 in maven-central
+	found org.apache.commons#commons-pool2;2.11.1 in maven-central
+:: resolution report :: resolve 1168ms :: artifacts dl 33ms
+	:: evicted modules:
+	commons-logging#commons-logging;1.2 by [commons-logging#commons-logging;1.1.3] in [default]
+	commons-codec#commons-codec;1.11 by [commons-codec#commons-codec;1.15] in [default]
+	com.fasterxml.jackson.core#jackson-databind;2.12.6 by [com.fasterxml.jackson.core#jackson-databind;2.12.6.1] in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   31  |   0   |   0   |   3   ||   28  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-d4250903-9428-4ba1-ae27-1ba698cb276f
+	confs: [default]
+	0 artifacts copied, 28 already retrieved (0kB/29ms)
+26/11/30 15:19:51 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/11/30 15:20:00 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+26/11/30 15:20:03 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/11/30 15:20:04 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+[Stage 0:>                                                          (0 + 1) / 1]                                                                                [Stage 1:>                                                          (0 + 2) / 3][Stage 1:===================>                                       (1 + 1) / 3][Stage 1:=======================================>                   (2 + 1) / 3][Stage 2:>                                                          (0 + 2) / 4][Stage 2:==============>                                            (1 + 2) / 4][Stage 2:=============================>                             (2 + 2) / 4][Stage 2:============================================>              (3 + 1) / 4]                                                                                [Stage 3:>                                                          (0 + 1) / 1]                                                                                [Stage 5:>                                                          (0 + 2) / 4][Stage 5:=============================>                             (2 + 1) / 4][Stage 5:============================================>              (3 + 1) / 4]                                                                                [Stage 7:>                                                          (0 + 2) / 2]                                                                                Requête arrêtée avec 12 lignes Silver. Le producteur continue pendant 120 s.
+26/11/30 15:22:28 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/11/30 15:22:29 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+[Stage 11:>                                                         (0 + 2) / 3][Stage 11:======================================>                   (2 + 1) / 3][Stage 12:=============================>                            (2 + 2) / 4]                                                                                {
+  "topic": "urgences-reprise-0817c203",
+  "checkpoint": "s3a://lake/checkpoints/restart/0817c203",
+  "spark": "3.5.6",
+  "pause_seconds": 120.0,
+  "silver_avant": 12,
+  "silver_apres": 131,
+  "messages_kafka": 262,
+  "cles_distinctes_produites": 131,
+  "doublons_silver": 0,
+  "offset_fin_avant": {
+    "urgences-reprise-0817c203": {
+      "2": 10,
+      "1": 10,
+      "0": 4
+    }
+  },
+  "offset_debut_reprise": {
+    "urgences-reprise-0817c203": {
+      "2": 10,
+      "1": 10,
+      "0": 4
+    }
+  },
+  "offset_fin_apres": {
+    "urgences-reprise-0817c203": {
+      "2": 100,
+      "1": 88,
+      "0": 74
+    }
+  },
+  "journal_avant": {
+    "path": "s3a://lake/checkpoints/restart/0817c203/offsets/0",
+    "lines": [
+      "v1",
+      "{\"batchWatermarkMs\":0,\"batchTimestampMs\":1796052004888,\"conf\":{\"spark.sql.streaming.stateStore.providerClass\":\"org.apache.spark.sql.execution.streaming.state.HDFSBackedStateStoreProvider\",\"spark.sql.streaming.join.stateFormatVersion\":\"2\",\"spark.sql.streaming.stateStore.compression.codec\":\"lz4\",\"spark.sql.optimizer.pruneFiltersCanPruneStreamingSubplan\":\"false\",\"spark.sql.streaming.stateStore.rocksdb.formatVersion\":\"5\",\"spark.sql.streaming.statefulOperator.useStrictDistribution\":\"true\",\"spark.sql.streaming.flatMapGroupsWithState.stateFormatVersion\":\"2\",\"spark.sql.streaming.multipleWatermarkPolicy\":\"min\",\"spark.sql.streaming.aggregation.stateFormatVersion\":\"2\",\"spark.sql.shuffle.partitions\":\"4\"}}",
+      "{\"urgences-reprise-0817c203\":{\"2\":10,\"1\":10,\"0\":4}}"
+    ]
+  },
+  "journal_apres": {
+    "path": "s3a://lake/checkpoints/restart/0817c203/offsets/2",
+    "lines": [
+      "v1",
+      "{\"batchWatermarkMs\":1796051395000,\"batchTimestampMs\":1796052149301,\"conf\":{\"spark.sql.streaming.stateStore.providerClass\":\"org.apache.spark.sql.execution.streaming.state.HDFSBackedStateStoreProvider\",\"spark.sql.streaming.join.stateFormatVersion\":\"2\",\"spark.sql.streaming.stateStore.compression.codec\":\"lz4\",\"spark.sql.optimizer.pruneFiltersCanPruneStreamingSubplan\":\"false\",\"spark.sql.streaming.stateStore.rocksdb.formatVersion\":\"5\",\"spark.sql.streaming.statefulOperator.useStrictDistribution\":\"true\",\"spark.sql.streaming.flatMapGroupsWithState.stateFormatVersion\":\"2\",\"spark.sql.streaming.multipleWatermarkPolicy\":\"min\",\"spark.sql.streaming.aggregation.stateFormatVersion\":\"2\",\"spark.sql.shuffle.partitions\":\"4\"}}",
+      "{\"urgences-reprise-0817c203\":{\"2\":100,\"1\":88,\"0\":74}}"
+    ]
+  }
+}

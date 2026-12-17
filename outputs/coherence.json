@@ -1,0 +1,10 @@
+{
+  "apparies": 12092,
+  "ecart_max_minutes": 0.0,
+  "incoherences": 0,
+  "arrivees_sans_soins": 316,
+  "soins_sans_arrivee": 0,
+  "brut": 50000,
+  "net": 49000,
+  "doublons": 1000
+}

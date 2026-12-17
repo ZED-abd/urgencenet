@@ -1,5 +1,6 @@
 #!/bin/sh
 set -eu
+export MSYS_NO_PATHCONV=1
 
 mkdir -p outputs
 docker compose config --quiet

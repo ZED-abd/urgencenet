@@ -1,0 +1,7 @@
+
+Consumer group 'urgencenet-audit-bd11f920' has no active members.
+
+GROUP                     TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+urgencenet-audit-bd11f920 urgences        2          12              303             291             -               -               -
+urgencenet-audit-bd11f920 urgences        0          0               300             300             -               -               -
+urgencenet-audit-bd11f920 urgences        1          0               324             324             -               -               -

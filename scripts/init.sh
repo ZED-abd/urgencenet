@@ -1,5 +1,6 @@
 #!/bin/sh
 set -eu
+export MSYS_NO_PATHCONV=1
 docker compose exec -T mc sh -eu -c '
   attempt=0
   until mc alias set local http://minio:9000 "$MINIO_ROOT_USER" "$MINIO_ROOT_PASSWORD" >/dev/null && mc ls local/ >/dev/null; do
@@ -8,6 +9,7 @@ docker compose exec -T mc sh -eu -c '
     sleep 2
   done
   mc mb --ignore-existing local/lake
+  mc cp /projet/data/officiel/facilities.json local/lake/bronze/reference/officiel/facilities.json
   mc ls local/
 '
 docker compose exec -T kafka sh -eu -c '

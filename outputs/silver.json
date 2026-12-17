@@ -1,0 +1,10 @@
+{
+  "chemin": "s3a://lake/silver/urgences_history/",
+  "effectifs_par_ville": {
+    "Tanger": 12354,
+    "Rabat": 12042,
+    "Marrakech": 12164,
+    "Casablanca": 12440
+  },
+  "total": 49000
+}

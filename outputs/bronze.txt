@@ -1,3 +1,26 @@
-50000 lignes écrites dans C:\Users\zakar\Downloads\Bigdata prj\urgencenet\data\urgences_history.jsonl
-50000 lignes écrites dans outputs\reproduction.jsonl
-SHA256 production/reproduction : 9C4E4FCD2318DE654A74AC73B184BDDAC2D5CC6684D23E05867D5047F127C28B
+50000 lignes écrites dans /projet/data/urgences_history.jsonl
+`/projet/data/urgences_history.jsonl` -> `local/lake/bronze/history/urgences_history.jsonl`
+┌───────────┬─────────────┬──────────┬─────────────┐
+│ Total     │ Transferred │ Duration │ Speed       │
+│ 12.58 MiB │ 12.58 MiB   │ 00m00s   │ 24.34 MiB/s │
+└───────────┴─────────────┴──────────┴─────────────┘
+`/projet/data/facilities.json` -> `local/lake/bronze/reference/facilities.json`
+┌──────────┬─────────────┬──────────┬──────────────┐
+│ Total    │ Transferred │ Duration │ Speed        │
+│ 7.97 KiB │ 7.97 KiB    │ 00m00s   │ 118.92 KiB/s │
+└──────────┴─────────────┴──────────┴──────────────┘
+Name      : urgences_history.jsonl
+Date      : 2026-11-30 15:11:40 UTC
+Size      : 13 MiB
+ETag      : 395814fb0a023fbe67141ea7f1054fa2
+Type      : file
+Metadata  :
+  Content-Type: application/octet-stream
+
+Name      : facilities.json
+Date      : 2026-11-30 15:11:41 UTC
+Size      : 8.0 KiB
+ETag      : a836e19b67932c7710441ec5d957fa24
+Type      : file
+Metadata  :
+  Content-Type: application/json

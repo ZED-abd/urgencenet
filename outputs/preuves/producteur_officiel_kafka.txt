@@ -1,0 +1,4 @@
+Envoi vers 127.0.0.1:9092 / topic urgences : ~20.0 événements/s (Ctrl+C pour arrêter)
+Préchauffage de la simulation (quelques secondes) ...
+[2026-11-30T14:57:20Z] 1 événements envoyés (0.0/s)
+Terminé : 100 événements en 48 s (2.1/s), statuts : {'DISCHARGED': 23, 'TRIAGED': 24, 'CARE_STARTED': 31, 'ARRIVED': 21, 'TRANSFERRED': 1}
